@@ -12,7 +12,7 @@ Problem 272 asks for the largest number t(n) of different subsets of {1, …, n}
 
 ## What this adds
 
-The page of the problem at [Erdős Problem a Day](https://erdosproblemaday.com/problem/272) asks, for these orders, for a completed and logged replay that others can repeat, with a short written argument why its cases are exhaustive, or for a Lean proof. This repository gives the first.
+[Erdős Problem a Day](https://erdosproblemaday.com/problem/272) says in its [review of S. Jain's work](https://erdosproblemaday.com/submission/nqtzk4) what would settle these orders: a completed and logged replay that others can repeat, with a short written argument why its cases are exhaustive, or a Lean proof. This repository gives the first, for O'Keefe's proof.
 
 | Asked for | Here |
 |---|---|
