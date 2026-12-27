@@ -1,0 +1,32 @@
+CONTROL unchanged copy, which the audit must accept
+ALTERED Conclusion.lean none
+GRAPH PASS 26 19191 38715
+CONTROL the reduction without its premises, which must not compile
+ALTERED Conclusion.lean unconditional
+REJECTED as expected: unsolved goal ⊢ Plano.Pendiente
+CONTROL Erdos272.Summary.small removed from the source
+ALTERED Conclusion.lean removed
+REJECTED as expected, exit 1: missing declaration Erdos272.Summary.small
+REJECTED as expected, exit 1: Unknown constant `Erdos272.Summary.small`
+CONTROL the same name with a weaker statement
+ALTERED Conclusion.lean weakened
+REJECTED as expected, exit 1: Type mismatch
+CONTROL unfinished proof
+ALTERED Conclusion.lean unfinished
+REJECTED as expected, exit 1: disallowed axiom sorryAx
+CONTROL proof by an added axiom
+ALTERED Conclusion.lean assumed
+REJECTED as expected, exit 1: local axiom Erdos272.Summary.shortcut
+CONTROL ill-typed proof of P → Q stored without a kernel check, beside a correct proof of P → P
+bad (P Q : Prop) (h : P) : Q
+replaying Good with --fresh
+Checked 1 declarations with no typechecker errors
+REJECTED as expected, exit 1: while replaying declaration 'bad'
+REJECTED as expected, exit 101: assertion failed: self.def_eq(u, v)
+CONTROL changed source and wrong digest
+LEAN SOURCES OK 726 ac22cd2bfe3f81d8af4940f706efff5701cc08c1e91bdec48ac554dad88fcf62
+REJECTED as expected, exit 1: LEAN SOURCES FAIL
+CONTROL empty and truncated build logs
+REJECTED as expected, exit 1: the build did not finish
+REJECTED as expected, exit 1: the build did not finish
+CONTROLS PASS 3 correct inputs accepted, 10 altered inputs rejected for the expected reason

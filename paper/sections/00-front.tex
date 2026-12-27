@@ -1,0 +1,50 @@
+% Title page: whose theorem it is, what is verified here, what is not.
+\thispagestyle{fancy}
+\begingroup\normalsize
+\noindent{\fontsize{21}{25}\selectfont\bfseries\color{ink}An independent verification of O'Keefe's\\[1pt]
+exact bound for families with arithmetic\\[1pt]
+progression intersections\par}
+\medskip
+\noindent{\sffamily\large\bfseries\color{ink}Juan Rusakiewicz Serna}\hfill
+{\small\sffamily ORCID\enspace\href{https://orcid.org/0009-0005-3830-8689}{0009-0005-3830-8689}}\\[2pt]
+{\itshape Independent Researcher, Spain}\\
+\href{mailto:juan@rusakiewicz.com}{juan@rusakiewicz.com}
+\par\bigskip
+
+\noindent{\color{fern}\sffamily\bfseries Problem.}\enspace
+Erd\H os problem~272 asks for the largest $t$ such that there are $t$ subsets of $\{1,\dots,n\}$ of which any
+two different ones intersect in a nonempty arithmetic progression.
+
+\medskip
+\noindent{\color{fern}\sffamily\bfseries Answer.}\enspace
+In December 2026 Devin O'Keefe gave a computer-assisted proof~\cite{okeefe} that for every $n\ge1$ the maximum is
+\[
+ \boxed{\;t(n)=B(n):=1+\binom n2+\Bigl\lfloor\frac{n-1}4\Bigr\rfloor=\binom n2+\Bigl\lceil\frac n4\Bigr\rceil ,\;}
+\]
+the size of a family constructed by Szab\'o~\cite{szabo}. \emph{The theorem and its proof are O'Keefe's.} This paper
+is an independent verification of it. It concentrates on $21\le n\le299$, the only orders for which the upper bound
+has no formal proof.
+
+\medskip
+\noindent{\color{fern}\sffamily\bfseries What is added here.}
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item A written proof that the cases are exhaustive, which is also checked by Lean. For $21\le n\le299$ the theorem
+ follows from eighteen explicit statements (Theorem~\ref{thm:tree}, Table~\ref{tab:premises}).
+\item A complete logged replay of O'Keefe's computation, under a protocol in which the reply of every worker program
+ is accounted for (Section~\ref{sec:replay}). An earlier public review~\cite{plasma} had left exactly this point open.
+\item Different computations that replace the two short-order steps affected by that point, at $13\le n\le27$
+ (Section~\ref{sec:short}, Appendices~\ref{app:pairs} and~\ref{app:links}).
+\item Programs written from the text, which recompute a large part of the finite steps, and a reading of the sections
+ used for $21\le n\le299$ (Section~\ref{sec:recheck}).
+\item Lean proofs without hypotheses of the lower bound, of the bound for families with a common point, and of the
+ exact value for $n\le12$ and $n\ge8000$ (Section~\ref{sec:lean}).
+\end{enumerate}
+
+\noindent{\color{fern}\sffamily\bfseries What is not claimed.}\enspace
+The upper bound for $21\le n\le299$ is \emph{not} formalised. The eighteen statements are hypotheses of the Lean
+theorem. They are supported by O'Keefe's written proof and by computations in exact integer arithmetic, both
+examined here. The programs, the checks and this text were produced by AI systems under the author's
+direction (Section~\ref{sec:provenance}). No human mathematician has reviewed them so far.
+\par\endgroup
+\clearpage
+{\setcounter{tocdepth}{1}\setlength{\parskip}{0pt}\tableofcontents}

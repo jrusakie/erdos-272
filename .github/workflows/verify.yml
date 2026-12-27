@@ -1,0 +1,252 @@
+# Started by hand only. No secret and no GitHub cache is used.
+#   lean     compiles every Lean module of this package from source and checks it
+#   checker  the quick checks, the recomputation from the text and the short computation
+#   replay   the complete replay of the checker, if asked for
+name: Verify
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_ref:
+        description: Commit to check. Empty means the commit of this run.
+        required: false
+        default: ''
+        type: string
+      replay:
+        description: Also run the complete replay (about 4 hours).
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  lean:
+    name: Lean, compiled from source
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      LEAN_NUM_THREADS: '1'
+      BUILD_THREADS: '4'
+      LEAN_ARCHIVE: lean-4.36.0-linux.tar.zst
+      LEAN_ARCHIVE_SHA256: 2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb
+    steps:
+      - name: Check out the revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.target_ref || github.sha }}
+          persist-credentials: false
+
+      - name: Record the revision and the system
+        env:
+          REQUESTED: ${{ inputs.target_ref }}
+        run: |
+          set -euo pipefail
+          reports=$RUNNER_TEMP/lean-reports
+          mkdir -p "$reports" "$RUNNER_TEMP/lean-scratch"
+          { echo "LEAN_REPORTS=$reports"; echo "LEAN_SCRATCH=$RUNNER_TEMP/lean-scratch"; } >> "$GITHUB_ENV"
+          commit=$(git rev-parse HEAD)
+          if [[ "$REQUESTED" =~ ^[0-9a-f]{40}$ ]]; then test "$commit" = "$REQUESTED"; fi
+          {
+            echo "run $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "commit $commit"
+            echo "tree $(git rev-parse 'HEAD^{tree}')"
+            echo "workflow commit $GITHUB_SHA"
+            echo "system $(uname -srm), image ${ImageOS:-unknown} ${ImageVersion:-unknown}, processors $(nproc)"
+            echo "UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo 'GitHub cache: not used, neither restored nor saved'
+            free -h
+            df -h "$GITHUB_WORKSPACE"
+          } | tee "$reports/environment.txt"
+
+      - name: The checkout is clean and has no compiled file
+        run: |
+          set -euo pipefail
+          test ! -e lean/.lake
+          test -z "$(git status --porcelain --ignored)"
+          if command -v lean lake elan; then echo 'The image already has Lean' >&2; exit 1; fi
+          python3 -B checks/integrity.py . | tee -a "$LEAN_REPORTS/environment.txt"
+          bash lean/verify.sh clean
+
+      - name: Hashes of the sources
+        run: bash lean/verify.sh sources
+
+      - name: No unfinished proof or trust shortcut in the sources
+        run: bash lean/verify.sh scan
+
+      - name: Install Lean 4.36.0 from its release archive
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --silent --show-error --retry 3 --output "$LEAN_ARCHIVE" \
+            "https://github.com/leanprover/lean4/releases/download/v4.36.0/$LEAN_ARCHIVE"
+          echo "$LEAN_ARCHIVE_SHA256  $LEAN_ARCHIVE" | sha256sum --check --strict -
+          tar --zstd -xf "$LEAN_ARCHIVE"
+          rm "$LEAN_ARCHIVE"
+          echo "$RUNNER_TEMP/lean-4.36.0-linux/bin" >> "$GITHUB_PATH"
+
+      - name: Pinned dependencies and the official Mathlib cache
+        timeout-minutes: 60
+        run: bash lean/verify.sh prepare
+
+      - name: Compile all 726 modules
+        id: build
+        timeout-minutes: 180
+        run: |
+          set -euo pipefail
+          test ! -e lean/.lake/build
+          bash lean/verify.sh build
+
+      # Each check below needs only the build, so one failure does not hide the other results.
+      - name: Statements, axioms of every theorem, use of the premises
+        id: axioms
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: bash lean/verify.sh axioms
+
+      # Nanoda is the longest check. It runs beside the next four, and its result is read after them.
+      - name: Start Nanoda on the export of the closure
+        id: nanoda
+        if: ${{ !cancelled() && steps.axioms.outcome == 'success' }}
+        run: |
+          (status=0; bash lean/verify.sh nanoda || status=$?; echo "$status" > "$RUNNER_TEMP/nanoda.exit") \
+            > "$RUNNER_TEMP/nanoda.txt" 2>&1 &
+
+      - name: Short statement file against the package, two kernels
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: bash lean/verify.sh comparator
+
+      - name: Kernel replay of the closure at trust level 0
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: bash lean/verify.sh kernel
+
+      - name: Altered inputs that must be rejected
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: bash lean/verify.sh controls
+
+      - name: leanchecker --fresh
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        timeout-minutes: 200
+        run: bash lean/verify.sh fresh
+
+      - name: Result of Nanoda
+        if: ${{ !cancelled() && steps.nanoda.outcome == 'success' }}
+        timeout-minutes: 240
+        run: |
+          set -euo pipefail
+          until [ -s "$RUNNER_TEMP/nanoda.exit" ]; do sleep 20; done
+          cat "$RUNNER_TEMP/nanoda.txt"
+          exit "$(cat "$RUNNER_TEMP/nanoda.exit")"
+
+      - name: Summary, which fails if a phase is missing
+        if: always()
+        run: |
+          set -euo pipefail
+          status=0
+          bash lean/verify.sh summary || status=$?
+          cat "$RUNNER_TEMP/lean-reports/REPORT.md" >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+
+      - name: Upload the reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lean-reports-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/lean-reports/
+          if-no-files-found: error
+          retention-days: 90
+
+  checker:
+    name: Checker and short computation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      RUST_VERSION: 1.100.1
+    steps:
+      - name: Check out the revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.target_ref || github.sha }}
+          persist-credentials: false
+
+      - name: Rust compiler
+        run: |
+          set -euo pipefail
+          echo "REPORTS=$RUNNER_TEMP/checker-reports" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/checker-reports"
+          rustup toolchain install "$RUST_VERSION" --profile minimal --no-self-update
+          rustup default "$RUST_VERSION"
+          { git rev-parse HEAD; rustc --version; c++ --version | head -n 1; python3 --version; uname -srm; nproc; } |
+            tee "$RUNNER_TEMP/checker-reports/environment.txt"
+
+      - name: Quick checks
+        run: bash verify.sh quick
+
+      - name: Recomputation from the text
+        timeout-minutes: 90
+        run: bash verify.sh recheck
+
+      - name: Short computation for 13 to 27 from nothing
+        timeout-minutes: 90
+        run: bash verify.sh short
+
+      - name: The checkout did not change
+        run: test -z "$(git status --porcelain --ignored)"
+
+      - name: Upload the reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: checker-reports-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/checker-reports/
+          if-no-files-found: error
+          retention-days: 90
+
+  replay:
+    name: Complete replay
+    if: ${{ inputs.replay }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      RUST_VERSION: 1.100.1
+    steps:
+      - name: Check out the revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.target_ref || github.sha }}
+          persist-credentials: false
+
+      - name: Rust compiler
+        run: |
+          set -euo pipefail
+          echo "REPORTS=$RUNNER_TEMP/replay-reports" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/replay-reports"
+          rustup toolchain install "$RUST_VERSION" --profile minimal --no-self-update
+          rustup default "$RUST_VERSION"
+          { git rev-parse HEAD; rustc --version; c++ --version | head -n 1; python3 --version; uname -srm; nproc; } |
+            tee "$RUNNER_TEMP/replay-reports/environment.txt"
+
+      - name: Every file agrees with SHA256SUMS
+        run: bash verify.sh integrity
+
+      - name: All thirteen stages from nothing
+        run: bash verify.sh replay
+
+      - name: The checkout did not change
+        run: test -z "$(git status --porcelain --ignored)"
+
+      - name: Upload the reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: replay-reports-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/replay-reports/
+          if-no-files-found: error
+          retention-days: 90

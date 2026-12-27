@@ -1,0 +1,41 @@
+% Written by make_numbers.py from logs/, protocol/ and short/. Do not edit.
+\newcommand{\ReplaySeconds}{12{,}494}
+\newcommand{\CatalogueCount}{38}
+\newcommand{\MutationCount}{41}
+\newcommand{\StageTable}{\begin{tabular}{@{}l@{\ \ }lrr@{\quad}l@{\ \ }lrr@{}}\toprule
+Stage & Subject & Time (s) & Files & Stage & Subject & Time (s) & Files\\\midrule
+\sid{initial} & orders 1--12 & 9.4 & 0 & \sid{twenties} & orders 20--27 & 153.8 & 14\\
+\sid{common} & shared tests & 0.3 & 0 & \sid{three} & type T, \emph{centre} & 1{,}316.6 & 0\\
+\sid{bridge} & Lemma 9.1 & 26.6 & 0 & \sid{five} & at least five sites & 2{,}507.7 & 26\\
+\sid{infinite} & orders from 1000 & 217.5 & 0 & \sid{six} & prefixes, six sites & 1{,}555.6 & 0\\
+\sid{star} & Lemma 11.1 & 13.3 & 0 & \sid{four} & type L, $m=4$ & 4{,}334.3 & 0\\
+\sid{pairs} & type U & 300.6 & 0 & \sid{large} & type L from order 80 & 1{,}898.3 & 7\\
+\sid{teen} & orders 13--19 & 160.1 & 45 & & & &\\
+\bottomrule\end{tabular}}
+\newcommand{\ShortTable}{\begin{tabular}{@{}r@{\quad}rrrr@{\qquad}rrrrr@{}}\toprule
+ & \multicolumn{4}{c}{Part \ref{it:P}} & \multicolumn{5}{c}{Parts \ref{it:L2} and \ref{it:L0}}\\
+$n$ & Positions & Asked & Vertices & Margin & Positions & Left & Asked & Vertices & Margin\\\midrule
+13 & 442 & 59 & 3{,}083 & 7 & 595 & 127 & 331 & 5{,}268 & 1\\
+14 & 546 & 54 & 4{,}144 & 12 & 784 & 157 & 242 & 8{,}142 & 2\\
+15 & 665 & 56 & 4{,}931 & 21 & 1{,}017 & 199 & 252 & 16{,}622 & 1\\
+16 & 800 & 52 & 5{,}018 & 28 & 1{,}280 & 239 & 259 & 35{,}033 & 1\\
+17 & 952 & 55 & 5{,}981 & 32 & 1{,}595 & 271 & 266 & 56{,}703 & 4\\
+18 & 1{,}122 & 40 & 5{,}571 & 37 & 1{,}944 & 301 & 299 & 111{,}148 & 10\\
+19 & 1{,}311 & 58 & 13{,}758 & 37 & 2{,}353 & 357 & 353 & 181{,}486 & 9\\
+20 & 1{,}520 & 22 & 5{,}036 & 47 & 5{,}600 & 627 & 688 & 218{,}637 & 1\\
+21 & 1{,}750 & 28 & 18{,}522 & 49 & 6{,}630 & 591 & 585 & 280{,}195 & 4\\
+22 & 2{,}002 & 22 & 14{,}172 & 57 & 7{,}744 & 629 & 613 & 394{,}540 & 2\\
+23 & 2{,}277 & 18 & 20{,}090 & 59 & 9{,}010 & 688 & 676 & 430{,}880 & 9\\
+24 & 2{,}576 & 12 & 976 & 63 & 15{,}264 & 944 & 1{,}147 & 524{,}518 & 1\\
+25 & 2{,}900 & 13 & 46{,}109 & 61 & 17{,}528 & 1{,}096 & 1{,}247 & 1{,}077{,}564 & 2\\
+26 & 3{,}250 & 10 & 14{,}619 & 65 & 19{,}942 & 1{,}137 & 1{,}199 & 315{,}534 & 2\\
+27 & 3{,}627 & 6 & 9{,}536 & 77 & 22{,}630 & 1{,}223 & 1{,}223 & 359{,}064 & 1\\
+\bottomrule\end{tabular}}
+\newcommand{\LeanChecks}{All checks were made in one run from a copy without compiled files. The logs, with times and memory, are in \sid{logs/lean}.
+\begin{enumerate}[label=(\arabic*),nosep]
+\item \emph{Compilation.} All $726$ modules of the package were compiled from source (18~min), none was taken from a cache. Mathlib came compiled from its official cache.
+\item \emph{Statements and axioms.} The types of the main theorems agree with a stored text. The $16{,}098$ theorems of the package and everything they use, $38{,}715$ declarations, contain no axiom except the three. Only \sid{Plano.cierre}, \sid{Plano.tramo_exacto} and \sid{Summary.reduction} use the premises.
+\item \emph{Kernels.} Lean's kernel accepted these $38{,}715$ declarations again in an empty environment at trust level~$0$ (14~min). The command {\footnotesize\texttt{leanchecker -{}-fresh}} did the same for a module that imports the whole package, with all of the imported part of Mathlib (22~min, 2.7~GB). Nanoda, a kernel written by others in Rust, accepted an export of the $38{,}715$ declarations (113~min).
+\item \emph{Statement.} The file \sid{lean/checks/Challenge.lean} states three theorems without hypotheses in fifty lines. The command \sid{lake comparator} confirms that the package proves exactly these.
+\item \emph{Altered inputs.} $12$ altered copies were rejected, each for the expected reason: a removed theorem, a weaker statement, the reduction without its premises, a changed definition, an unfinished proof, an added axiom, a wrong proof of $P\to Q$ given to both kernels, a changed source file, and incomplete logs.
+\end{enumerate}}

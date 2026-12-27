@@ -1,0 +1,2 @@
+$ reserved/strips.py
+13183 cases, 0 failures

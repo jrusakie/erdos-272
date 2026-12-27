@@ -1,0 +1,52 @@
+% Common preamble. ASCII only.
+\usepackage[T1]{fontenc}
+\usepackage[margin=24mm,top=23mm,bottom=23mm,headheight=14pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{lmodern,amsmath,amssymb,mathtools,amsthm,booktabs,array,longtable,tabularx,xcolor,fancyhdr,microtype,enumitem}
+\usepackage[colorlinks,linktoc=all,bookmarksnumbered,bookmarksopen=false,bookmarksdepth=2]{hyperref}
+\definecolor{ink}{HTML}{123A50}
+\definecolor{fern}{HTML}{006957}
+\hypersetup{linkcolor=ink,urlcolor=fern,citecolor=fern,
+ pdftitle={An independent verification of O'Keefe's exact bound for families with arithmetic progression intersections},
+ pdfauthor={Juan Rusakiewicz Serna},
+ pdfsubject={Erdos problem 272. Independent Researcher, Spain. Correspondence: juan@rusakiewicz.com. ORCID: 0009-0005-3830-8689. Edition 1.0},
+ pdfkeywords={Erdos problem 272, arithmetic progressions, intersecting families, extremal set theory, computer-assisted proof, Lean 4}}
+\newcommand{\edition}{Edition 1.0}
+\newcommand{\editiondate}{27 December 2026}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Erd\H os \#272}
+\fancyhead[R]{\small\sffamily\color{ink}Verification of O'Keefe's exact bound}
+\fancyfoot[L]{\small\sffamily\color{ink}J. Rusakiewicz Serna\quad\textbullet\quad\edition\quad\textbullet\quad\editiondate}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{2pt plus .6pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.06}
+\raggedbottom
+\setlength{\belowcaptionskip}{6pt}
+\setlength{\LTcapwidth}{\linewidth}
+\allowdisplaybreaks[2]
+\setlist{itemsep=2pt,parsep=1pt,topsep=4pt}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\id}[1]{{\small\texttt{\detokenize{#1}}}}
+\newcommand{\sid}[1]{{\footnotesize\texttt{\detokenize{#1}}}}
+% The mark goes to the right margin, on a line of its own if necessary.
+\newcommand{\status}[1]{{\unskip\nobreak\hfil\penalty50\hskip1em\null\nobreak\hfil
+ {\footnotesize\upshape\sffamily\color{fern}[#1]}\parfillskip=0pt\finalhyphendemerits=0\par}}
+\newcommand{\rowhead}[1]{{\sffamily\bfseries\color{ink}#1}}
+\newcommand{\F}{\mathcal F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\floor}[1]{\lfloor #1\rfloor}
+\newcommand{\ceil}[1]{\lceil #1\rceil}
+\newcommand{\hull}[1]{\langle #1\rangle}
+\newcommand{\pos}[1]{(#1)_{+}}

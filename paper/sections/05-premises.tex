@@ -1,0 +1,45 @@
+\section{The eighteen statements}\label{sec:premises}
+
+Table~\ref{tab:premises} lists everything that Theorem~\ref{thm:tree} assumes. The first column is the name of the field of the Lean structure
+\sid{Erdos272.Plano.Pendiente}. The field names are Spanish words, translated in the second column. All of them are statements of O'Keefe's article with explicit hypotheses. Numbers in the
+fourth column refer to version~1 of~\cite{okeefe}, and the fifth column names the stage of his verifier that does the finite part. The notation is that of Section~\ref{sec:cases}.
+
+{\small
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.135\linewidth}>{\raggedright\arraybackslash}p{0.40\linewidth}>{\raggedright\arraybackslash}p{0.085\linewidth}>{\raggedright\arraybackslash}p{0.175\linewidth}>{\raggedright\arraybackslash}p{0.095\linewidth}@{}}
+\caption{The premises of Theorem~\ref{thm:tree}. ``Impossible'' means that no strict family of this kind exists.}\label{tab:premises}\\
+\toprule
+Lean field & Statement & Orders & Proof in \cite{okeefe} & Stage\\
+\midrule
+\endfirsthead
+\toprule
+Lean field & Statement & Orders & Proof in \cite{okeefe} & Stage\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\sid{puentes} & \emph{Bridge.} If $m\ge4$ and some site has omitters, all with at least $\beta(n)$ elements, then $\card\F\le B(n)$. With $\beta'(n)$ in place of $\beta(n)$, $\card\F\le B(n)-(n-1)$. & 21--299 & Lemma 9.1 & bridge\\
+\sid{estrellas} & \emph{Star.} If some site has omitters, all with at least $\sigma(n)$ elements, then $\card\F\le B(n)$. & 21--299 & Lemma 11.1 & star\\
+\sid{veinte} & \emph{Twenties.} The bundle of Section~\ref{sec:cases-short}. & 21--27 & Sections 9, 14--19, 21 & pairs, teen, twenties, three, five, four, bridge\\
+\sid{u_vacio} & \emph{U, empty.} Type U with $H_3=\varnothing$ is impossible. & 28--43 & Section 14.4 & pairs\\
+\sid{u_uno} & \emph{U, one.} Type U with $\card{H_3}=1$ and $s<\sigma(n)$ is impossible. & 28--51 & Section 14.6 & pairs\\
+\sid{u_dos} & \emph{U, two.} Type U with $\card{H_3}=2$ and $s<\sigma(n)$ is impossible. & 28--299 & Section 14.5 & pairs\\
+\sid{centro_corto} & \emph{Centre.} $\card{H_3}=1$ and $s<\sigma(n)$ are impossible if every pair has two omitters. & 28--51 & Lemma 19.2 & three\\
+\sid{centro_largo} & \emph{Centre.} $\card{H_3}=1$ and $s<\sigma(n)$ are impossible. & 52--299 & Lemma 19.2 & three\\
+\sid{t_vacio} & \emph{T, empty.} Type T with $H_3=\varnothing$ is impossible. & 28--73 & Section 19.3 & three\\
+\sid{t_ancho} & \emph{T, wide.} Type T with $\card{H_3}\ge2$ and $s<\beta'(n)$ is impossible. & 28--299 & Section 19.4, Lemma 19.9 & three\\
+\sid{seis} & \emph{Prefixes.} (a) If $m\ge4$ and all rows with at most $6$ elements share a pair, $\card\F\le B(n)$. (b) Upper bounds for $r$ in terms of $m$. (c) If $m\ge6$, then $m=6$ and $r\le7$, not $r=s=7$. &
+ (a) 37--49, (b), (c) 50--79 & Lemmas 20.1, 20.8, 20.9, Prop. 20.5 & six\\
+\sid{filas28} & \emph{Long rows.} $\sum_R\max(14\,[\card R\ge6],f(R))\le D_3(n)+1381$ for every legal family. & $n\le28$ & Lemma 17.3 & five\\
+\sid{filas37} & \emph{Long rows.} $\sum_R\max(15\,[\card R\ge6],f(R))\le D_3(n)+2151$ for every legal family. & $n\le37$ & Lemma 17.3 & five\\
+\sid{l_cuatro} & \emph{L, four.} Type L with $m=4$, $s<\beta(n)$ and $r\le5$ ($n\le37$) or $r\le6$ is impossible. & 28--79 & Prop. 21.1 & four\\
+\sid{l_cinco} & \emph{L, five.} Type L with $m=5$, $s<\beta(n)$, $r\le5$ is impossible. & 28--36 & Prop. 17.1 (1) & five\\
+\sid{l_cinco_medio} & \emph{L, five.} Type L with $m=5$, $s<\beta(n)$ and either $r\le6$, or $n\ge50$ and $r=s=7$, is impossible. & 37--79 & Prop. 17.1 (2) & five, six\\
+\sid{l_seis} & \emph{L, six.} Type L with $m=6$, $s<\beta(n)$, $r\le7$ ($r=6$ if $n\le49$), not $r=s=7$, is impossible. & 39--79 & Prop. 20.10 & six\\
+\sid{l_grande} & \emph{L, large.} Type L with $s<\beta(n)$ is impossible. & 80--299 & Prop. 22.1 & large\\
+\end{longtable}}
+
+In the two statements on long rows, $f(R)$ is the number of intrinsic triples of $R$ and $D_3(n)=\binom n3-\floor{(n-1)^2/4}$ is the number of crooked triples on the board. The article states them at the order of the certificate and uses separate certificates
+at $35$ and $38$. Those two are already Lean theorems here, with the certificates checked by the kernel. The same certificate is valid on a smaller board, because neither the rows nor the hulls contained in rows use further sites.
+
+The premises are not independent facts of the same weight. The most expensive ones are \sid{l_cuatro} and \sid{l_cinco_medio}, which with \sid{filas28} and \sid{filas37} take more than half of the running time, and \sid{l_grande}, which has the longest proof.

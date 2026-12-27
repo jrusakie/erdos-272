@@ -1,0 +1,15 @@
+board 13 rootcases 19890 coarse 3289 tables 36086 inner 12708 survivors 857 cpu 0.019662
+REJECT P no process output
+REJECT P no footer
+REJECT P footer only
+REJECT P duplicate
+REJECT P missing inner
+REJECT P interchanged
+REJECT P extra
+REJECT P domain
+REJECT P endpoint
+REJECT P price
+cover P 13 442 64 59
+accepted {'P': 59} failed attempts 0
+13 59 79505 3083 75 7
+finished P 13 0.849

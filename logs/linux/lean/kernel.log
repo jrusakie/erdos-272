@@ -1,0 +1,84 @@
+EXCLUDED Cert.sumaArbol._unsafe_rec
+EXCLUDED Cert.reglasDe._unsafe_rec
+EXCLUDED Cert.emp._unsafe_rec
+EXCLUDED Cert.mcm._unsafe_rec
+EXCLUDED Cert.hexNat._unsafe_rec
+EXCLUDED Cert.arbolDe._unsafe_rec
+EXCLUDED Cert.Arbol.ctorIdx._impl
+EXCLUDED Cert.cruces._unsafe_rec
+EXCLUDED Cert.hojas._unsafe_rec
+EXCLUDED Erdos272.Plano.lenAccum._unsafe_rec
+EXCLUDED _private.Explora.RaizDatos.0.Erdos272.Plano.Raiz.rama._unsafe_rec
+EXCLUDED Erdos272.Plano.Raiz.Tree.ctorIdx._impl
+EXCLUDED Erdos272.Plano.Raiz.Tree.Has._unsafe_rec
+EXCLUDED Erdos272.Check.check._unsafe_rec
+EXCLUDED Erdos272.Check.Tree.ctorIdx._impl
+EXCLUDED Erdos272.Check.each._unsafe_rec
+EXCLUDED Erdos272.Check.chain12._unsafe_rec
+EXCLUDED Erdos272.Check.bits._unsafe_rec
+EXCLUDED Erdos272.Check.maskRun._unsafe_rec
+EXCLUDED Erdos272.Check.stable._unsafe_rec
+EXCLUDED Erdos272.Cross.marks._unsafe_rec
+EXCLUDED Erdos272.Cross.check._unsafe_rec
+EXCLUDED Erdos272.Cross.block._unsafe_rec
+EXCLUDED Erdos272.Cross.rest._unsafe_rec
+EXCLUDED Erdos272.Cross.totalCap._unsafe_rec
+EXCLUDED Erdos272.Balance.high._unsafe_rec
+EXCLUDED Erdos272.Check.Forest.ctorIdx._impl
+EXCLUDED Erdos272.Check.validate._unsafe_rec
+EXCLUDED Erdos272.Check.avoid._unsafe_rec
+EXCLUDED Erdos272.Cross.Solver.bundles._unsafe_rec
+EXCLUDED Erdos272.Cross.Solver.cells._unsafe_rec
+EXCLUDED Erdos272.Cross.Solver.Plan.ctorIdx._impl
+EXCLUDED Erdos272.Cross.Solver.verify._unsafe_rec
+EXCLUDED Erdos272.Cross.Solver.Fan.ctorIdx._impl
+EXCLUDED Erdos272.Cross.Solver.verifyFan._unsafe_rec
+EXCLUDED Erdos272.Check.atLeast._unsafe_rec
+EXCLUDED Erdos272.Balance.column._unsafe_rec
+EXCLUDED Erdos272.Balance.cop._unsafe_rec
+EXCLUDED Erdos272.Scale.check._unsafe_rec
+EXCLUDED Erdos272.Scale.total._unsafe_rec
+EXCLUDED Erdos272.Density.fee._unsafe_rec
+EXCLUDED Erdos272.Density.linear._unsafe_rec
+EXCLUDED Erdos272.Density.quad._unsafe_rec
+EXCLUDED Erdos272.Check.fan._unsafe_rec
+EXCLUDED Erdos272.Stock.invPrefix._unsafe_rec
+EXCLUDED Erdos272.Stock.accumInv._unsafe_rec
+EXCLUDED Erdos272.Stock.accum._unsafe_rec
+INVENTORY 726 modules 19191 declarations 26 expected 47 excluded
+THEOREMS 16098 of this package; 336 other declarations are used by none of them
+CLOSURE 38715 declarations 1405043 references axioms [Quot.sound, Classical.choice, propext]
+REGENERATED 38715 TRUST 0 IMPORTS 0
+REPLAYED thm Erdos272.lower_bound
+REPLAYED thm Erdos272.Summary.small
+REPLAYED thm Erdos272.exact_8000
+REPLAYED thm Erdos272.Summary.reduction
+REPLAYED thm Erdos272.Plano.cierre
+REPLAYED thm Erdos272.centered_upper
+REPLAYED thm Erdos272.two_members_upper
+REPLAYED thm Erdos272.Plano.tramo_exacto
+REPLAYED thm Erdos272.Plano.u_vacio_alto
+REPLAYED thm Erdos272.Plano.t_vacio_alto
+REPLAYED thm Erdos272.Plano.filas_seis
+REPLAYED thm Erdos272.Plano.rr_cinco
+REPLAYED thm Erdos272.Plano.ligera
+REPLAYED thm Erdos272.Plano.doble
+REPLAYED thm Erdos272.Plano.tasas
+REPLAYED thm Erdos272.Plano.encierro
+REPLAYED thm Erdos272.Plano.raices
+REPLAYED thm Erdos272.Wu.sparse
+REPLAYED thm Erdos272.Reja.soporte
+REPLAYED thm Erdos272.Reja.aspera
+REPLAYED thm Erdos272.Reja.rejilla
+REPLAYED thm Erdos272.Reserva.reservado
+REPLAYED def Erdos272.IsArithInterSet
+REPLAYED def Erdos272.maxArithInterCard
+REPLAYED def Erdos272.erdos_272.answer
+REPLAYED ind Erdos272.Plano.Pendiente
+CONTROL Erdos272.Summary.reduction exact copy accepted
+CONTROL Erdos272.Summary.reduction altered type rejected declTypeMismatch
+CONTROL Erdos272.Summary.reduction altered proof rejected declTypeMismatch
+CONTROL Erdos272.Summary.small exact copy accepted
+CONTROL Erdos272.Summary.small altered type rejected declTypeMismatch
+CONTROL Erdos272.Summary.small altered proof rejected declTypeMismatch
+REPLAY PASS 26 19191 38715

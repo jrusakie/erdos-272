@@ -1,0 +1,4 @@
+$ large/corners.py checker/check/large/corners.rs 870 3100
+example of the article, n = 65: 208
+870 cases by definition, 0 different
+3100 families, 6200 bounds, 844 equalities, 0 violated

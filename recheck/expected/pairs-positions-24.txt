@@ -1,0 +1,3 @@
+$ pairs/compare.py positions pairs/positions.cpp 24 24
+order 24 placements 2576 cases 540960 survivors 44 groups 12 | stored placements 2576 groups 12 different 0
+different 0

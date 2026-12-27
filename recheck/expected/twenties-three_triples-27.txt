@@ -1,0 +1,2 @@
+$ twenties/three_triples.cpp 27
+n=27 part 0 of 1: 18971628 placements, 315685 need a colouring (694210 with pivots), at most 343 colours, B=358, 0 open

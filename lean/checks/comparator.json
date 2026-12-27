@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Explora.Conclusion",
+  "theorem_names": [
+    "Erdos272.lower_bound",
+    "Erdos272.Summary.small",
+    "Erdos272.exact_8000"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_kernels": {"nanoda": ["nanoda_bin"]}
+}

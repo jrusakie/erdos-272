@@ -1,0 +1,89 @@
+rustc 1.100.1 (20ddd0171 2026-11-25)
+c++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Python 3.12.3
+Linux 6.8.0-142-generic aarch64
+INTEGRITY PASS 1392 files 10f653009199528ac77c3d0aafdcfe4f73a197f7b47ceb27193b07e47cd2266d
+LINKS PASS 84 relative links
+302 files of version 1: 296 identical, 6 identical after undoing protocol.diff
+line ends changed from CRLF to LF in 4 of them
+added: check/common/gates.py check/common/receipts.json
+PASS checker is version 1 plus protocol.diff
+n=1  exhaustive maximum 1  formula 1  nodes 2  ok
+n=2  exhaustive maximum 2  formula 2  nodes 3  ok
+n=3  exhaustive maximum 4  formula 4  nodes 5  ok
+n=4  exhaustive maximum 7  formula 7  nodes 8  ok
+n=5  exhaustive maximum 12  formula 12  nodes 15  ok
+n=6  exhaustive maximum 17  formula 17  nodes 67  ok
+n=7  exhaustive maximum 23  formula 23  nodes 396  ok
+n=8  exhaustive maximum 30  formula 30  nodes 5238  ok
+n=9  exhaustive maximum 39  formula 39  nodes 39580  ok
+Szabo family checked member by member for n = 1..25
+PASS small orders
+PASS short evidence read again, 38 damaged records refused
+ok    star, 21..299: the threshold in Lean is the threshold of the checker
+ok    three:center, 28..239: s runs at least to threshold - 1
+ok    three:center, 240..299: the bound of a group reaches threshold - 1 in the whole group
+ok    three:center, 28..299: s <= n - 3 in the whole range
+ok    T with |H_3| >= 2, 28..299: s runs at least to threshold - 1
+ok    large, 80..299: s runs at least to threshold - 1
+ok    large: the ranges of orders are contiguous from 80 to 999
+ok    L, 28..79: 12904 states (n,m,r,s), 0 not covered
+      one rule deleted at one order: 1109 deletions leave a gap, 3 do not
+      covered twice: five.distinguished at orders [34, 35, 36]
+ok    control: a deleted rule is noticed
+ok    T with |H_3| >= 2, 28..299: 115576 states (n,r,s,several), 0 not covered
+ok    pairs.one, 28..51: positions (L,w,g,s) as logged at 24 orders, total 5191512
+ok    pairs.both, 28..999: boxes (b,w,a) as logged at 12 cuts, total 1649294702
+ok    pairs.both, 13..27: boxes as logged
+ok    pairs.direct, 28..57: positions (x,Y,p) with x <= p <= Y, 458955
+ok    three.links, 13..27: positions (l,w,s) with 4 <= s <= n-3 as logged
+ok    pairs.two, 13..27: placements as logged
+ok    pairs.star, 13..27: placements as logged
+ok    three.empty: every order 28..73
+ok    three.ranges: the groups of orders are contiguous from 106
+ok    four, 28..79: cases at each (n,k) as logged, total 3183
+ok    six: general bounds: every order 39..79
+ok    six: narrow: every order 39..61
+ok    five: distinguished: every order 34..79
+ok    five: seven: every order 50..79
+PASS positions: 24 checks
+ 1. common            <- (general lemmas only)
+ 2. bridge            <- (general lemmas only)
+ 3. reserved          <- (general lemmas only)
+ 4. palette           <- (general lemmas only)
+ 5. gain6             <- (general lemmas only)
+ 6. prefix            <- (general lemmas only)
+ 7. pair              <- (general lemmas only)
+ 8. reserve 20-23     <- (general lemmas only)
+ 9. initial 1-12      <- common [initial.tex:82]
+10. star 15+          <- common [star.tex:47], bridge [star.tex:51]
+11. multi 13-27       <- common [pairs.tex:10]
+12. shortpair 13-27   <- multi 13-27 [three/links.tex:626], common [three/links.tex:629]
+13. U 13-27           <- initial 1-12 [pairs.tex:7], multi 13-27 [pairs.tex:177], shortpair 13-27 [pairs.tex:180]
+14. centre3           <- U 13-27 [teen.tex:8]
+15. U 28-51           <- star 15+ [pairs.tex:692], reserved [pairs.tex:873]
+16. center 52+        <- star 15+ [three/links.tex:72], reserved [three/links.tex:223]
+17. U 52+             <- center 52+ [pairs.tex:677], star 15+ [pairs.tex:931]
+18. center 28-51      <- U 28-51 [three/links.tex:375], star 15+ [three/links.tex:72], reserved [three/links.tex:223]
+19. T 13-19           <- U 13-27 [teen.tex:8], centre3 [teen.tex:15]
+20. lower 24-27       <- common [four.tex:31]
+21. five(1) 20-36     <- common [five/final.tex:117], bridge [five/final.tex:69]
+22. commonpair 24-27  <- pair [twenties/centre.tex:19]
+23. L 20-27           <- five(1) 20-36 [twenties/centre.tex:129], reserve 20-23 [twenties/centre.tex:129], pair [twenties/centre.tex:121], lower 24-27 [twenties/centre.tex:122], commonpair 24-27 [twenties/centre.tex:126]
+24. shortlinks 20-27  <- U 13-27 [three/links.tex:627], common [three/links.tex:629]
+25. shortstar 20-27   <- common [three/positions.tex:428], bridge [three/positions.tex:430]
+26. T 20-27           <- U 13-27 [twenties.tex:14], reserve 20-23 [twenties/centre.tex:135], bridge [twenties/centre.tex:139], lower 24-27 [twenties/centre.tex:144], commonpair 24-27 [twenties/centre.tex:145], centre3 [twenties/centre.tex:154], shortlinks 20-27 [twenties/links.tex:40], shortstar 20-27 [twenties/links.tex:44]
+27. T 28-51           <- U 28-51 [three.tex:51], center 28-51 [three.tex:55], bridge [three/thresholds.tex:26]
+28. T 52+             <- U 52+ [three.tex:51], center 52+ [three.tex:55], bridge [three/thresholds.tex:26]
+29. five(2) 37-79     <- common [five/seven.tex:4], bridge [five/seven.tex:4], gain6 [five/seven.tex:8], prefix [five/seven.tex:9], palette [five/seven.tex:24]
+30. four 28-79        <- common [four.tex:31], bridge [four.tex:47], gain6 [four.tex:58], prefix [four.tex:59], palette [four.tex:62], five(1) 20-36 [four.tex:233]
+31. six 37-79         <- bridge [six.tex:427], gain6 [six.tex:1247], prefix [six.tex:1005]
+32. large 80-999      <- common [large.tex:1625], bridge [large.tex:1627]
+33. main 1-999        <- initial 1-12 [join.tex:19], U 13-27 [join.tex:21], U 28-51 [join.tex:21], U 52+ [join.tex:21], T 13-19 [join.tex:22], T 20-27 [join.tex:23], L 20-27 [join.tex:23], T 28-51 [join.tex:25], T 52+ [join.tex:25], five(1) 20-36 [join.tex:40], five(2) 37-79 [join.tex:41], four 28-79 [join.tex:41], six 37-79 [join.tex:41], large 80-999 [join.tex:42]
+control: "U 28-51 uses center 28-51" gives the cycle U 28-51 -> center 28-51 -> U 28-51
+control: "multi 13-27 uses shortlinks 20-27" gives the cycle U 13-27 -> multi 13-27 -> shortlinks 20-27 -> U 13-27
+PASS order: 33 results, 78 uses, no cycle
+numbers.tex agrees with the logs
+PASS actual positive and adversarial worker checks
+QUICK PASS
+STEP quick passed in 86 s

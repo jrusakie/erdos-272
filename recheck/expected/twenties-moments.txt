@@ -1,0 +1,13 @@
+$ twenties/moments.py
+20 inequality yes, common_pair yes, no_quartet yes
+21 inequality yes, common_pair yes, no_quartet yes
+22 inequality yes, common_pair yes, no_quartet yes
+23 inequality yes, common_pair yes, no_quartet yes
+24 largest discount at h > 9 D0: 574.0138, 578.6213 against Z = 579
+24 row_inequalities yes, coefficients yes, no_common_site yes, discount yes, few_quartets yes, common_pair yes, no_quartet yes
+25 largest discount at h > 9 D0: 598.8476, 603.1311 against Z = 604
+25 row_inequalities yes, coefficients yes, no_common_site yes, discount yes, few_quartets yes, common_pair yes, no_quartet yes
+26 largest discount at h > 9 D0: 572.3792, 577.4834 against Z = 578
+26 row_inequalities yes, coefficients yes, no_common_site yes, discount yes, few_quartets yes, common_pair yes, no_quartet yes
+27 largest discount at h > 9 D0: 840.1579 against Z = 841
+27 row_inequalities yes, coefficients yes, no_common_site yes, discount yes, few_quartets yes, common_pair yes, no_quartet yes

@@ -1,0 +1,24 @@
+$ large/families.py 100
+100 families
+key 0: 400 tests, 0 violated, 0 not applicable, least slack 0
+key 1: 600 tests, 0 violated, 0 not applicable, least slack 430
+key 2: 200 tests, 0 violated, 0 not applicable, least slack 26
+key 4: 2169 tests, 0 violated, 231 not applicable, least slack 0
+key 5: 2394 tests, 0 violated, 6 not applicable, least slack 0
+key 7: 1972 tests, 0 violated, 428 not applicable, least slack 363
+key 8: 1862 tests, 0 violated, 538 not applicable, least slack 446
+key 10: 156 tests, 0 violated, 2244 not applicable, least slack 913
+key 11: 600 tests, 0 violated, 0 not applicable, least slack 120
+key 12: 400 tests, 0 violated, 0 not applicable, least slack 1
+key 13: 118 tests, 0 violated, 2282 not applicable, least slack 564
+key 16: 0 tests, 0 violated, 2400 not applicable
+key 17: 1104 tests, 0 violated, 1296 not applicable, least slack 354
+key 18: 184 tests, 0 violated, 216 not applicable, least slack 1734
+key 19: 0 tests, 0 violated, 2400 not applicable
+key 20: 0 tests, 0 violated, 2400 not applicable
+key 21: 0 tests, 0 violated, 200 not applicable
+key 23: 92 tests, 0 violated, 1108 not applicable, least slack 444
+key 24: 450 tests, 0 violated, 550 not applicable, least slack 433
+key 25: 0 tests, 0 violated, 600 not applicable
+key 26: 0 tests, 0 violated, 200 not applicable
+key pivot: 37 tests, 0 violated, 0 not applicable, least slack 4

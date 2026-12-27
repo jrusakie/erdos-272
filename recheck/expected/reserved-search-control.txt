@@ -1,0 +1,284 @@
+$ reserved/search.cpp two 1
+two k=4 n=6 h=0 seed=1 margins 0 0 0 0
+two k=4 n=6 h=0 seed=2 margins 0 0 0 0
+two k=4 n=6 h=2 seed=1 margins 2 2 2 2
+  family with a positive margin: {0,1,2,3} {-2,-1,0} {-2,-1,0,3} {-2,-1,0,2} {-2,0,1,2}
+two k=4 n=6 h=2 seed=2 margins 2 2 2 2
+  family with a positive margin: {-2,2,3} {-2,0,1,2} {0,1,2,3} {-2,-1,0,3} {-2,-1,0,2}
+two k=4 n=7 h=2 seed=1 margins 2 2 2 2
+  family with a positive margin: {-2,0,1,2} {-2,-1,0,3} {0,1,2,3} {0,1,2,4} {0,1,2} {-2,-1,0,2} {-2,1,4} {-1,2,4} {-2,-1,0,4}
+two k=4 n=7 h=2 seed=2 margins 2 2 2 2
+  family with a positive margin: {-2,0,1,2} {-2,-1,0,3} {-2,-1,0,4} {0,1,2,4} {0,2,3,4} {-2,1,4} {-1,1,3} {-1,2,3,4} {-2,2,3} {-2,1,3} {-2,-1,0,2}
+two k=4 n=7 h=3 seed=1 margins 2 2 2 2
+  family with a positive margin: {-3,-2,-1,0} {-2,0,1,2} {-2,-1,0,2} {-3,0,2,3} {-1,1,2,3} {-3,0,1,3} {-3,1,2} {-3,-2,-1,0,3}
+two k=4 n=7 h=3 seed=2 margins 2 2 2 2
+  family with a positive margin: {-3,0,1,2} {-2,0,1,2} {-1,0,1,3} {-2,0,2,3} {-2,-1,1,3} {-2,-1,0,2} {-3,-2,-1,0}
+two k=4 n=8 h=3 seed=1 margins 3 3 3 3
+  family with a positive margin: {-2,0,1,2} {-3,-1,0,3} {0,1,2,3} {-3,0,3,4} {-3,-2,0,3} {-2,-1,0,2} {0,1,2,4} {-3,0,1,2} {2,3,4} {-2,-1,0,4}
+two k=4 n=8 h=3 seed=2 margins 3 3 3 3
+  family with a positive margin: {-2,-1,0,2} {0,1,2,4} {-2,-1,0,4} {-3,-1,0,3} {-3,0,1,3} {-2,0,1,2} {-3,-2,0,3} {0,1,2} {-3,0,2,3} {-3,-2,-1,1} {-3,0,3,4}
+two k=4 n=8 h=2 seed=1 margins 2 2 2 2
+  family with a positive margin: {-2,-1,0,5} {-2,0,1,2} {-1,0,1,3} {0,1,2,5} {0,1,2,4} {-2,0,2,3} {-2,-1,0,2} {0,3,4,5} {-1,0,1} {-2,1,3} {-2,-1,0,4}
+two k=4 n=8 h=2 seed=2 margins 2 2 2 2
+  family with a positive margin: {-2,-1,0,3} {-2,0,1,2} {0,2,3,4} {-2,-1,0,4} {-2,-1,0,2} {0,1,3,5} {0,2,4,5} {-2,3,4,5} {-1,1,2,3} {0,1,2,4} {-2,-1,0,5}
+two k=4 n=9 h=3 seed=1 margins 2 2 2 2
+  family with a positive margin: {-2,0,1,2} {0,1,2,4} {-3,-2,-1,0} {-3,0,1,3} {-3,0,2,3} {-2,-1,0,2} {-3,0,3,5} {-3,0,3,4} {-3,-2,-1,0,3} {-2,-1,0,4} {0,1,2,5} {-2,-1,0} {-2,-1,0,5}
+two k=4 n=9 h=3 seed=2 margins 2 2 2 2
+  family with a positive margin: {0,1,2,3} {-3,0,3,5} {-3,-2,0,3} {-2,0,1,2} {-3,0,3,4} {-3,-1,0,3} {0,1,2,4} {-1,0,1,5} {0,2,4,5} {-2,-1,0,2} {-3,0,1,2,3} {-2,-1,0,4}
+two k=4 n=9 h=4 seed=1 margins 4 4 4 4
+  family with a positive margin: {-4,0,2,4} {-4,-1,0,1} {-3,0,3,4} {-2,0,1,2} {-4,-3,0,3} {-4,-2,0,4} {-3,0,2,3} {-3,0,1,3} {-3,-2,0,3} {-3,-1,0,3} {-4,0,4} {0,2,4} {-2,-1,0} {0,1,2,4} {-3,0,3} {-2,-1,0,2}
+two k=4 n=9 h=4 seed=2 margins 4 4 4 4
+  family with a positive margin: {0,1,2,4} {-3,-2,-1,0} {-3,0,1,3} {-3,-2,-1,0,3} {-2,-1,0,2} {-3,0,2,4} {0,2,3,4} {-2,-1,0,4} {-4,-3,0,3} {-2,2,3,4} {0,1,2} {-4,-1,2,3,4} {-4,-2,-1,0} {-2,0,1,2} {-2,0,2} {-4,0,1,2}
+two k=3 n=6 h=0 seed=1 margins 1 1 1 1
+  family with a positive margin: {0,4,5} {0,1,2,3} {0,1,2,5} {3,4,5} {0,1,2,4} {0,2,4} {0,3,5} {2,3,4} {2,3,4,5} {0,3,4}
+two k=3 n=6 h=0 seed=2 margins 1 1 1 1
+  family with a positive margin: {0,1,5} {0,2,4,5} {0,3,5} {2,3,5} {1,2,3} {0,3,4} {0,1,2,3} {0,1,2,4}
+two k=3 n=6 h=2 seed=1 margins 2 2 2 2
+  family with a positive margin: {-2,-1,0,2} {-1,0,1} {-2,0,2} {-2,0,2,3} {-2,0,1,2} {-1,0,1,3}
+two k=3 n=6 h=2 seed=2 margins 2 2 2 2
+  family with a positive margin: {-2,0,1,2} {-2,0,2} {-2,-1,0,2} {0,1,2} {-1,2,3} {-1,0,1,3} {-2,0,2,3}
+two k=3 n=7 h=2 seed=1 margins 3 3 3 3
+  family with a positive margin: {-2,-1,0,4} {-2,0,1,2} {-2,-1,0,2} {-1,0,1,3} {0,1,2,4} {0,1,2} {0,2,3,4} {-2,0,2} {-2,0,3}
+two k=3 n=7 h=2 seed=2 margins 3 3 3 3
+  family with a positive margin: {-2,-1,0,2} {-1,0,1,3} {0,2,4} {-2,0,2,4} {-2,0,2} {-2,0,1,2} {2,3,4} {-1,0,4} {0,1,2,4} {-2,0,2,3} {-2,3,4} {0,3,4}
+two k=3 n=7 h=3 seed=1 margins 2 2 2 2
+  family with a positive margin: {0,1,2} {-3,0,1,3} {-3,-1,0,3} {-3,-2,0,3} {-3,0,2,3} {-2,-1,0,2} {-3,0,3} {-2,0,1,2}
+two k=3 n=7 h=3 seed=2 margins 2 2 2 2
+  family with a positive margin: {-2,0,1,2} {-2,-1,0} {0,2,3} {-3,0,1,2} {-3,-2,0,3} {-3,-1,1,3} {-3,-1,0} {-1,0,1,3} {-2,-1,0,2}
+two k=3 n=8 h=3 seed=1 margins 3 3 3 3
+  family with a positive margin: {-2,-1,0,2} {-3,0,1,3} {-2,0,2} {-3,0,2,3} {0,1,2,4} {-2,-1,0,4} {-3,0,4} {-2,0,1,2} {-3,-2,4} {-3,-1,0,3} {-3,-2,0} {-2,0,3} {0,3,4}
+two k=3 n=8 h=3 seed=2 margins 3 3 3 3
+  family with a positive margin: {-2,-1,0,2} {0,1,2,4} {-2,-1,0,4} {-3,0,3,4} {-3,0,2,3} {-3,0,1,3} {-2,-1,0} {-3,-2,-1,0} {-3,-2,-1,0,3} {-3,0,3} {-2,0,1,2}
+two k=3 n=8 h=2 seed=1 margins 3 3 3 3
+  family with a positive margin: {0,2,3,4} {0,1,2,4} {-2,0,1,2} {-2,-1,0,5} {-2,-1,0,2} {0,1,3} {-2,-1,0,3} {0,3,5} {0,1,2,5} {0,4,5} {0,1,2} {-1,1,3,4} {-2,-1,0,4}
+two k=3 n=8 h=2 seed=2 margins 3 3 3 3
+  family with a positive margin: {-1,0,1,3} {-2,0,2,3} {-2,0,1,2} {-2,-1,0,5} {-2,0,4} {0,1,2,4} {0,2,4,5} {-2,-1,0,2} {0,3,4} {0,1,5} {-1,0,4} {0,3,5}
+two k=3 n=9 h=3 seed=1 margins 3 3 3 3
+  family with a positive margin: {-2,0,1,2} {0,1,2,4} {0,2,4,5} {-2,-1,0,5} {-1,0,1,3} {-3,-1,0,1} {0,3,4} {0,1,5} {-3,-2,1,4} {-3,0,2,3} {-3,-2,0,3} {-2,-1,0,2} {-2,-1,0,4} {-3,0,3,5} {-1,0,1} {-2,1,3,4} {-2,0,2} {-3,0,4}
+two k=3 n=9 h=3 seed=2 margins 3 3 3 3
+  family with a positive margin: {-2,-1,0,2} {-3,-1,0,3} {-3,0,1,3} {-1,0,1,5} {-2,0,1,2} {0,2,4,5} {0,1,2,4} {-3,0,2,3} {-2,-1,0,4} {-3,0,3,4} {-3,0,3,5} {-3,-2,0,3} {-2,0,5}
+two k=3 n=9 h=4 seed=1 margins 6 6 6 6
+  family with a positive margin: {-3,-1,0,3} {-4,-2,0,4} {-4,-2,0,3} {-3,0,3,4} {-4,-3,-2,0} {-3,0,2,3} {-3,0,1,3} {-4,0,2,4} {-4,-2,-1,0} {-4,0,1} {-2,0,1,2} {-2,-1,0,2} {-3,0,3} {-4,-1,2,3} {0,1,2,4} {-1,0,4}
+two k=3 n=9 h=4 seed=2 margins 6 6 6 6
+  family with a positive margin: {-4,-3,0,3} {-3,0,2,4} {-3,-1,0,3} {-3,0,1,3} {0,2,3,4} {-3,-2,0,3} {-4,-2,-1,0} {0,1,2,4} {-4,-2,0,4} {-2,0,1,2} {-2,-1,0,2} {-4,0,2,4} {-3,0,3} {-4,0,4} {0,2,4} {-1,0,4} {-4,0,1}
+two control 1: 32 runs, largest margin 6, 30 runs with a positive margin
+$ reserved/search.cpp nested 1
+nested k=4 n=8 h=0 seed=1 margins 0 -5 -15 -33
+nested k=4 n=8 h=0 seed=2 margins 0 -7 -16 -29
+nested k=4 n=9 h=1 seed=1 margins 0 -10 -22 -
+nested k=4 n=9 h=1 seed=2 margins 0 -8 -18 -
+nested k=4 n=10 h=1 seed=1 margins 0 -10 -25 -
+nested k=4 n=10 h=1 seed=2 margins 0 -12 -30 -48
+nested k=4 n=11 h=2 seed=1 margins 0 -13 -31 -
+nested k=4 n=11 h=2 seed=2 margins 0 -13 -41 -60
+nested k=3 n=8 h=0 seed=1 margins 0 -5 -14 -26
+nested k=3 n=8 h=0 seed=2 margins 0 -7 -15 -25
+nested k=3 n=9 h=1 seed=1 margins 0 -10 -17 -34
+nested k=3 n=9 h=1 seed=2 margins 0 -11 -16 -33
+nested k=3 n=10 h=1 seed=1 margins 0 -10 -25 -
+nested k=3 n=10 h=1 seed=2 margins 0 -12 -22 -
+nested k=3 n=11 h=2 seed=1 margins 0 -13 -34 -
+nested k=3 n=11 h=2 seed=2 margins 0 -13 -26 -
+nested control 1: 16 runs, largest margin 0, 0 runs with a positive margin
+$ reserved/search.cpp missing 1
+missing k=4 n=6 h=0 seed=1 margins 0 - - -
+missing k=4 n=6 h=0 seed=2 margins 0 - - -
+missing k=4 n=6 h=2 seed=1 margins 0 0 - -
+missing k=4 n=6 h=2 seed=2 margins 0 0 - -
+missing k=4 n=7 h=2 seed=1 margins 0 0 - -
+missing k=4 n=7 h=2 seed=2 margins 0 0 - -
+missing k=4 n=7 h=3 seed=1 margins 0 0 0 -
+missing k=4 n=7 h=3 seed=2 margins 0 0 0 -
+missing k=4 n=8 h=3 seed=1 margins 0 -4 -4 -
+missing k=4 n=8 h=3 seed=2 margins 0 -1 -1 -
+missing k=4 n=8 h=2 seed=1 margins 0 -3 - -
+missing k=4 n=8 h=2 seed=2 margins 0 0 - -
+missing k=4 n=9 h=3 seed=1 margins 0 -13 - -
+missing k=4 n=9 h=3 seed=2 margins 0 -17 - -
+missing k=4 n=9 h=4 seed=1 margins 0 -1 -6 -
+missing k=4 n=9 h=4 seed=2 margins 0 -1 - -
+missing k=3 n=6 h=0 seed=1 margins 0 - - -
+missing k=3 n=6 h=0 seed=2 margins 0 - - -
+missing k=3 n=6 h=2 seed=1 margins 1 1 1 -
+  family with a positive margin: {-2,0,1,2} {-2,-1,0} {-2,0,2} {-2,0,2,3} {0,1,2} {-2,-1,0,2} {-1,0,1,3}
+missing k=3 n=6 h=2 seed=2 margins 1 1 1 -
+  family with a positive margin: {-2,1,3} {-2,0,1,2} {0,1,2,3} {-1,1} {-2,-1,0,3} {-2,-1,0,2} {-1,0,1}
+missing k=3 n=7 h=2 seed=1 margins 1 1 1 -
+  family with a positive margin: {0,2,3,4} {0,1,2,4} {-2,-1,0,4} {0,1,2} {-2,1,4} {-2,0,1,2} {-2,-1,0} {0,2,4} {-2,-1,0,3} {-2,1,3,4} {-1,1,4} {0,1,3} {-2,-1,0,2}
+missing k=3 n=7 h=2 seed=2 margins 1 1 1 -
+  family with a positive margin: {-2,0,1,2} {-2,-1,0} {0,1,2,3,4} {-2,-1,0,4} {0,1,2,3} {-2,-1,0,3} {-2,-1,0,2}
+missing k=3 n=7 h=3 seed=1 margins 1 1 1 -
+  family with a positive margin: {-2,-1,0,2} {-2,-1,0,3} {-3,-2,-1,0} {-3,0,2,3} {-1,0,1} {-2,0,1,2} {-3,0,1,3}
+missing k=3 n=7 h=3 seed=2 margins 1 1 1 -
+  family with a positive margin: {-3,0,2,3} {-3,-2,-1,0} {-2,-1,0,2} {0,1,2} {-2,0,1,2} {-3,0,1,3} {-3,0,3} {-2,-1,0,3}
+missing k=3 n=8 h=3 seed=1 margins 0 -3 -3 -
+missing k=3 n=8 h=3 seed=2 margins 0 -1 -1 -
+missing k=3 n=8 h=2 seed=1 margins 0 -3 -4 -
+missing k=3 n=8 h=2 seed=2 margins 1 1 1 -
+  family with a positive margin: {0,1,2,3,4,5} {-2,-1,0,2} {-2,-1,0} {-2,-1,0,5} {0,1,2,3} {-2,-1,0,4} {-2,-1,0,3} {0,1,2,3,4} {-2,2,4} {0,2,4} {-2,2} {-2,0,1,2}
+missing k=3 n=9 h=3 seed=1 margins 0 -8 -11 -
+missing k=3 n=9 h=3 seed=2 margins 0 -9 - -
+missing k=3 n=9 h=4 seed=1 margins 0 -2 - -
+missing k=3 n=9 h=4 seed=2 margins 0 -1 - -
+missing control 1: 32 runs, largest margin 1, 7 runs with a positive margin
+$ reserved/search.cpp assigned 1
+assigned n=8 h=0 second=3 seed=1 margins 1 1 0 0
+  family with a positive margin: {1,2,3,4,5,6,7} {1,2,3,4,5,6} {2,3,4,5,6,7} {1,2,3,4,5} {0,1,4,7} {0,1,2,3} {2,3,4,5,6}
+assigned n=8 h=0 second=3 seed=2 margins 1 1 0 0
+  family with a positive margin: {1,2,3,4,5,6} {0,5,6} {0,3} {2,3,4,5,6,7} {2,3,4,5,6} {0,1,4,7} {1,2,3,4,5,6,7} {0,3,5,7} {1,2,3,4,5}
+assigned n=8 h=1 second=4 seed=1 margins 0 0 0 -
+assigned n=8 h=1 second=4 seed=2 margins 0 0 0 -
+assigned n=10 h=0 second=4 seed=1 margins 1 1 1 1
+  family with a positive margin: {1,2,3,4,5,6,7,8,9} {1,2,3,4,5,6,7,8} {0,1,5,9} {2,3,4,5,6,7,8} {2,3,4,5,6,7,8,9} {0,1,3} {1,2,3,4,5,6,7}
+assigned n=10 h=0 second=4 seed=2 margins 1 1 0 0
+  family with a positive margin: {2,3,4,5,6,7,8} {1,2,3,4,5,6,7,8} {2,3,4,5,6,7,8,9} {0,2,4} {1,2,3,4,5,6,7} {0,1,5,9} {0,6,7,8,9} {1,2,3,4,5,6,7,8,9}
+assigned n=11 h=0 second=5 seed=1 margins 0 0 -8 -
+assigned n=11 h=0 second=5 seed=2 margins 1 1 1 -5
+  family with a positive margin: {1,2,3,4,5,6} {2,3,4,5,6,7,8} {3,4,5,6,7,8,9} {3,4,5,6,7,8,9,10} {0,1,7,9} {1,2,3,4,5,6,7} {1,2,3,4,5,6,7,8} {0,1,4,10} {2,3,4,5,6,7,8,9} {1,2,3,4,5} {0,2,6,10} {2,3,4,5,6,7,8,9,10}
+assigned n=12 h=0 second=5 seed=1 margins 0 -1 -12 -
+assigned n=12 h=0 second=5 seed=2 margins 0 -1 -5 -
+assigned control 1: 10 runs, largest margin 1, 5 runs with a positive margin
+$ reserved/search.cpp nested-units 1
+nested-units n=8 h=0 seed=1 margins 0 0 0 0
+nested-units n=8 h=0 seed=2 margins 0 0 0 0
+nested-units n=9 h=0 seed=1 margins 0 0 0 0
+nested-units n=9 h=0 seed=2 margins 0 0 0 0
+nested-units n=10 h=0 seed=1 margins 0 0 0 0
+nested-units n=10 h=0 seed=2 margins 0 0 0 0
+nested-units n=11 h=0 seed=1 margins 0 0 -3 -9
+nested-units n=11 h=0 seed=2 margins 0 0 0 0
+nested-units control 1: 8 runs, largest margin 0, 0 runs with a positive margin
+$ reserved/search.cpp marks 1
+marks n=8 h=0 second=4 seed=1 margins 3 3 3 3
+  family with a positive margin: {0,2,3,4} {0,1,2,4} {0,2,4,5} {0,4,6} {0,2,4,7}
+marks n=8 h=0 second=4 seed=2 margins 3 3 3 3
+  family with a positive margin: {0,1,2,4} {0,2,3,4} {0,2,4,7} {0,2,4,5}
+marks n=9 h=1 second=5 seed=1 margins 4 4 4 4
+  family with a positive margin: {0,1,2,4} {0,2,3,4} {0,2,4,5} {-1,0,2,4} {0,2,4,7}
+marks n=9 h=1 second=5 seed=2 margins 4 4 4 4
+  family with a positive margin: {0,2,4,7} {0,2,3,4} {0,2,4,5} {0,1,2,4} {-1,0,2,4}
+marks n=9 h=0 second=6 seed=1 margins 5 5 5 5
+  family with a positive margin: {0,1,3,6} {0,2,3,6} {0,3,6,7} {0,3,6,8} {0,3,4,6} {0,3,5,6}
+marks n=9 h=0 second=6 seed=2 margins 5 5 5 5
+  family with a positive margin: {0,1,3,6} {0,3,6,7} {0,3,4,6} {0,2,3,6} {0,3,5,6} {0,3,6,8}
+marks n=10 h=1 second=7 seed=1 margins 6 6 6 6
+  family with a positive margin: {0,2,3,6} {-1,0,3,6} {0,3,4,6} {0,3,6,8} {0,1,3,6} {0,3,5,6} {0,3,6,7}
+marks n=10 h=1 second=7 seed=2 margins 6 6 6 6
+  family with a positive margin: {0,3,5,6} {0,3,6,8} {-1,0,3,6} {0,3,4,6} {0,3,6,7} {0,1,3,6} {0,2,3,6}
+marks n=12 h=2 second=8 seed=1 margins 7 7 7 7
+  family with a positive margin: {0,3,4,6} {-1,0,3,6} {0,1,3,6} {0,2,3,6} {0,3,5,6} {0,3,6,8} {0,3,6,7} {-2,0,3,6}
+marks n=12 h=2 second=8 seed=2 margins 7 7 7 7
+  family with a positive margin: {0,3,5,6} {-2,0,3,6} {0,3,6,7} {0,1,3,6} {0,3,4,6} {-1,0,3,6} {0,3,6,8} {0,2,3,6}
+marks n=13 h=3 second=9 seed=1 margins 7 7 7 7
+  family with a positive margin: {0,3,4,6} {0,3,6,7} {-2,0,3,6} {0,3,6,8} {0,2,3,6} {-1,0,3,6} {0,1,3,6} {0,6,9} {0,3,5,6}
+marks n=13 h=3 second=9 seed=2 margins 7 7 7 7
+  family with a positive margin: {-1,0,3,6} {0,3,4,6} {-2,0,3,6} {0,1,3,6} {0,2,3,6} {0,3,5,6} {0,3,6,7} {0,3,6,8}
+marks n=14 h=4 second=10 seed=1 margins 8 8 8 8
+  family with a positive margin: {-2,0,3,6} {0,1,3,6} {-1,0,3,6} {-4,0,3,6} {0,2,3,6} {0,3,5,6} {0,3,6,8} {0,3,6,7} {0,3,4,6}
+marks n=14 h=4 second=10 seed=2 margins 8 8 8 8
+  family with a positive margin: {0,3,5,6} {-2,0,3,6} {0,1,3,6} {-4,0,3,6} {0,2,3,6} {0,3,4,6} {0,3,6,8} {-1,0,3,6} {0,3,6,7}
+marks n=12 h=2 second=10 seed=1 margins 8 8 8 8
+  family with a positive margin: {0,3,4,8} {0,4,6,8} {0,1,4,8} {0,2,4,8} {-2,0,4,8} {0,4,7,8} {-1,0,4,8} {0,4,8,9} {0,4,5,8}
+marks n=12 h=2 second=10 seed=2 margins 8 8 8 8
+  family with a positive margin: {0,3,4,8} {0,4,7,8} {0,2,4,8} {0,4,5,8} {0,1,4,8} {0,4,8,9} {-1,0,4,8} {0,4,6,8} {-2,0,4,8}
+marks n=13 h=2 second=11 seed=1 margins 7 7 7 7
+  family with a positive margin: {0,2,3,6,9} {0,3,6,8,9} {0,3,4,6,9} {0,3,6,7,9} {-1,0,3,6,9} {-2,0,3,6,9} {0,3,5,6,9} {0,1,3,6,9} {0,3,6,9,10}
+marks n=13 h=2 second=11 seed=2 margins 7 7 7 7
+  family with a positive margin: {0,3,6,9,10} {-2,0,3,6,9} {0,3,6,7,9} {0,3,4,6,9} {0,3,5,6,9} {0,1,3,6,9} {0,3,6,8,9} {0,2,3,6,9} {-1,0,3,6,9}
+marks n=13 h=1 second=11 seed=1 margins 9 9 9 9
+  family with a positive margin: {0,5,6,10} {0,3,5,10} {0,5,9,10} {0,4,5,10} {0,5,8,10} {-1,0,5,10} {0,5,10,11} {0,1,5,10} {0,5,7,10} {0,2,5,10}
+marks n=13 h=1 second=11 seed=2 margins 9 9 9 9
+  family with a positive margin: {0,5,6,10} {0,1,5,10} {0,5,10,11} {0,5,8,10} {0,5,9,10} {0,4,5,10} {0,2,5,10} {-1,0,5,10} {0,5,7,10} {0,3,5,10}
+marks n=14 h=1 second=13 seed=1 margins 10 10 10 10
+  family with a positive margin: {0,6,10,12} {0,6,9,12} {0,4,6,12} {0,2,6,12} {0,3,6,12} {0,6,8,12} {0,6,7,12} {0,1,6,12} {0,6,11,12} {-1,0,6,12} {0,5,6,12}
+marks n=14 h=1 second=13 seed=2 margins 10 10 10 10
+  family with a positive margin: {0,6,11,12} {0,1,6,12} {0,6,9,12} {0,6,10,12} {0,2,6,12} {0,5,6,12} {-1,0,6,12} {0,6,8,12} {0,6,7,12} {0,3,6,12} {0,4,6,12}
+marks n=15 h=1 second=13 seed=1 margins 11 11 11 11
+  family with a positive margin: {0,3,6,12} {0,4,6,12} {0,6,11,12} {0,2,6,12} {0,6,8,12} {0,6,9,12} {0,6,10,12} {0,5,6,12} {-1,0,6,12} {0,6,7,12} {0,6,12,13} {0,1,6,12}
+marks n=15 h=1 second=13 seed=2 margins 11 11 11 11
+  family with a positive margin: {-1,0,6,12} {0,6,9,12} {0,6,8,12} {0,3,6,12} {0,2,6,12} {0,4,6,12} {0,6,11,12} {0,1,6,12} {0,6,7,12} {0,5,6,12} {0,6,12,13} {0,6,10,12}
+marks n=14 h=1 second=11 seed=1 margins 10 10 10 10
+  family with a positive margin: {0,5,9,10} {0,2,5,10} {0,3,5,10} {0,5,10,12} {0,5,8,10} {0,1,5,10} {-1,0,5,10} {0,4,5,10} {0,5,6,10} {0,5,7,10} {0,5,10,11}
+marks n=14 h=1 second=11 seed=2 margins 10 10 10 10
+  family with a positive margin: {0,5,10,12} {0,5,6,10} {0,4,5,10} {0,2,5,10} {0,5,8,10} {0,1,5,10} {0,5,10,11} {-1,0,5,10} {0,5,7,10} {0,3,5,10} {0,5,9,10}
+marks control 1: 26 runs, largest margin 11, 26 runs with a positive margin
+$ reserved/search.cpp radial 1
+radial n=8 h=0 seed=1 margins 2 2 2 -
+  family with a positive margin: {2,3,4,5} {0,2,3,4,6} {0,3,5,6} {4,5,6,7}
+radial n=8 h=0 seed=2 margins 2 2 2 -
+  family with a positive margin: {2,3,4,5} {0,2,3,4} {4,5,6,7} {0,3,5,6}
+radial n=9 h=0 seed=1 margins 4 4 4 4
+  family with a positive margin: {0,4,6,8} {5,6,7,8} {0,4,5,8} {4,5,6,7} {2,3,4,5} {0,3,5,6} {1,5,6,7} {0,4,7,8}
+radial n=9 h=0 seed=2 margins 3 3 3 -
+  family with a positive margin: {0,4,6,8} {0,2,3,4} {4,5,6,7,8} {2,3,4,5} {2,3,7,8} {0,3,5,6}
+radial n=10 h=0 seed=1 margins 3 3 3 -
+  family with a positive margin: {0,3,5,6} {1,2,3,4,5} {5,6,7,8,9} {0,2,3,4,6} {0,3,7,8} {0,4,5,8}
+radial n=10 h=0 seed=2 margins 3 3 3 -
+  family with a positive margin: {2,3,4,5} {0,3,5,6} {0,4,6,8} {4,5,6,7,8} {2,3,4,8} {0,1,2,7,8} {0,2,3,4}
+radial n=11 h=0 seed=1 margins 1 1 - -
+  family with a positive margin: {1,2,3,4,5,6} {0,2,3,4,5,6}
+radial n=11 h=0 seed=2 margins 1 1 - -
+  family with a positive margin: {1,3,6,8} {2,3,4,5,6,7} {2,3,4,5,6} {0,2,3,4,5,6}
+radial n=12 h=0 seed=1 margins 1 1 - -
+  family with a positive margin: {1,2,3,4} {0,2,4,5,8,11} {3,4,7,9,11} {0,2,3,4}
+radial n=12 h=0 seed=2 margins 1 1 - -
+  family with a positive margin: {0,4,6,8} {4,5,6,7,8,9,10,11}
+radial n=11 h=1 seed=1 margins 1 1 - -
+  family with a positive margin: {0,2,3,4,5,6} {2,3,4,5,6}
+radial n=11 h=1 seed=2 margins 2 2 2 -
+  family with a positive margin: {2,3,4,5} {0,2,3,4,6} {0,1,2,4,6,8} {0,1,2,5,7} {0,3,5,6} {4,5,6,7,8}
+radial n=12 h=1 seed=1 margins 1 1 - -
+  family with a positive margin: {0,2,3,4,5,6} {2,3,4,5,6,7}
+radial n=12 h=1 seed=2 margins 1 1 - -
+  family with a positive margin: {2,3,4,5,6} {2,3,4,5,6,10} {0,2,3,4,5,6}
+radial n=13 h=0 seed=1 margins 1 1 - -
+  family with a positive margin: {0,4,6,8} {1,2,3,4,5,6,7,8,9,10}
+radial n=13 h=0 seed=2 margins 1 1 - -
+  family with a positive margin: {1,2,3,7,12} {2,3,4,5,6} {0,2,3,4,5,6}
+radial n=13 h=1 seed=1 margins 1 1 - -
+  family with a positive margin: {2,3,4,5,6,7,8} {2,3,4,5,6} {0,2,3,4,5,6}
+radial n=13 h=1 seed=2 margins 1 1 - -
+  family with a positive margin: {0,2,3,4,5,6} {1,2,3,4,5,6}
+radial control 1: 18 runs, largest margin 4, 18 runs with a positive margin
+$ reserved/search.cpp radial 2
+radial n=8 h=0 seed=1 margins 0 0 -1 -
+radial n=8 h=0 seed=2 margins 0 0 -1 -
+radial n=9 h=0 seed=1 margins 1 1 1 -
+  family with a positive margin: {1,2,3,4,5} {0,2,3,4} {0,4,6,8} {1,2,3,4,5,6,7,8}
+radial n=9 h=0 seed=2 margins 1 1 1 -
+  family with a positive margin: {0,2,3,4} {2,3,4,5,6,7,8} {0,4,6,8}
+radial n=10 h=0 seed=1 margins 0 -1 - -
+radial n=10 h=0 seed=2 margins 0 0 0 -
+radial n=11 h=0 seed=1 margins 0 -1 - -
+radial n=11 h=0 seed=2 margins 0 -1 - -
+radial n=12 h=0 seed=1 margins 0 -1 - -
+radial n=12 h=0 seed=2 margins 0 -1 - -
+radial n=11 h=1 seed=1 margins 0 -1 - -
+radial n=11 h=1 seed=2 margins 0 -1 - -
+radial n=12 h=1 seed=1 margins 0 - - -
+radial n=12 h=1 seed=2 margins 0 -1 - -
+radial n=13 h=0 seed=1 margins 0 -3 - -
+radial n=13 h=0 seed=2 margins 0 -3 - -
+radial n=13 h=1 seed=1 margins 0 - - -
+radial n=13 h=1 seed=2 margins 0 -1 - -
+radial control 2: 18 runs, largest margin 1, 2 runs with a positive margin
+$ reserved/search.cpp radial 3
+radial n=8 h=0 seed=1 margins 0 -1 - -
+radial n=8 h=0 seed=2 margins 0 0 0 -
+radial n=9 h=0 seed=1 margins 0 -2 - -
+radial n=9 h=0 seed=2 margins 0 -2 - -
+radial n=10 h=0 seed=1 margins 0 -3 - -
+radial n=10 h=0 seed=2 margins 0 -3 - -
+radial n=11 h=0 seed=1 margins 0 -3 - -
+radial n=11 h=0 seed=2 margins 0 -3 - -
+radial n=12 h=0 seed=1 margins 0 -3 - -
+radial n=12 h=0 seed=2 margins 0 -3 - -
+radial n=11 h=1 seed=1 margins 0 -3 - -
+radial n=11 h=1 seed=2 margins 0 -3 - -
+radial n=12 h=1 seed=1 margins 0 -3 - -
+radial n=12 h=1 seed=2 margins 0 -3 - -
+radial n=13 h=0 seed=1 margins 0 -6 - -
+radial n=13 h=0 seed=2 margins 0 -6 - -
+radial n=13 h=1 seed=1 margins 0 -3 - -
+radial n=13 h=1 seed=2 margins 0 -3 - -
+radial control 3: 18 runs, largest margin 0, 0 runs with a positive margin

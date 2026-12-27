@@ -1,0 +1,33 @@
+Erdos problem 272: a verification of O'Keefe's theorem
+Copyright 2026 Juan Rusakiewicz Serna
+
+Unless this file says otherwise, the contents are licensed under the Apache License, Version 2.0 (LICENSE).
+
+Material of others
+
+1. checker/ is the computational supplement of
+     Devin O'Keefe, A sharp bound for families with arithmetic progression intersections, version 1,
+     14 December 2026, https://doi.org/10.5281/zenodo.25211062, file Erdos272-verification-v1.zip.
+   Text and data: Creative Commons Attribution 4.0 International, checker/article/LICENSE,
+   https://creativecommons.org/licenses/by/4.0/. Programs: MIT License, Copyright (c) 2026 Devin O'Keefe,
+   checker/check/LICENSE. Six files are changed and two are added. protocol/protocol.diff is the complete
+   difference and protocol/README.md gives the reasons. The changes are offered under the same licences.
+   protocol/SHA256SUMS.v1 is the inventory of the published archive, unchanged.
+
+2. statement/upstream/272.lean and statement/upstream/AP-Basic.lean are unchanged copies from
+     https://github.com/google-deepmind/formal-conjectures, commit 5f2098d5aa4410777edbbc2d49b5b8671eec7835.
+   lean/Solution/AP.lean, lean/Solution/Problem.lean and lean/checks/Challenge.lean contain definitions adapted
+   from the same files. Copyright 2025, 2026 The Formal Conjectures Authors. Apache License, Version 2.0,
+   statement/upstream/LICENSE and lean/LICENSE-FC.
+
+Not included
+
+Lean 4, Mathlib and its dependencies are downloaded at the versions in lean/lean-toolchain and
+lean/lake-manifest.json, under their own licences (Apache License, Version 2.0). leanexport and Nanoda come with the
+Lean toolchain. The verification package of Samyak Jain (https://github.com/samyakj5/erdos-272, version 3.7.2)
+has no licence. It is cited and not copied. No text or program of the reviews of Plasma AI and AlpLab is used.
+
+Use of AI
+
+The new material was written by OpenAI Codex and by Claude (Anthropic) under the direction of the copyright holder.
+Section 11 of paper/272.pdf gives the details.

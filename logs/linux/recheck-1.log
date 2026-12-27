@@ -1,0 +1,309 @@
+ok   reserved/search (36 s)
+ok   reserved/search-control (36 s)
+ok   catalogues/prefixes (54 s)
+ok   large/bridge (23 s)
+ok   pairs/positions-13-22 (31 s)
+ok   catalogues/prefixes-unpruned (17 s)
+ok   large/weights (17 s)
+ok   links/colour-corrected (11 s)
+ok   twenties/three_triples-part (9 s)
+ok   twenties/certificates (19 s)
+ok   star/finite (5 s)
+ok   star/finite-control (5 s)
+ok   catalogues/census (2 s)
+ok   large/thresholds-15-90 (5 s)
+ok   reserved/strips (0 s)
+ok   reserved/common_rows (0 s)
+ok   links/positions-13-21 (2 s)
+ok   twenties/moments (0 s)
+ok   twenties/occupancy (0 s)
+ok   twenties/projection (0 s)
+ok   twenties/small_linear (0 s)
+ok   twenties/labels (0 s)
+ok   twenties/words (1 s)
+ok   links/colour-21 (1 s)
+ok   pairs/colour (15 s)
+RECHECK PASS 25 programs
+== recheck/common/check.py
+ok    basics_compare.py check -> PASS, exit 0 
+ok    labels_compare.py check labels_values 20 101 21 79 -> PASS, exit 0 
+ok    labels_compare.py check labels_values 20 102 80 299 -> PASS, exit 0 
+ok    grids_compare.py check 20 9 grids -> PASS, exit 0 
+ok    grids_compare.py check 20 7 blocks -> PASS, exit 0 
+ok    blocks_search.py check 20 1 -> PASS, exit 0 
+ok    blocks_search.py check 8 1 1 -> FAIL, exit 1 (altered bound, must fail)
+ok    labels_search 25 4 4 10 1 3 -> PASS, exit 0 
+ok    labels_search 40 5 5 10 1 3 -> PASS, exit 0 
+ok    labels_search 60 6 6 10 1 3 -> PASS, exit 0 
+ok    labels_search 80 8 8 10 1 3 -> PASS, exit 0 
+ok    labels_search 25 4 4 3 50 0 1 -> FAIL, exit 1 (altered bound, must fail)
+ok    twocharges 5 16 3 -> PASS, exit 0 
+ok    twocharges 6 15 3 -> PASS, exit 0 
+ok    twocharges 7 14 3 -> PASS, exit 0 
+ok    twocharges 8 15 4 -> PASS, exit 0 
+ok    twocharges 8 15 5 -> PASS, exit 0 
+ok    twocharges 10 0 5 0 6 10 -> PASS, exit 0 
+ok    twocharges 8 14 5 1 -> FAIL, exit 1 (altered bound, must fail)
+ok    local39_search 39 0 6 2 6 -> PASS, exit 0 
+ok    local39_search 39 1 6 2 6 -> PASS, exit 0 
+ok    local39_search 39 2 6 2 6 -> PASS, exit 0 
+ok    local39_search 39 3 6 2 6 -> PASS, exit 0 
+PASS common tools, 23 runs, 0 not as expected
+== recheck/endpoints/check.py
+ok    one_endpoint 28 40 -> PASS one common endpoint, orders 28-40, target lowered by 0 
+ok    one_endpoint 41 46 -> PASS one common endpoint, orders 41-46, target lowered by 0 
+ok    one_endpoint 47 51 -> PASS one common endpoint, orders 47-51, target lowered by 0 
+ok    both_endpoints 28 45 -> PASS both endpoints common, orders 28-45, target lowered by 0 
+ok    both_endpoints 80 299 -> PASS both endpoints common, orders 80-299, target lowered by 0 
+ok    both_endpoints 28 60 0 grouped -> PASS both endpoints common, orders 28-60, target lowered by 0 
+ok    reserved_union  -> PASS reserved union 
+ok    one_endpoint 28 28 1 -> FAIL one common endpoint, orders 28-28, target lowered by 1 (altered target, must fail)
+ok    both_endpoints 28 28 1 -> FAIL both endpoints common, orders 28-28, target lowered by 1 (altered target, must fail)
+ok    both_endpoints 46 60 -> PASS both endpoints common, orders 46-60, target lowered by 0 
+ok    both_endpoints 81 81 79 -> PASS both endpoints common, orders 81-81, target lowered by 79 
+ok    both_endpoints 81 81 80 -> FAIL both endpoints common, orders 81-81, target lowered by 80 (altered target, must fail)
+ok    reserved_union 1 -> FAIL reserved union (altered target, must fail)
+ok    both_endpoints 29 29 1 -> FAIL both endpoints common, orders 29-29, target lowered by 1 (altered target, must fail)
+PASS Sections 14.5 and 14.6, 14 runs, 28 totals compared with the log, 0 differences
+== recheck/typeu/check.py
+empty
+  order 28 placements 4032 several -4 one 21 critical 122 choices 1982500 refined 16200 worst 0
+  order 29 placements 4466 several -4 one 22 critical 108 choices 1971216 refined 10819 worst 0
+  order 30 placements 4930 several -11 one 16 critical 96 choices 1959552 refined 668 worst 0
+  order 31 placements 5425 several -8 one 20 critical 95 choices 2159920 refined 2106 worst 0
+  order 32 placements 5952 several -14 one 15 critical 56 choices 1412880 refined 63 worst 0
+  order 33 placements 6512 several -11 one 19 critical 41 choices 1143900 refined 130 worst 0
+  order 34 placements 7106 several -19 one 12 critical 39 choices 1199328 refined 0 worst -1
+  order 35 placements 7735 several -20 one 12 critical 36 choices 1216512 refined 0 worst -4
+  order 36 placements 8400 several -32 one 1 critical 1 choices 37026 refined 0 worst -15
+  order 37 placements 9102 several -22 one 12 critical 20 choices 809200 refined 0 worst -2
+  order 38 placements 9842 several -34 one 1 critical 2 choices 88200 refined 0 worst -17
+  order 39 placements 10621 several -35 one 1 critical 1 choices 47952 refined 0 worst -20
+  order 40 placements 11440 several -42 one -5 critical 0 choices 0 refined 0 worst -
+  order 41 placements 12300 several -40 one -2 critical 0 choices 0 refined 0 worst -
+  order 42 placements 13202 several -51 one -12 critical 0 choices 0 refined 0 worst -
+  order 43 placements 14147 several -52 one -12 critical 0 choices 0 refined 0 worst -
+  order 44 placements 15136 several -60 one -19 critical 0 choices 0 refined 0 worst -
+  order 45 placements 16170 several -62 one -20 critical 0 choices 0 refined 0 worst -
+  order 46 placements 17250 several -68 one -25 critical 0 choices 0 refined 0 worst -
+  order 47 placements 18377 several -72 one -28 critical 0 choices 0 refined 0 worst -
+  order 48 placements 19552 several -88 one -43 critical 0 choices 0 refined 0 worst -
+  order 49 placements 20776 several -71 one -25 critical 0 choices 0 refined 0 worst -
+  order 50 placements 22050 several -87 one -40 critical 0 choices 0 refined 0 worst -
+  order 51 placements 23375 several -95 one -47 critical 0 choices 0 refined 0 worst -
+  order 52 placements 24752 several -105 one -56 critical 0 choices 0 refined 0 worst -
+  order 53 placements 26182 several -106 one -56 critical 0 choices 0 refined 0 worst -
+  order 54 placements 27666 several -122 one -71 critical 0 choices 0 refined 0 worst -
+  order 55 placements 29205 several -121 one -69 critical 0 choices 0 refined 0 worst -
+  order 56 placements 30800 several -133 one -80 critical 0 choices 0 refined 0 worst -
+  order 57 placements 32452 several -128 one -74 critical 0 choices 0 refined 0 worst -
+  total placements 458955 critical 617 choices 14028186 refined 29986
+  the same counts as in the log at 30 orders
+  control: order 28 placements 4032 several -4 one 21 critical 122 choices 1982500 refined 16200 worst 16
+  control: order 29 placements 4466 several -4 one 22 critical 108 choices 1971216 refined 10819 worst 14
+  control: order 30 placements 4930 several -11 one 16 critical 96 choices 1959552 refined 668 worst 7
+  control: order 31 placements 5425 several -8 one 20 critical 95 choices 2159920 refined 2106 worst 12
+  control: order 32 placements 5952 several -14 one 15 critical 56 choices 1412880 refined 63 worst 3
+  control: order 33 placements 6512 several -11 one 19 critical 41 choices 1143900 refined 130 worst 4
+  control: total placements 31317 critical 518 choices 10629968 refined 29986
+empty: 3 s
+sums
+  sum of price/step in row nine 523/210 <= 5/2
+  empty: orders 58..299, largest (bound - B) -1 at n = 61
+  empty: control, the same comparison fails at 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 55 57
+  nine: orders 80..299, largest (bound - B) -79 at n = 81
+  nine: control, the same comparison fails at 28 29 30 31 32 33 34 35 36 37 38 39 41
+sums: 0 s
+  the same maxima as in the log
+witnesses
+  order 13 placements 77220 4290 pivots 233662 above 80613 left 296 survivors 0
+  order 14 placements 120120 6006 pivots 378378 above 95662 left 46 survivors 0
+  order 15 placements 180180 8190 pivots 590226 above 108634 left 57 survivors 0
+  order 16 placements 262080 10920 pivots 891800 above 116926 left 0 survivors 0
+  order 17 placements 371280 14280 pivots 1310904 above 113765 left 4 survivors 0
+  order 18 placements 514080 18360 pivots 1881288 above 105714 left 0 survivors 0
+  order 19 placements 697680 23256 pivots 2643432 above 106192 left 0 survivors 0
+  order 20 placements 930240 29070 pivots 3645378 above 93486 left 0 survivors 0
+  order 21 placements 1220940 35910 pivots 4943610 above 78879 left 0 survivors 0
+  order 22 placements 1580040 43890 pivots 6603982 above 69428 left 0 survivors 0
+  order 23 placements 2018940 53130 pivots 8702694 above 61996 left 0 survivors 0
+  order 24 placements 2550240 63756 pivots 11327316 above 46876 left 0 survivors 0
+  order 25 placements 3187800 75900 pivots 14577860 above 39971 left 0 survivors 0
+  order 26 placements 3946800 89700 pivots 18567900 above 30732 left 0 survivors 0
+  order 27 placements 4843800 105300 pivots 23425740 above 25845 left 0 survivors 0
+  the same numbers of placements as in the log
+  order 21 placements 1220940 35910 pivots 4943610 above 78879 left 78879 survivors 0
+witnesses: 56 s
+double
+  order 21 pairs 917 records 917 prices 6:837 8:80 rules 571124 largest 212 target 212 above 0 uncovered 0 circular 0
+  control: order 21 pairs 917 records 917 prices 6:837 8:80 rules 571124 largest 213 target 212 above 224 uncovered 0 circular 0
+  order 22 pairs 1040 records 1040 prices 6:948 8:92 rules 717648 largest 233 target 233 above 0 uncovered 0 circular 0
+  order 23 pairs 1248 records 1250 prices 2:329 6:681 8:240 rules 914868 largest 255 target 255 above 0 uncovered 0 circular 0
+double: 26 s
+  the same numbers of pairs and maxima as in the log
+labels
+  415 cells from the author's cover.py
+  order 25 pivot 10 residue 0 labels 15 rows 6311 cells 90 computed 6 open 0 largest -44
+  order 25 pivot 11 residue 0 labels 15 rows 6409 cells 86 computed 7 open 0 largest -40
+  order 25 pivot 12 residue 0 labels 15 rows 6457 cells 226 computed 22 open 0 largest -21
+  order 25 pivot 12 residue 4 labels 15 rows 6451 cells 3 computed 1 open 0 largest -33
+  order 27 pivot 12 residue 0 labels 5 rows 8610 cells 10 computed 2 open 0 largest -17
+labels: 35 s
+  control: order 25 pivot 12 residue 4 labels 1 rows 6451 cells 3 computed 3 open 3 largest 4
+PASS typeu: empty sums witnesses double labels
+== recheck/typet/check.py
+empty
+  order 28 placements 7081901 503085 5669 tested 1116486 100755 518 pivots 589333 149033 136 survivors 0
+  order 29 placements 7710216 526247 5563 tested 1049007 91784 430 pivots 492271 125803 86 survivors 0
+  order 30 placements 7712747 513399 4946 tested 904297 78565 328 pivots 376985 101190 52 survivors 0
+  order 31 placements 9221486 590020 5536 tested 900909 75594 300 pivots 345205 92334 40 survivors 0
+  order 32 placements 9223863 574138 4932 tested 773542 64665 244 pivots 261420 73545 22 survivors 0
+  order 33 placements 9539222 575723 4659 tested 670060 54872 165 pivots 205361 60115 12 survivors 0
+  order 34 placements 10158898 596413 4597 tested 553283 45094 120 pivots 157124 47786 6 survivors 0
+  order 35 placements 10313471 587689 4231 tested 485230 39422 103 pivots 127443 40339 0 survivors 0
+  order 36 placements 11079965 616108 4238 tested 365225 30136 64 pivots 91380 30540 0 survivors 0
+  order 37 placements 11398098 616120 3976 tested 361522 28833 58 pivots 77335 25694 0 survivors 0
+  order 38 placements 12149589 640664 3895 tested 248357 21045 36 pivots 52719 18529 0 survivors 0
+  order 39 placements 12255283 631994 3832 tested 192605 16406 28 pivots 40974 14847 0 survivors 0
+  order 40 placements 12289717 621264 3539 tested 131493 11618 14 pivots 28704 10258 0 survivors 0
+  order 41 placements 11799450 584068 3313 tested 121188 10346 8 pivots 23425 8457 0 survivors 0
+  order 42 placements 11005713 532524 2671 tested 66937 6293 4 pivots 14975 5248 0 survivors 0
+  order 43 placements 12120063 574340 2894 tested 67539 5952 2 pivots 13238 4470 0 survivors 0
+  order 44 placements 11175383 516680 2320 tested 35919 3271 4 pivots 8500 2627 0 survivors 0
+  order 45 placements 10920437 497827 2235 tested 28330 2540 2 pivots 6554 1851 0 survivors 0
+  order 46 placements 11315796 506105 2274 tested 17535 1466 0 pivots 4596 1183 0 survivors 0
+  order 47 placements 11216188 492857 2166 tested 13256 1047 0 pivots 3716 814 0 survivors 0
+  order 48 placements 9115893 389825 1447 tested 6528 351 0 pivots 2224 393 0 survivors 0
+  order 49 placements 9419736 400120 1538 tested 6278 374 0 pivots 1909 379 0 survivors 0
+  order 50 placements 8510744 354438 1304 tested 3507 124 0 pivots 1158 203 0 survivors 0
+  order 51 placements 8637820 352851 1282 tested 2818 85 0 pivots 904 149 0 survivors 0
+  order 52 placements 7565747 307400 1082 tested 1759 43 0 pivots 497 98 0 survivors 0
+  order 53 placements 7251901 288648 989 tested 1449 37 0 pivots 389 77 0 survivors 0
+  order 54 placements 6141230 240214 761 tested 629 17 0 pivots 148 44 0 survivors 0
+  order 55 placements 5447965 209877 647 tested 659 16 0 pivots 152 36 0 survivors 0
+  order 56 placements 4345048 165681 459 tested 213 6 0 pivots 28 14 0 survivors 0
+  order 57 placements 4135087 157173 448 tested 214 6 0 pivots 32 15 0 survivors 0
+  order 58 placements 3640214 137763 400 tested 41 2 0 pivots 1 4 0 survivors 0
+  order 59 placements 3449562 130000 391 tested 31 2 0 pivots 0 4 0 survivors 0
+  order 60 placements 2067380 73824 182 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 61 placements 1992853 72485 233 tested 12 0 0 pivots 0 0 0 survivors 0
+  order 62 placements 1366017 50105 133 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 63 placements 917318 32815 83 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 64 placements 707567 25188 48 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 65 placements 529183 18326 42 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 66 placements 202548 5971 12 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 67 placements 244061 8577 18 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 68 placements 77461 2440 0 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 69 placements 31338 695 0 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 70 placements 11755 246 0 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 71 placements 5808 161 0 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 72 placements 708 25 0 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 73 placements 1404 61 0 tested 0 0 0 pivots 0 0 0 survivors 0
+  order 73 placements 1404 61 0 tested 2 0 0 pivots 0 0 0 survivors 0
+  the same placements and, with "log", the same pivots as in the log at 46 orders
+  control: order 28 placements 7784497 551160 6291 tested 1349781 120107 626 pivots 746296 181845 172 survivors 1
+empty: 201 s
+centre
+  order 44 sizes 4..21 detailed 5910 extents 1042643 weights 578 open 0
+  order 45 sizes 4..22 detailed 6407 extents 1203894 weights 565 open 0
+  order 46 sizes 4..22 detailed 6421 extents 1235830 weights 592 open 0
+  order 47 sizes 4..22 detailed 6393 extents 1269556 weights 556 open 0
+  order 51 sizes 4..20 detailed 5203 extents 1053054 weights 478 open 0
+  order 55 sizes 4..18 detailed 4592 extents 1057512 weights 396 open 0
+  order 59 sizes 4..18 detailed 3943 extents 1010639 weights 314 open 0
+  order 63 sizes 4..19 detailed 3729 extents 1149025 weights 218 open 0
+  order 67 sizes 4..20 detailed 4424 extents 1534066 weights 233 open 0
+  order 71 sizes 4..20 detailed 3499 extents 1380309 weights 140 open 0
+  order 75 sizes 4..21 detailed 3324 extents 1612042 weights 69 open 0
+  order 79 sizes 4..21 detailed 2742 extents 1452582 weights 58 open 0
+  order 83 sizes 4..22 detailed 2629 extents 1684034 weights 33 open 0
+  order 87 sizes 4..23 detailed 2528 extents 1951496 weights 9 open 0
+  order 91 sizes 4..23 detailed 2011 extents 1720114 weights 5 open 0
+  order 95 sizes 4..24 detailed 1935 extents 2001975 weights 0 open 0
+  order 99 sizes 4..24 detailed 1418 extents 1728593 weights 0 open 0
+  order 103 sizes 4..25 detailed 1488 extents 2043273 weights 0 open 0
+  order 107 sizes 4..25 detailed 1073 extents 1708980 weights 0 open 0
+  order 111 sizes 4..26 detailed 1039 extents 1992076 weights 0 open 0
+  order 115 sizes 4..26 detailed 778 extents 1626741 weights 0 open 0
+  order 119 sizes 4..27 detailed 769 extents 1910177 weights 0 open 0
+  order 123 sizes 4..27 detailed 524 extents 1489931 weights 0 open 0
+  order 127 sizes 4..28 detailed 568 extents 1769266 weights 0 open 0
+  order 131 sizes 4..29 detailed 589 extents 2089326 weights 0 open 0
+  order 135 sizes 4..29 detailed 396 extents 1611739 weights 0 open 0
+  order 139 sizes 4..30 detailed 424 extents 1843821 weights 0 open 0
+  order 143 sizes 4..30 detailed 276 extents 1337474 weights 0 open 0
+  order 147 sizes 4..31 detailed 309 extents 1617255 weights 0 open 0
+  order 151 sizes 4..31 detailed 202 extents 1133195 weights 0 open 0
+  order 155 sizes 4..32 detailed 233 extents 1376970 weights 0 open 0
+  order 159 sizes 4..32 detailed 140 extents 876361 weights 0 open 0
+  order 163 sizes 4..33 detailed 170 extents 1116504 weights 0 open 0
+  order 167 sizes 4..33 detailed 99 extents 687021 weights 0 open 0
+  order 171 sizes 4..34 detailed 119 extents 863980 weights 0 open 0
+  order 175 sizes 4..34 detailed 68 extents 519657 weights 0 open 0
+  order 179 sizes 4..35 detailed 73 extents 583890 weights 0 open 0
+  order 183 sizes 4..35 detailed 47 extents 394300 weights 0 open 0
+  order 187 sizes 4..36 detailed 59 extents 515914 weights 0 open 0
+  order 191 sizes 4..36 detailed 35 extents 320435 weights 0 open 0
+  order 195 sizes 4..37 detailed 39 extents 371841 weights 0 open 0
+  order 199 sizes 4..37 detailed 24 extents 238904 weights 0 open 0
+  order 203 sizes 4..38 detailed 30 extents 310145 weights 0 open 0
+  order 207 sizes 4..38 detailed 17 extents 183173 weights 0 open 0
+  order 211 sizes 4..39 detailed 23 extents 257085 weights 0 open 0
+  order 215 sizes 4..39 detailed 9 extents 104692 weights 0 open 0
+  order 219 sizes 4..40 detailed 12 extents 144655 weights 0 open 0
+  order 223 sizes 4..40 detailed 5 extents 62568 weights 0 open 0
+  order 227 sizes 4..41 detailed 7 extents 90654 weights 0 open 0
+  order 231 sizes 4..41 detailed 1 extents 13431 weights 0 open 0
+  order 235 sizes 4..42 detailed 4 extents 55572 weights 0 open 0
+  order 239 sizes 4..42 detailed 0 extents 0 weights 0 open 0
+  order 243 sizes 4..33 detailed 0 extents 0 weights 0 open 0
+  order 247 sizes 4..34 detailed 0 extents 0 weights 0 open 0
+  order 251 sizes 4..34 detailed 0 extents 0 weights 0 open 0
+  order 255 sizes 4..35 detailed 0 extents 0 weights 0 open 0
+  order 259 sizes 4..36 detailed 0 extents 0 weights 0 open 0
+  order 263 sizes 4..36 detailed 0 extents 0 weights 0 open 0
+  order 267 sizes 4..37 detailed 0 extents 0 weights 0 open 0
+  order 271 sizes 4..37 detailed 0 extents 0 weights 0 open 0
+  order 275 sizes 4..38 detailed 0 extents 0 weights 0 open 0
+  order 279 sizes 4..38 detailed 0 extents 0 weights 0 open 0
+  order 283 sizes 4..39 detailed 0 extents 0 weights 0 open 0
+  order 287 sizes 4..40 detailed 0 extents 0 weights 0 open 0
+  order 291 sizes 4..40 detailed 0 extents 0 weights 0 open 0
+  order 295 sizes 4..41 detailed 0 extents 0 weights 0 open 0
+  order 299 sizes 4..41 detailed 0 extents 0 weights 0 open 0
+  67 orders closed
+  control: open: s 12 L 0 w 48 slots 4
+  control: order 97 sizes 4..24 detailed 1830 extents 1948527 weights 0 open 1
+centre: 543 s
+functions
+  numbers: 2821 values of disc, and stock, inv, collision
+  boards: 40000, pairs of sites 33561, combinations of pairs 390019
+  steps: 154338 cells, 10360 where the author takes the length of a line instead of its rows
+  marks: 244394 sites and pairs, 105430 marks
+  0 differences
+  control: numbers: 2821 values of disc, and stock, inv, collision
+functions: 3 s
+  control: a formula that is raised by one is noticed
+families
+  cases with 2, 3, 4 slots: [198, 1185, 358]; margins of B_0, t, y, intervals, H, J: [49, 0, 13, 15, 31, 40]; rejected 0
+  cases with 2, 3, 4 slots: [40, 243, 44]; margins of B_0, t, y, intervals, H, J: [45, 1, 16, 19, 38, 46]; rejected 0
+  control: cases with 2, 3, 4 slots: [40, 243, 44]; margins of B_0, t, y, intervals, H, J: [45, -8, -9, 19, 38, 46]; rejected 62
+families: 32 s
+PASS typet: empty centre functions families
+== recheck/commonpair/check.py
+In file included from ~/erdos-272/recheck/commonpair/positions.cpp:64:
+~/erdos-272/recheck/commonpair/labelbound.h: In function ‘ll csq(ll)’:
+~/erdos-272/recheck/commonpair/labelbound.h:4:14: error: ‘sqrtl’ was not declared in this scope; did you mean ‘strtol’?
+    4 |   ll r = (ll)sqrtl((long double)4 * p);
+      |              ^~~~~
+      |              strtol
+Traceback (most recent call last):
+  File "~/erdos-272/recheck/commonpair/check.py", line 85, in <module>
+    raise SystemExit(main(sys.argv[1:]))
+                     ^^^^^^^^^^^^^^^^^^
+  File "~/erdos-272/recheck/commonpair/check.py", line 35, in main
+    subprocess.run([os.environ.get('CXX', 'c++'), '-O3', '-std=c++17', HERE / f'{name}.cpp', '-o', f'{work}/{name}'],
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['c++', '-O3', '-std=c++17', PosixPath('~/erdos-272/recheck/commonpair/positions.cpp'), '-o', '/tmp/tmpew7u889p/positions']' returned non-zero exit status 1.
+codigo 1

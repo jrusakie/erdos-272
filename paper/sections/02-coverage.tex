@@ -1,0 +1,39 @@
+\section{Which argument covers which order}\label{sec:coverage}
+
+The lower bound $t(n)\ge B(n)$ holds for every $n$ by Szab\'o's construction (Theorem~\ref{thm:lower}) and has a Lean
+proof here. Table~\ref{tab:coverage} concerns the upper bound $t(n)\le B(n)$. O'Keefe's article proves it at every order. The
+other sources are independent of his argument.
+
+\begin{table}[ht]
+\caption{Sources for the upper bound. Every $n\ge1$ occurs. The decisive range is $21\le n\le299$.}
+\label{tab:coverage}
+\centering\small
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{0.36\linewidth}@{}}
+\toprule
+Orders & Formal proof in Lean & Proof on paper with computation\\
+\midrule
+$1\le n\le12$ & Here, no hypotheses (\sid{Summary.small}); also Jain~\cite{jain} & \cite{okeefe}, Section 13; Yang~\cite{yang}\\
+$13\le n\le20$ & Jain~\cite{jain}, \sid{outer_value_20_300} & \cite{okeefe}, Sections 14--16, 18, 19; for $n\le15$ also
+ \cite{bie,albayrak}\\
+$21\le n\le27$ & \emph{Reduction only}, Theorem~\ref{thm:tree} & \cite{okeefe}, Sections 14, 16--19, 21; steps of Sections~14 and 19
+ replaced in Section~\ref{sec:short}\\
+$28\le n\le79$ & \emph{Reduction only}, Theorem~\ref{thm:tree} & \cite{okeefe}, Sections 14, 17, 19--21\\
+$80\le n\le299$ & \emph{Reduction only}, Theorem~\ref{thm:tree} & \cite{okeefe}, Sections 14, 19, 22\\
+$n\ge300$ & Jain~\cite{jain}, \sid{outer_value_20_300}; for $n\ge8000$ also here (\sid{exact_8000}) &
+ \cite{okeefe}, Sections 10, 11, 14, 19, 22; for large $n$ also Li~\cite{li}, Wu~\cite{wu} and Bie~\cite{bielarge}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Jain's theorem was compiled from source by a public build of its author, which the site Erd\H os Problem a Day audited on
+16 December 2026~\cite{epadjain}. His repository declares no licence, so it is cited and not redistributed. In our
+Lean file his statement appears as an explicit hypothesis:
+
+\begin{theorem}[\sid{Erdos272.Summary.reduction}]\label{thm:reduction}
+Suppose that $t(n)=B(n)$ for every $n$ with $1\le n\le20$ or $n\ge300$, and that the eighteen statements of
+Table~\ref{tab:premises} hold. Then $t(n)=B(n)$ for every $n\ge1$. \status{Lean}
+\end{theorem}
+
+The first hypothesis can also be taken from~\cite{okeefe} instead of~\cite{jain}, since the article covers those orders by
+its own argument. The verification of the present paper does not depend on that choice: the replay of
+Section~\ref{sec:replay} includes every stage for every order.

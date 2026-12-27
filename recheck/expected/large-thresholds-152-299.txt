@@ -1,0 +1,2 @@
+$ large/thresholds.cpp 152 299
+orders 152-299: 148 checks, 768 ranges, 0 pivots, all proved

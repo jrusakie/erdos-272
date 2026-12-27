@@ -1,0 +1,47 @@
+\section{The replay}\label{sec:replay}
+
+\subsection{What an earlier review left open}
+Plasma AI published a review of O'Keefe's proof on 22 December 2026~\cite{plasma}. It ran the checker of the supplement without changes, and its readers found no error in the
+argument. It left one point about the computation. The checker consists of Python programs that call worker programs in Rust and read their replies. At two places a reply
+that is cut short, but comes with a successful exit status, would not have been noticed:
+\begin{enumerate}[label=(\alph*)]
+\item \sid{six/prices.py} reads a catalogue of exceptional rows and accepts an empty reply as an empty catalogue. Its result is used by \sid{six/raises.py}, \sid{six/seven.py} and \sid{large/tight.py}.
+\item For orders $13$--$27$ the programs \sid{pairs/early.py} and \sid{three/check.py} read lists of positions (``ranks'') of which only the last line of each order is recognisable.
+\end{enumerate}
+No loss had been observed. The review adds: ``Comparing what the workers sent with what the programs used for every such call, or independently reproducing the affected bounds, would settle this point.''
+We do both. This section compares. Section~\ref{sec:short} reproduces the bounds in (b) by a different argument, and Section~\ref{sec:catalogues} recomputes the catalogues in (a) with two other programs.
+
+\subsection{The changed protocol}
+The directory \sid{checker} is the supplement of~\cite{okeefe}, version~1, with eight files changed or added. The complete difference is \sid{protocol/protocol.diff}, and \sid{protocol/prepare.py} applies it to the published archive, whose SHA-256 value
+it checks first. In four of the changed files the line ends are now LF instead of CRLF. No inequality, table, certificate or tolerance is changed. The mathematics of the programs is O'Keefe's.
+
+\emph{Catalogues.} The worker now ends its reply with a line that repeats the query, the number of row sizes treated and the number of rows. The reader requires this line, checks that all sizes from the least one to~$n$ were treated, that the rows are increasing and within the
+stated limits, and that their number and the SHA-256 value of the text agree with \sid{common/receipts.json}. The receipts were computed by a separate program (Section~\ref{sec:catalogues}).
+
+\emph{Positions.} The workers for (b) write a second stream. It names every box of the outer loops in the order in which they are entered, before any test, and every position together with the values from which its line was
+formed. The reader walks through the loops itself, checks that every box occurs once and in order, and forms the lines again from the recorded values. The result must agree byte for byte with what the worker sent, and exactly these bytes are passed on. In all there are
+$25{,}980$ boxes and $12{,}590$ lines in (b) for pairs, and $93{,}478$ boxes and $356$ lines for links.
+
+\subsection{Does the protocol notice errors?}
+The program \sid{protocol/test_gates.py} runs the workers, damages their replies and requires that the reader refuses them. The $\MutationCount$ damaged replies (\sid{protocol/mutations.log}) include an empty reply, a reply cut at the end, a missing last line, a missing line in the middle, a repeated line, two lines exchanged for others with the right total
+number, a shortened range of sizes, and a changed row. All are refused, and the undamaged replies are accepted.
+
+\emph{Two replies are still not compared.} The worker \sid{six/color.rs} returns three integers. The first is the sum that is used, and the program does not look at the other two. A cut cannot change the sum unnoticed: if it reaches the first number, fewer than three numbers remain and the reader stops. For
+\sid{six/root.rs} only the exit status is read. Its five final lines are in the log. Both were left as they are, and \sid{recheck/replies} tests the first one.
+
+\subsection{Result}
+\begin{table}[ht]
+\caption{The complete replay (\sid{logs/replay.log}). ``Files'' counts certificate files.}\label{tab:replay}
+\centering\small
+\StageTable
+\end{table}
+
+All thirteen stages passed, in \ReplaySeconds~seconds on one Apple laptop, one stage at a time (Table~\ref{tab:replay}). Before the first stage and after the last one the driver compares all $304$ input files with their SHA-256 values. The certificates are $92$ compressed streams with
+$70{,}770{,}288$ bytes together. The arithmetic is exact: integers and rationals, no floating point in any comparison that is used. The log contains one line for every catalogue read (\CatalogueCount\ calls) and for every order of the lists in (b), with hash values.
+
+The replay was repeated two days later from this package, with two stages at a time (\sid{logs/replay-2.log}), and once more on Ubuntu 24.04 (arm64) in a virtual machine, with four stages at a time (\sid{logs/linux/replay.log}). Apart from times and messages of the linker, each stage printed the same lines in all three runs.
+
+A replay shows that the tests were run and passed. It does not show that the tests prove the lemmas. That is a question about the text and the source code (Section~\ref{sec:recheck}).
+
+The first two runs were on macOS (arm64). All three used the same computer, and none was on x86-64. The computation of Section~\ref{sec:short} and the short part of \sid{recheck} also passed on both systems.
+The version~1 supplement has also been replayed unchanged by others: by O'Keefe, by Plasma AI~\cite{plasma}, and on Linux by AlpLab~\cite{alplab}.

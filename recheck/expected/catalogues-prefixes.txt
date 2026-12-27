@@ -1,0 +1,24 @@
+$ catalogues/compare.py prefixes catalogues/prefixes.cpp
+n k p = 49 7 21: 826 rows equal
+n k p = 79 6 6: 0 rows equal
+n k p = 79 6 15: 4076 rows equal
+n k p = 79 7 21: 2032 rows equal
+n k p = 79 7 22: 5940 rows equal
+n k p = 79 7 23: 6086 rows equal
+n k p = 79 7 24: 8202 rows equal
+n k p = 79 8 32: 3008 rows equal
+n k p = 79 8 33: 5339 rows equal
+n k p = 79 9 40: 2320 rows equal
+n k p = 79 9 42: 2446 rows equal
+n k p = 80 7 21: 2062 rows equal
+n k p = 80 8 33: 5431 rows equal
+n k p = 90 7 21: 2602 rows equal
+n k p = 90 8 32: 3771 rows equal
+n k p = 90 8 33: 6750 rows equal
+n k p = 100 8 32: 4755 rows equal
+n k p = 100 8 33: 8595 rows equal
+n k p = 110 8 32: 5717 rows equal
+n k p = 110 8 33: 10341 rows equal
+n k p = 120 8 32: 6774 rows equal
+n k p = 120 8 33: 12446 rows equal
+different 0

@@ -1,0 +1,3 @@
+$ twenties/labels.py
+largest gain of a crooked quintuple 10
+largest total 238

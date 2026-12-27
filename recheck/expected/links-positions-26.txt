@@ -1,0 +1,3 @@
+$ links/compare.py positions links/positions.cpp 26 26
+order 26 positions 19942 survivors 1137 states 248673950 | stored positions 19942 survivors 1137 different 0
+different 0

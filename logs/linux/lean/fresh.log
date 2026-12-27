@@ -1,0 +1,4 @@
+Explora.Conclusion imports all 726 modules of the package
+COMMAND lake env leanchecker -v --fresh Explora.Conclusion
+replaying Explora.Conclusion with --fresh
+FRESH PASS Explora.Conclusion

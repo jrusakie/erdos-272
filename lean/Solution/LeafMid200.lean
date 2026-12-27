@@ -1,0 +1,959 @@
+import Solution.LeafCertified
+namespace Erdos272.Cross.Solver
+set_option maxHeartbeats 2600000
+set_option maxRecDepth 8192
+
+private theorem LeafMid200p0 : Certified 0 200 212 0 30 5 18 :=
+  leafCert (.size
+(.time 11 12
+(.side
+(.leaf 20152329632860510289846210662123482760943947966676305707294) (.leaf 3935113999510230609461437029034754398)) (.leaf 0)) (.time 11 12
+(.side
+(.leaf 20152329632860510289846210662123482760943947966676305707294) (.leaf 270418985831907718656030687785000827049379103070)) (.side
+(.leaf 20740807920553011611455815920549201487453543793992872231198) (.leaf 4059729441028018761058422972405514590)))) (by decide +kernel)
+
+private theorem LeafMid200p1 : Certified 0 200 212 31 61 5 11 :=
+  leafCert (.time 11 12
+(.side
+(.leaf 308259898552722058937443856192945954476328669593998687445185805805587792158) (.leaf 279714267869282686278946228957425131278459331110842941261726623619676635412)) (.leaf 0)) (by decide +kernel)
+
+private theorem LeafMid200p2 : Certified 0 200 212 31 61 12 18 :=
+  leafCert (.time 11 12
+(.side
+(.time 14 15
+(.leaf 16817617839357232259521153330590082989946310013993480618270) (.leaf 249010264996800449705140982829264681095346520350)) (.leaf 5038883804517101039141505791907840370337325356409756529567343586957364533352325359755854100)) (.side
+(.leaf 1216357855001057210939040145096028201202004949194694320676532947255582) (.leaf 290315323298006325105806219293440307661087600973893946500434284587439358228))) (by decide +kernel)
+
+private theorem LeafMid200p3 : Certified 0 200 212 31 61 5 18 :=
+  sizeCert LeafMid200p1 LeafMid200p2
+
+private theorem LeafMid200p4 : Certified 0 200 212 0 61 5 18 :=
+  sideCert LeafMid200p0 LeafMid200p3
+
+private theorem LeafMid200p5 : Certified 0 213 224 0 30 7 18 :=
+  leafCert (.side
+(.time 13 13
+(.leaf 81364765494567770780640666840525247719218988946293022) (.leaf 83609630582260344957041645685291488987915364949557534)) (.leaf 1398337726403892803291445636948149648423896521235146688065918958305566)) (by decide +kernel)
+
+private theorem LeafMid200p6 : Certified 0 213 224 31 61 7 18 :=
+  leafCert (.side
+(.time 13 13
+(.leaf 18288815055167589438082460677267163420923544777343473549598) (.leaf 72011153588402299398177202852855066943925884288499998)) (.time 13 13
+(.leaf 300916459606569965384585593636209735873431731272611363238657369411563815188) (.leaf 1188345012799429337354452453512772216601432651583559625418325804187924))) (by decide +kernel)
+
+private theorem LeafMid200p7 : Certified 0 213 224 0 61 7 18 :=
+  sideCert LeafMid200p5 LeafMid200p6
+
+private theorem LeafMid200p8 : Certified 0 200 224 0 61 3 18 :=
+  timeCert 5 7 (by decide +kernel) LeafMid200p4 LeafMid200p7
+
+private theorem LeafMid200p9 : Certified 0 200 212 0 61 19 33 :=
+  leafCert (.side
+(.size
+(.time 11 12
+(.side
+(.leaf 236889399636035895646) (.leaf 3178758622)) (.side
+(.leaf 243806937459769999710) (.leaf 12510))) (.time 11 12
+(.side
+(.leaf 13150) (.leaf 12126)) (.side
+(.leaf 13534) (.leaf 12510)))) (.size
+(.time 11 12
+(.side
+(.leaf 17111855486621524528625095279738243645427171618885274698014) (.leaf 59231777339576366224456004315337560784623098555007252)) (.side
+(.leaf 257573767486589821196536944887942808638517149982) (.leaf 234514779767046382162880575409640119859097370900))) (.time 11 12
+(.side
+(.leaf 11156) (.leaf 10132)) (.side
+(.leaf 11550) (.leaf 10516))))) (by decide +kernel)
+
+private theorem LeafMid200p10 : Certified 0 213 224 0 61 19 33 :=
+  leafCert (.side
+(.size
+(.side
+(.leaf 318945391050356742406966164504302504961518338334) (.leaf 239195251441342611806)) (.side
+(.leaf 14302) (.leaf 13278))) (.size
+(.side
+(.leaf 18877291097989294076347065695031347610054090340098014445854) (.leaf 1188344781399860563616047886239451534725240715278458685343436196806932)) (.side
+(.leaf 12318) (.leaf 11284)))) (by decide +kernel)
+
+private theorem LeafMid200p11 : Certified 0 200 224 0 61 19 33 :=
+  timeCert 5 7 (by decide +kernel) LeafMid200p9 LeafMid200p10
+
+private theorem LeafMid200p12 : Certified 0 200 224 0 61 3 33 :=
+  sizeCert LeafMid200p8 LeafMid200p11
+
+private theorem LeafMid200p13 : Certified 0 200 212 62 92 5 11 :=
+  leafCert (.time 11 12
+(.side
+(.leaf 253073499484160975885804512498685217387496495337046936785970625447439630607) (.leaf 2640934141218459084549914395111063946)) (.leaf 0)) (by decide +kernel)
+
+private theorem LeafMid200p14 : Certified 0 200 212 62 92 12 18 :=
+  leafCert (.time 11 12
+(.side
+(.leaf 4557475139330269989576821514240499691738870912076896679519346083009334312601087859319898380) (.leaf 692305081054105063468366378848767806275914)) (.side
+(.leaf 4749939237512291901383073350618889310815940185714399885304861814043733076009180848681910543) (.leaf 190047120213139587780895191184217740303978201418))) (by decide +kernel)
+
+private theorem LeafMid200p15 : Certified 0 200 212 62 92 5 18 :=
+  sizeCert LeafMid200p13 LeafMid200p14
+
+private theorem LeafMid200p16 : Certified 0 200 212 93 123 5 18 :=
+  leafCert (.leaf 3037924332469607093604876903185519195958309320458308341388017994) (by decide +kernel)
+
+private theorem LeafMid200p17 : Certified 0 200 212 62 123 5 18 :=
+  sideCert LeafMid200p15 LeafMid200p16
+
+private theorem LeafMid200p18 : Certified 0 213 224 62 92 7 18 :=
+  leafCert (.side
+(.time 13 13
+(.leaf 4940912088795874063456836587828950753637507094160303808997792034244452424080801775688089871) (.leaf 5131883483075008044325253981974032045596388010269681448126622045173298527836412682383917327)) (.leaf 21817996806269419621355887727800622458639839208417351555074367891291740269700565975156902583366531186481173102858)) (by decide +kernel)
+
+private theorem LeafMid200p19 : Certified 0 213 224 93 123 7 18 :=
+  leafCert (.leaf 3346454279212863397071859941362328020314605053724361557409268042) (by decide +kernel)
+
+private theorem LeafMid200p20 : Certified 0 213 224 62 123 7 18 :=
+  sideCert LeafMid200p18 LeafMid200p19
+
+private theorem LeafMid200p21 : Certified 0 200 224 62 123 3 18 :=
+  timeCert 5 7 (by decide +kernel) LeafMid200p17 LeafMid200p20
+
+private theorem LeafMid200p22 : Certified 0 200 224 62 123 19 33 :=
+  leafCert (.time 5 7
+(.side
+(.size
+(.time 11 12
+(.leaf 3680695038500344566811328596999763303118798622144881830266405130) (.leaf 1005312014462547737473725999623282815714666362239006820562132762362122)) (.leaf 9546)) (.leaf 7562)) (.side
+(.size
+(.side
+(.leaf 74678733407563530527963403687981880237545883765384974938512448878841229934854415) (.leaf 11500469963528090234052434985290)) (.leaf 708772836671818)) (.leaf 8330))) (by decide +kernel)
+
+private theorem LeafMid200p23 : Certified 0 200 224 62 123 3 33 :=
+  sizeCert LeafMid200p21 LeafMid200p22
+
+private theorem LeafMid200p24 : Certified 0 200 224 0 123 3 33 :=
+  sideCert LeafMid200p12 LeafMid200p23
+
+private theorem LeafMid200p25 : Certified 0 225 237 0 30 7 18 :=
+  leafCert (.time 13 15
+(.side
+(.leaf 22604322498245932463219565905722434081993914145412514054430) (.leaf 16991972072245727080242438734238)) (.side
+(.leaf 337499621944569962330754712935133379551076811038) (.leaf 969632042713566))) (by decide +kernel)
+
+private theorem LeafMid200p26 : Certified 0 225 237 31 61 7 18 :=
+  leafCert (.time 13 15
+(.side
+(.leaf 74630164522499277427598206073082646115149315405512990) (.leaf 323885417528795627367888871807555759461809795014530706704744802411999133972)) (.side
+(.leaf 16278918609617348041900543181150) (.leaf 18567727688565788834227574438875121848522443278659858989332))) (by decide +kernel)
+
+private theorem LeafMid200p27 : Certified 0 225 237 0 61 7 18 :=
+  sideCert LeafMid200p25 LeafMid200p26
+
+private theorem LeafMid200p28 : Certified 0 238 249 0 30 10 18 :=
+  leafCert (.side
+(.time 15 16
+(.leaf 346063108100805721617104428751830350369373290782) (.leaf 5160495899668124901265958975642796382)) (.leaf 22800485294782247643705120345934210934415495861759733399902)) (by decide +kernel)
+
+private theorem LeafMid200p29 : Certified 0 238 249 31 61 10 18 :=
+  leafCert (.side
+(.leaf 1465737593071769402778116029171973172769221529694265005696767332188446) (.time 15 16
+(.leaf 5021685244079840864324425526009111365035570138118933307594899732) (.leaf 19744685760529895351984079156180886288984896547308188991764))) (by decide +kernel)
+
+private theorem LeafMid200p30 : Certified 0 238 249 0 61 10 18 :=
+  sideCert LeafMid200p28 LeafMid200p29
+
+private theorem LeafMid200p31 : Certified 0 225 249 0 61 3 18 :=
+  timeCert 7 10 (by decide +kernel) LeafMid200p27 LeafMid200p30
+
+private theorem LeafMid200p32 : Certified 0 225 237 0 30 19 33 :=
+  leafCert (.size
+(.time 13 15
+(.side
+(.leaf 69654925762484036850680158) (.leaf 13726)) (.side
+(.leaf 71468316797748989826433374) (.leaf 14110))) (.time 13 15
+(.leaf 86228630098348558645583671277900936296060085566177502) (.leaf 337499583832882559385658992866171405679233335518))) (by decide +kernel)
+
+private theorem LeafMid200p33 : Certified 0 225 237 31 61 19 33 :=
+  leafCert (.size
+(.time 13 15
+(.side
+(.leaf 60285750660470660746707294) (.leaf 68585387818494144900959587244721772110421066830053652)) (.side
+(.leaf 903661311492510) (.leaf 270195961195659637719306893817890060452083269908))) (.time 13 15
+(.side
+(.leaf 12766) (.leaf 11732)) (.side
+(.leaf 13150) (.leaf 12116)))) (by decide +kernel)
+
+private theorem LeafMid200p34 : Certified 0 225 237 0 61 19 33 :=
+  sideCert LeafMid200p32 LeafMid200p33
+
+private theorem LeafMid200p35 : Certified 0 238 249 0 61 19 33 :=
+  leafCert (.side
+(.size
+(.side
+(.leaf 354626583368005739433423313740539883371087003934) (.leaf 1022408567292318)) (.side
+(.leaf 15902) (.leaf 14878))) (.size
+(.side
+(.leaf 17229655653090696608741275992414) (.leaf 1356844448069552062332716730533324226435472867919337263350333760864532)) (.side
+(.leaf 13918) (.leaf 3377463764)))) (by decide +kernel)
+
+private theorem LeafMid200p36 : Certified 0 225 249 0 61 19 33 :=
+  timeCert 7 10 (by decide +kernel) LeafMid200p34 LeafMid200p35
+
+private theorem LeafMid200p37 : Certified 0 225 249 0 61 3 33 :=
+  sizeCert LeafMid200p31 LeafMid200p36
+
+private theorem LeafMid200p38 : Certified 0 225 237 62 92 7 18 :=
+  leafCert (.time 13 15
+(.side
+(.leaf 1404350531587329801645307087312577971300533225709839910983032313809397405048956996745633645723924) (.leaf 1025742831249288692563794164268548380604933533281334582419733947089228)) (.side
+(.leaf 4481753570809498765819578166017311755854820437305331978718937364) (.leaf 225772914191327478553687849965481040688031203660))) (by decide +kernel)
+
+private theorem LeafMid200p39 : Certified 0 225 237 93 123 7 18 :=
+  leafCert (.leaf 66305560220965084374032050066200437208259915447319105451383277533960823816847690) (by decide +kernel)
+
+private theorem LeafMid200p40 : Certified 0 225 237 62 123 7 18 :=
+  sideCert LeafMid200p38 LeafMid200p39
+
+private theorem LeafMid200p41 : Certified 0 238 249 62 123 10 18 :=
+  leafCert (.side
+(.side
+(.time 15 16
+(.leaf 4636019623058361832271606526882063365696951924708480090907869460) (.leaf 69707826784960493704619463878946479775338262179086676)) (.leaf 1758352873908077596826738389338778560488292547181629555085988316470752704733773904832400197933873751912251555735671439884559)) (.leaf 274137669248050865801952478257328904105136370577701783839149747132487434570)) (by decide +kernel)
+
+private theorem LeafMid200p42 : Certified 0 225 249 62 123 3 18 :=
+  timeCert 7 10 (by decide +kernel) LeafMid200p40 LeafMid200p41
+
+private theorem LeafMid200p43 : Certified 0 225 237 62 123 19 33 :=
+  leafCert (.side
+(.size
+(.time 13 15
+(.side
+(.leaf 1133898324598536281010845067860980561994727316479295280833611385536783) (.leaf 12055067101127940597207242637642)) (.side
+(.leaf 17096533465913639404740855493265152019691715344174907654420) (.leaf 12532911965736866377992053457228))) (.leaf 65159627757582205766221418319287079582737688510857482)) (.leaf 43266346107613929366094218)) (by decide +kernel)
+
+private theorem LeafMid200p44 : Certified 0 238 249 62 123 19 33 :=
+  leafCert (.side
+(.size
+(.side
+(.leaf 329185958723079358339222476620967172222337329501876853083308571645147349268) (.leaf 1147062359851897797901392592134508784258285444977510977003268701421836)) (.side
+(.leaf 3125805524) (.leaf 10892))) (.leaf 3222471230917732518961751139602137418)) (by decide +kernel)
+
+private theorem LeafMid200p45 : Certified 0 225 249 62 123 19 33 :=
+  timeCert 7 10 (by decide +kernel) LeafMid200p43 LeafMid200p44
+
+private theorem LeafMid200p46 : Certified 0 225 249 62 123 3 33 :=
+  sizeCert LeafMid200p42 LeafMid200p45
+
+private theorem LeafMid200p47 : Certified 0 225 249 0 123 3 33 :=
+  sideCert LeafMid200p37 LeafMid200p46
+
+private theorem LeafMid200p48 : Certified 0 200 249 0 123 3 33 :=
+  timeCert 3 3 (by decide +kernel) LeafMid200p24 LeafMid200p47
+
+private theorem LeafMid200p49 : Certified 0 200 224 0 123 34 64 :=
+  leafCert (.side
+(.size
+(.time 5 7
+(.side
+(.size
+(.time 11 12
+(.leaf 13150) (.leaf 13534)) (.leaf 13534)) (.size
+(.time 11 12
+(.leaf 200878598392565727503) (.leaf 3025142036)) (.leaf 11535))) (.side
+(.size
+(.leaf 257641969126705987806) (.leaf 14302)) (.size
+(.side
+(.leaf 12318) (.leaf 11284)) (.leaf 12308)))) (.time 5 7
+(.side
+(.leaf 13534) (.leaf 11532)) (.side
+(.leaf 14302) (.leaf 12303)))) (.size
+(.leaf 12768117843666307956013600866570) (.leaf 10312))) (by decide +kernel)
+
+private theorem LeafMid200p50 : Certified 0 225 249 0 123 34 64 :=
+  leafCert (.side
+(.size
+(.time 7 10
+(.side
+(.size
+(.leaf 272629957482721575198) (.leaf 15134)) (.size
+(.time 13 15
+(.leaf 60238519897950672141680916) (.leaf 902974046994708)) (.leaf 13140))) (.side
+(.leaf 19685726877640702878887395721438) (.size
+(.side
+(.leaf 13918) (.leaf 12884)) (.leaf 13908)))) (.time 7 10
+(.side
+(.leaf 15134) (.leaf 13140)) (.side
+(.leaf 15902) (.leaf 13908)))) (.size
+(.time 7 10
+(.leaf 11146) (.leaf 56262290598003068493103370)) (.leaf 11914))) (by decide +kernel)
+
+private theorem LeafMid200p51 : Certified 0 200 249 0 123 34 64 :=
+  timeCert 3 3 (by decide +kernel) LeafMid200p49 LeafMid200p50
+
+private theorem LeafMid200p52 : Certified 0 200 249 0 123 3 64 :=
+  sizeCert LeafMid200p48 LeafMid200p51
+
+private theorem LeafMid200p53 : Certified 0 200 249 124 246 3 64 :=
+  leafCert (.size
+(.time 3 3
+(.leaf 12035469645791717961345004119327405526440798104541854088951339075059827222521751535944) (.leaf 271493264879067659015534274345679148724407811458058153087225023260653992204398635440969701042732138824)) (.leaf 7944)) (by decide +kernel)
+
+private theorem LeafMid200p54 : Certified 0 200 249 0 246 3 64 :=
+  sideCert LeafMid200p52 LeafMid200p53
+
+private theorem LeafMid200p55 : Certified 0 200 249 0 246 65 125 :=
+  leafCert (.side
+(.size
+(.time 3 3
+(.side
+(.size
+(.time 5 7
+(.leaf 13514) (.side
+(.leaf 14302) (.leaf 12300))) (.leaf 14282)) (.leaf 10312)) (.side
+(.size
+(.time 7 10
+(.side
+(.leaf 15134) (.leaf 13135)) (.side
+(.leaf 15902) (.leaf 13908))) (.leaf 15882)) (.leaf 11912))) (.time 3 3
+(.leaf 14280) (.leaf 15880))) (.leaf 7936)) (by decide +kernel)
+
+private theorem LeafMid200p56 : Certified 0 200 249 0 246 3 125 :=
+  sizeCert LeafMid200p54 LeafMid200p55
+
+theorem clear0_200_249 : Clear 0 200 249 :=
+  checked 3 (by decide +kernel) LeafMid200p56
+
+private theorem LeafMid200p58 : Certified 2 200 212 0 30 5 18 :=
+  leafCert (.size
+(.time 11 12
+(.side
+(.leaf 293254959804301125943753743780921790968312103262) (.leaf 270418996721005767846821168269729868786188157278)) (.leaf 0)) (.time 11 12
+(.side
+(.leaf 293254959804301125943753743780921790968312103262) (.leaf 70830277392438464963448594044178670368183989069939038)) (.side
+(.leaf 1151346000520846882744227810411083579523422) (.leaf 278982482877241527133170884086426839604484637022)))) (by decide +kernel)
+
+private theorem LeafMid200p59 : Certified 2 200 212 31 61 5 18 :=
+  leafCert (.size
+(.time 11 12
+(.side
+(.time 14 15
+(.leaf 0) (.leaf 0)) (.leaf 225728301641732074073135097289876055037026763087)) (.leaf 0)) (.time 11 12
+(.side
+(.time 14 15
+(.leaf 3558023586236016165922230307067527508) (.leaf 52682742748740072747565396)) (.leaf 225728301641732074070659207766536299813480169804)) (.side
+(.leaf 67433747364273143887074498815398303500893729418379604) (.leaf 234291787797967833357008933028002265305524994380)))) (by decide +kernel)
+
+private theorem LeafMid200p60 : Certified 2 200 212 0 61 5 18 :=
+  sideCert LeafMid200p58 LeafMid200p59
+
+private theorem LeafMid200p61 : Certified 2 213 224 0 30 7 18 :=
+  leafCert (.side
+(.time 13 13
+(.leaf 17229657768716645559457585562078) (.leaf 4641267798379705818193708272632463838)) (.time 13 13
+(.leaf 1096901112582279262865463599604982189916510) (.leaf 4308960799433476849967756507562377694))) (by decide +kernel)
+
+private theorem LeafMid200p62 : Certified 2 213 224 31 61 7 18 :=
+  leafCert (.side
+(.time 13 13
+(.leaf 265914245340193419471968762636251773504618234196) (.leaf 71952721844881837357839340784444806193630963903234388)) (.time 13 13
+(.leaf 242855306791452649553503569992373180357452497231) (.leaf 251463361770978245679757699046662767078174097743))) (by decide +kernel)
+
+private theorem LeafMid200p63 : Certified 2 213 224 0 61 7 18 :=
+  sideCert LeafMid200p61 LeafMid200p62
+
+private theorem LeafMid200p64 : Certified 2 200 224 0 61 3 18 :=
+  timeCert 5 7 (by decide +kernel) LeafMid200p60 LeafMid200p63
+
+private theorem LeafMid200p65 : Certified 2 200 212 0 61 19 33 :=
+  leafCert (.side
+(.size
+(.time 11 12
+(.side
+(.leaf 903661378601566) (.leaf 218442681950638965214)) (.side
+(.leaf 930049657668190) (.leaf 225360210978313601630))) (.time 11 12
+(.leaf 62051918030898121177301342) (.leaf 3547857502))) (.size
+(.time 11 12
+(.side
+(.leaf 13804277632787847504841497641300) (.leaf 47799815625308187337949514)) (.side
+(.leaf 54496131478162016509624660) (.leaf 49613204354730131100008778))) (.leaf 54448907633188647765279050))) (by decide +kernel)
+
+private theorem LeafMid200p66 : Certified 2 213 224 0 61 19 33 :=
+  leafCert (.side
+(.size
+(.side
+(.leaf 17705026743802231567426596110686) (.leaf 1129567929037906821082571835535450413990238)) (.side
+(.leaf 14302) (.leaf 13278))) (.size
+(.side
+(.time 13 13
+(.leaf 56309520207583960271683924) (.leaf 58122908937005904033743188)) (.time 13 13
+(.leaf 51426593084152212301545804) (.leaf 53239981849602953082569039))) (.leaf 58075685092032535289397578))) (by decide +kernel)
+
+private theorem LeafMid200p67 : Certified 2 200 224 0 61 19 33 :=
+  timeCert 5 7 (by decide +kernel) LeafMid200p65 LeafMid200p66
+
+private theorem LeafMid200p68 : Certified 2 200 224 0 61 3 33 :=
+  sizeCert LeafMid200p64 LeafMid200p67
+
+private theorem LeafMid200p69 : Certified 2 200 212 62 123 5 18 :=
+  leafCert (.side
+(.size
+(.time 11 12
+(.leaf 11342013638499561550069220507978) (.leaf 0)) (.time 11 12
+(.leaf 11342013638499561550069220507978) (.leaf 11817382613585147575630484209994))) (.leaf 44195871063101994396105932014590241813457806551417162)) (by decide +kernel)
+
+private theorem LeafMid200p70 : Certified 2 213 224 62 123 7 18 :=
+  leafCert (.side
+(.side
+(.time 13 13
+(.leaf 46893139707376473572114890) (.leaf 12768120563756319626753011614026)) (.leaf 54309459583537947575216915223486417955783309995278666)) (.leaf 708638759281593170875501126334096242901322)) (by decide +kernel)
+
+private theorem LeafMid200p71 : Certified 2 200 224 62 123 3 18 :=
+  timeCert 5 7 (by decide +kernel) LeafMid200p69 LeafMid200p70
+
+private theorem LeafMid200p72 : Certified 2 200 224 62 123 19 33 :=
+  leafCert (.time 5 7
+(.leaf 811914290839083568636223611716334707016008) (.leaf 877248505287903753621191536343234203615560)) (by decide +kernel)
+
+private theorem LeafMid200p73 : Certified 2 200 224 62 123 3 33 :=
+  sizeCert LeafMid200p71 LeafMid200p72
+
+private theorem LeafMid200p74 : Certified 2 200 224 0 123 3 33 :=
+  sideCert LeafMid200p68 LeafMid200p73
+
+private theorem LeafMid200p75 : Certified 2 225 237 0 61 7 18 :=
+  leafCert (.side
+(.time 13 15
+(.side
+(.leaf 4786651001223801329182028545647968734) (.leaf 4454344002277572360956076780577882590)) (.side
+(.leaf 71468326021147414993830494) (.leaf 66632631966060935149781598))) (.time 13 15
+(.side
+(.leaf 74571718506501888327661533421812690869903031192781140) (.leaf 261454095875132713593530523710520538074741211471)) (.side
+(.leaf 293031951501606657212076196055792181095890420052) (.leaf 1030290543620926150319306343906058724966740)))) (by decide +kernel)
+
+private theorem LeafMid200p76 : Certified 2 238 249 0 61 10 18 :=
+  leafCert (.side
+(.side
+(.time 15 16
+(.leaf 73281714750569358755889758) (.leaf 75095112703363339372724830)) (.leaf 22800484920643537504987448786710963629651551008848216588638)) (.side
+(.time 15 16
+(.leaf 301595437657842416498425911872489151914186899796) (.leaf 1183162398582756713046169369598275965944158)) (.time 15 16
+(.leaf 1062957650845336242835402228705849246744916) (.leaf 4179476616491903347711974086471057748)))) (by decide +kernel)
+
+private theorem LeafMid200p77 : Certified 2 225 249 0 61 3 18 :=
+  timeCert 7 10 (by decide +kernel) LeafMid200p75 LeafMid200p76
+
+private theorem LeafMid200p78 : Certified 2 225 237 0 61 19 33 :=
+  leafCert (.side
+(.size
+(.time 13 15
+(.side
+(.leaf 265712481231739290206) (.leaf 247265719565843694174)) (.side
+(.leaf 1040000786891358) (.leaf 969632042713694))) (.time 13 15
+(.leaf 1013612507824734) (.leaf 3967287902))) (.size
+(.time 13 15
+(.side
+(.leaf 15791170186915063231425417314644) (.leaf 55365046820937695082840399)) (.side
+(.leaf 16266539162000649256986681016660) (.leaf 57192602649808247780540751))) (.time 13 15
+(.leaf 229611581401249874252) (.leaf 62014138774774753890402639)))) (by decide +kernel)
+
+private theorem LeafMid200p79 : Certified 2 238 249 0 61 19 33 :=
+  leafCert (.side
+(.size
+(.side
+(.leaf 19685733224515090948930317844958) (.leaf 18418082624286861547433614639582)) (.leaf 19685730806658840007265194869086)) (.size
+(.side
+(.time 15 16
+(.leaf 16741908137086235282547944718676) (.leaf 17217277112171821308109208420692)) (.time 15 16
+(.leaf 15468071439829421179889111531860) (.leaf 15943436788135332590889783525716))) (.side
+(.leaf 250544339407338471892) (.leaf 60819380108652135338213711)))) (by decide +kernel)
+
+private theorem LeafMid200p80 : Certified 2 225 249 0 61 19 33 :=
+  timeCert 7 10 (by decide +kernel) LeafMid200p78 LeafMid200p79
+
+private theorem LeafMid200p81 : Certified 2 225 249 0 61 3 33 :=
+  sizeCert LeafMid200p77 LeafMid200p80
+
+private theorem LeafMid200p82 : Certified 2 225 249 62 123 3 18 :=
+  leafCert (.time 7 10
+(.side
+(.time 13 15
+(.leaf 3492470826017566350413256673175535946) (.leaf 13798086676441756015469082968394)) (.leaf 204319662474517481586518824406063670093695942986)) (.side
+(.side
+(.time 15 16
+(.leaf 14273455651527342041030380224842) (.leaf 14748824626612928066591644451148)) (.leaf 63663070062455726251720498152870629281581278270325066)) (.leaf 844751581434685495099959355899704538300746))) (by decide +kernel)
+
+private theorem LeafMid200p83 : Certified 2 225 249 62 123 19 33 :=
+  leafCert (.time 7 10
+(.side
+(.leaf 248564264725027432167591783277728221995603591498) (.leaf 165048003394173141578)) (.side
+(.size
+(.leaf 265691237037498950740291214911122163632196550986) (.leaf 3123184202)) (.leaf 178883061449421750858))) (by decide +kernel)
+
+private theorem LeafMid200p84 : Certified 2 225 249 62 123 3 33 :=
+  sizeCert LeafMid200p82 LeafMid200p83
+
+private theorem LeafMid200p85 : Certified 2 225 249 0 123 3 33 :=
+  sideCert LeafMid200p81 LeafMid200p84
+
+private theorem LeafMid200p86 : Certified 2 200 249 0 123 3 33 :=
+  timeCert 3 3 (by decide +kernel) LeafMid200p74 LeafMid200p85
+
+private theorem LeafMid200p87 : Certified 2 200 249 0 123 34 64 :=
+  leafCert (.time 3 3
+(.side
+(.size
+(.time 5 7
+(.side
+(.leaf 930049557004638) (.leaf 11530)) (.side
+(.leaf 14302) (.leaf 12298))) (.leaf 3743940938)) (.leaf 48697065221024485436555592)) (.side
+(.size
+(.time 7 10
+(.side
+(.leaf 3967287902) (.leaf 3441951306)) (.side
+(.leaf 15902) (.leaf 955200880771404))) (.leaf 286104726193419321674)) (.size
+(.leaf 56252851593615917778469192) (.leaf 11912)))) (by decide +kernel)
+
+private theorem LeafMid200p88 : Certified 2 200 249 0 123 3 64 :=
+  sizeCert LeafMid200p86 LeafMid200p87
+
+private theorem LeafMid200p89 : Certified 2 200 224 124 221 3 33 :=
+  leafCert (.side
+(.size
+(.time 5 7
+(.leaf 6902764274961795288910723547720) (.leaf 29958728852090972983525960)) (.leaf 2058747853478747548145518150722519368)) (.size
+(.leaf 18754047705950080842263924277655139627671808605421896) (.leaf 57790283327370953288))) (by decide +kernel)
+
+private theorem LeafMid200p90 : Certified 2 225 249 124 246 3 33 :=
+  leafCert (.side
+(.size
+(.time 7 10
+(.leaf 33887733154152499373933128) (.leaf 37514517530525414539133512)) (.leaf 2577977539332230310998567783644528968)) (.leaf 6093218405510982467779364863584337025811866227361194180936)) (by decide +kernel)
+
+private theorem LeafMid200p91 : Certified 2 200 249 124 246 3 33 :=
+  timeCert 3 3 (by decide +kernel) LeafMid200p89 LeafMid200p90
+
+private theorem LeafMid200p92 : Certified 2 200 249 124 246 34 64 :=
+  leafCert (.time 3 3
+(.leaf 6344) (.leaf 7944)) (by decide +kernel)
+
+private theorem LeafMid200p93 : Certified 2 200 249 124 246 3 64 :=
+  sizeCert LeafMid200p91 LeafMid200p92
+
+private theorem LeafMid200p94 : Certified 2 200 249 0 246 3 64 :=
+  sideCert LeafMid200p88 LeafMid200p93
+
+private theorem LeafMid200p95 : Certified 2 200 249 0 246 65 125 :=
+  leafCert (.side
+(.size
+(.time 3 3
+(.leaf 14280) (.leaf 15880)) (.leaf 15880)) (.leaf 7944)) (by decide +kernel)
+
+private theorem LeafMid200p96 : Certified 2 200 249 0 246 3 125 :=
+  sizeCert LeafMid200p94 LeafMid200p95
+
+theorem clear2_200_249 : Clear 2 200 249 :=
+  checked 3 (by decide +kernel) LeafMid200p96
+
+private theorem LeafMid200p98 : Certified 3 200 212 0 30 5 18 :=
+  leafCert (.size
+(.time 11 12
+(.side
+(.leaf 62099156683759154160468702) (.leaf 218442778707863536542)) (.leaf 0)) (.time 11 12
+(.side
+(.leaf 62099156683759154160468702) (.leaf 218442778707863536542)) (.side
+(.leaf 63912548871945611743068894) (.leaf 225360307735504618398)))) (by decide +kernel)
+
+private theorem LeafMid200p99 : Certified 3 200 212 31 61 5 18 :=
+  leafCert (.size
+(.time 11 12
+(.side
+(.time 14 15
+(.leaf 0) (.leaf 0)) (.leaf 12542822777398978188697121325780)) (.leaf 0)) (.time 11 12
+(.side
+(.time 14 15
+(.leaf 51776073748354978892743380) (.leaf 766634873586580)) (.leaf 12536631263813821865378863645396)) (.side
+(.size
+(.leaf 14285840539324064193811326173908) (.leaf 54496156842487894535832276)) (.leaf 13018191752484564214258385027796)))) (by decide +kernel)
+
+private theorem LeafMid200p100 : Certified 3 200 212 0 61 5 18 :=
+  sideCert LeafMid200p98 LeafMid200p99
+
+private theorem LeafMid200p101 : Certified 3 213 224 0 61 7 18 :=
+  leafCert (.side
+(.side
+(.time 13 13
+(.leaf 65725944518896583146210014) (.leaf 67539333248318526908269278)) (.leaf 16437380374825900084954748420830)) (.side
+(.time 13 13
+(.leaf 14761211327798379642003549323998) (.leaf 15248959750500664442995351225054)) (.time 13 13
+(.leaf 13493560727570150239819648729812) (.leaf 13968929702655736265380912431828)))) (by decide +kernel)
+
+private theorem LeafMid200p102 : Certified 3 200 224 0 61 3 18 :=
+  timeCert 5 7 (by decide +kernel) LeafMid200p100 LeafMid200p101
+
+private theorem LeafMid200p103 : Certified 3 200 212 0 61 19 33 :=
+  leafCert (.side
+(.size
+(.time 11 12
+(.side
+(.leaf 3447194526) (.leaf 3178759454)) (.side
+(.leaf 3547857822) (.leaf 3279422942))) (.time 11 12
+(.side
+(.leaf 13150) (.leaf 12126)) (.leaf 930049640891102))) (.size
+(.time 11 12
+(.side
+(.leaf 200968732301480428244) (.leaf 695922530714511)) (.side
+(.leaf 207886261329121510100) (.leaf 722654408475540))) (.time 11 12
+(.leaf 200878659965334323919) (.leaf 207796188992975405775)))) (by decide +kernel)
+
+private theorem LeafMid200p104 : Certified 3 213 224 0 61 19 33 :=
+  leafCert (.side
+(.size
+(.side
+(.leaf 257642030699508138718) (.leaf 912457706505118)) (.side
+(.leaf 14302) (.leaf 13278))) (.size
+(.side
+(.time 13 13
+(.leaf 214803790356762591956) (.leaf 846486908175262)) (.time 13 13
+(.leaf 749042687542164) (.leaf 775430966608788))) (.side
+(.leaf 3226469268) (.leaf 11284)))) (by decide +kernel)
+
+private theorem LeafMid200p105 : Certified 3 200 224 0 61 19 33 :=
+  timeCert 5 7 (by decide +kernel) LeafMid200p103 LeafMid200p104
+
+private theorem LeafMid200p106 : Certified 3 200 224 0 61 3 33 :=
+  sizeCert LeafMid200p102 LeafMid200p105
+
+private theorem LeafMid200p107 : Certified 3 200 224 62 123 3 18 :=
+  leafCert (.time 5 7
+(.side
+(.size
+(.time 11 12
+(.leaf 43266358789785664463831754) (.leaf 0)) (.time 11 12
+(.leaf 43266358789785664463831754) (.leaf 11817389867153900374237490184906))) (.leaf 136225049342053450634)) (.side
+(.side
+(.time 13 13
+(.leaf 46902581017624225736819404) (.leaf 12770603706848412180583565492943)) (.leaf 11500475403708113601919552324298)) (.leaf 150060107397335614346))) (by decide +kernel)
+
+private theorem LeafMid200p108 : Certified 3 200 224 62 123 19 33 :=
+  leafCert (.time 5 7
+(.side
+(.leaf 45079744060443094405350090) (.leaf 7562)) (.side
+(.size
+(.leaf 48706521519286981929468618) (.leaf 10314)) (.leaf 8330))) (by decide +kernel)
+
+private theorem LeafMid200p109 : Certified 3 200 224 62 123 3 33 :=
+  sizeCert LeafMid200p107 LeafMid200p108
+
+private theorem LeafMid200p110 : Certified 3 200 224 0 123 3 33 :=
+  sideCert LeafMid200p106 LeafMid200p109
+
+private theorem LeafMid200p111 : Certified 3 225 237 0 61 7 18 :=
+  leafCert (.side
+(.time 13 15
+(.side
+(.leaf 69654949973879614143464158) (.leaf 943243931419550)) (.side
+(.leaf 1040000954663838) (.leaf 3698853150))) (.time 13 15
+(.side
+(.leaf 15803555074711785384206396818142) (.leaf 14523525026866857206591958024916)) (.side
+(.leaf 236889522781573088158) (.leaf 57216236477856296358380244)))) (by decide +kernel)
+
+private theorem LeafMid200p112 : Certified 3 238 249 0 61 10 18 :=
+  leafCert (.side
+(.side
+(.time 15 16
+(.leaf 279547618452026426270) (.leaf 1092777512797086)) (.leaf 18418086251071237946737109238494)) (.side
+(.time 15 16
+(.leaf 243807051809214170014) (.leaf 956438070952862)) (.time 15 16
+(.leaf 59029618289749212479357652) (.leaf 232097692090853491604)))) (by decide +kernel)
+
+private theorem LeafMid200p113 : Certified 3 225 249 0 61 3 18 :=
+  timeCert 7 10 (by decide +kernel) LeafMid200p111 LeafMid200p112
+
+private theorem LeafMid200p114 : Certified 3 225 249 0 61 19 33 :=
+  leafCert (.time 7 10
+(.side
+(.size
+(.time 13 15
+(.side
+(.leaf 3866624926) (.leaf 3598190046)) (.side
+(.leaf 3967288222) (.leaf 14110))) (.time 13 15
+(.leaf 3866624926) (.leaf 3967288222))) (.size
+(.time 13 15
+(.side
+(.leaf 229971993753932006302) (.leaf 806217292186516)) (.side
+(.leaf 903661512819614) (.leaf 832605571253140))) (.time 13 15
+(.side
+(.leaf 12766) (.leaf 11732)) (.side
+(.leaf 13150) (.leaf 12116))))) (.side
+(.size
+(.side
+(.leaf 286465147479667508126) (.leaf 3900179358)) (.side
+(.leaf 15902) (.leaf 14878))) (.size
+(.side
+(.leaf 65725930683838527864046302) (.leaf 15949633765512344705219511190228)) (.side
+(.leaf 13918) (.leaf 3377464212))))) (by decide +kernel)
+
+private theorem LeafMid200p115 : Certified 3 225 249 0 61 3 33 :=
+  sizeCert LeafMid200p113 LeafMid200p114
+
+private theorem LeafMid200p116 : Certified 3 225 249 62 123 3 18 :=
+  leafCert (.time 7 10
+(.side
+(.time 13 15
+(.leaf 13322723141536193366571063182026) (.leaf 13798092116621779392132326884042)) (.leaf 43266369166105594355516298)) (.side
+(.side
+(.time 15 16
+(.leaf 14279652628904444227696220439247) (.leaf 214713757946784777108)) (.leaf 3534012924615225555649490870126248650)) (.leaf 46893153542478509520716682))) (by decide +kernel)
+
+private theorem LeafMid200p117 : Certified 3 225 249 62 123 19 33 :=
+  leafCert (.time 7 10
+(.side
+(.size
+(.time 13 15
+(.leaf 50822155538670638267368138) (.leaf 52635544268092582029427402)) (.leaf 2921857930)) (.leaf 2401764618)) (.side
+(.size
+(.side
+(.leaf 14755019790601300831313722081999) (.leaf 196176980775749026698)) (.leaf 3123184522)) (.leaf 682384893150090))) (by decide +kernel)
+
+private theorem LeafMid200p118 : Certified 3 225 249 62 123 3 33 :=
+  sizeCert LeafMid200p116 LeafMid200p117
+
+private theorem LeafMid200p119 : Certified 3 225 249 0 123 3 33 :=
+  sideCert LeafMid200p115 LeafMid200p118
+
+private theorem LeafMid200p120 : Certified 3 200 249 0 123 3 33 :=
+  timeCert 3 3 (by decide +kernel) LeafMid200p110 LeafMid200p119
+
+private theorem LeafMid200p121 : Certified 3 200 249 0 123 34 64 :=
+  leafCert (.time 3 3
+(.side
+(.size
+(.time 5 7
+(.side
+(.size
+(.leaf 13534) (.leaf 13534)) (.leaf 3023045324)) (.side
+(.leaf 3749184414) (.leaf 845455961096911))) (.time 5 7
+(.side
+(.leaf 13534) (.leaf 11530)) (.side
+(.leaf 14302) (.leaf 12300)))) (.leaf 708635481080520)) (.side
+(.size
+(.time 7 10
+(.side
+(.leaf 3967288222) (.size
+(.leaf 902974164435668) (.leaf 13140))) (.side
+(.leaf 4168614814) (.size
+(.leaf 955750722568916) (.leaf 13908)))) (.time 7 10
+(.side
+(.leaf 15134) (.leaf 13135)) (.side
+(.leaf 15902) (.leaf 13908)))) (.size
+(.leaf 214623645684470383306) (.leaf 11914)))) (by decide +kernel)
+
+private theorem LeafMid200p122 : Certified 3 200 249 0 123 3 64 :=
+  sizeCert LeafMid200p120 LeafMid200p121
+
+private theorem LeafMid200p123 : Certified 3 200 249 124 246 3 64 :=
+  leafCert (.size
+(.time 3 3
+(.leaf 2058750388785690418388444473880216264) (.leaf 675802133301811390047714548881589733950152)) (.leaf 7944)) (by decide +kernel)
+
+private theorem LeafMid200p124 : Certified 3 200 249 0 246 3 64 :=
+  sideCert LeafMid200p122 LeafMid200p123
+
+private theorem LeafMid200p125 : Certified 3 200 249 0 246 65 125 :=
+  leafCert (.side
+(.size
+(.time 3 3
+(.leaf 14280) (.side
+(.size
+(.leaf 15882) (.leaf 15882)) (.leaf 11912))) (.leaf 0)) (.leaf 7944)) (by decide +kernel)
+
+private theorem LeafMid200p126 : Certified 3 200 249 0 246 3 125 :=
+  sizeCert LeafMid200p124 LeafMid200p125
+
+theorem clear3_200_249 : Clear 3 200 249 :=
+  checked 3 (by decide +kernel) LeafMid200p126
+
+private theorem LeafMid200p128 : Certified 4 200 212 0 30 5 18 :=
+  leafCert (.size
+(.time 11 12
+(.side
+(.leaf 62099164754209686492283614) (.leaf 833292969968862)) (.leaf 0)) (.time 11 12
+(.side
+(.leaf 62099164754209686492283614) (.leaf 833292969968862)) (.side
+(.leaf 63912553483631630254342878) (.leaf 859681249035486)))) (by decide +kernel)
+
+private theorem LeafMid200p129 : Certified 4 200 212 31 61 5 18 :=
+  leafCert (.size
+(.time 11 12
+(.side
+(.leaf 52682765807222941576856286) (.leaf 47847062528764424945140436)) (.leaf 0)) (.time 11 12
+(.side
+(.time 14 15
+(.leaf 197509985379929817812) (.leaf 766634940695774)) (.leaf 47847062528764424945140436)) (.side
+(.leaf 54543378381618254083261150) (.leaf 49660451258186368707199700)))) (by decide +kernel)
+
+private theorem LeafMid200p130 : Certified 4 200 212 0 61 5 18 :=
+  sideCert LeafMid200p128 LeafMid200p129
+
+private theorem LeafMid200p131 : Certified 4 213 224 0 61 7 18 :=
+  leafCert (.side
+(.side
+(.time 13 13
+(.leaf 250724519264136987358) (.leaf 257642048291778069214)) (.leaf 62703627664017001012527838)) (.side
+(.time 13 13
+(.leaf 56356767111040197912429278) (.leaf 221901481648965812958)) (.time 13 13
+(.leaf 196357063875322970836) (.leaf 203274592902964052692)))) (by decide +kernel)
+
+private theorem LeafMid200p132 : Certified 4 200 224 0 61 3 18 :=
+  timeCert 5 7 (by decide +kernel) LeafMid200p130 LeafMid200p131
+
+private theorem LeafMid200p133 : Certified 4 200 224 0 61 19 33 :=
+  leafCert (.time 5 7
+(.side
+(.size
+(.time 11 12
+(.side
+(.leaf 3447194846) (.leaf 12126)) (.side
+(.leaf 3547858142) (.leaf 12510))) (.time 11 12
+(.side
+(.leaf 13150) (.leaf 12126)) (.leaf 243806972644242752222))) (.size
+(.time 11 12
+(.side
+(.leaf 766635074913492) (.leaf 2656044244)) (.side
+(.leaf 793023488197844) (.leaf 2756707540))) (.time 11 12
+(.side
+(.leaf 11156) (.leaf 10132)) (.side
+(.leaf 11540) (.leaf 10516))))) (.side
+(.size
+(.side
+(.leaf 257642048291778069214) (.leaf 3480749278)) (.side
+(.leaf 14302) (.leaf 13278))) (.size
+(.side
+(.leaf 58170155840462141607379678) (.leaf 53287228717030256231318228)) (.side
+(.leaf 12318) (.leaf 11284))))) (by decide +kernel)
+
+private theorem LeafMid200p134 : Certified 4 200 224 0 61 3 33 :=
+  sizeCert LeafMid200p132 LeafMid200p133
+
+private theorem LeafMid200p135 : Certified 4 200 224 62 123 3 33 :=
+  leafCert (.size
+(.time 5 7
+(.side
+(.size
+(.time 11 12
+(.leaf 43266366860236196795646666) (.leaf 0)) (.time 11 12
+(.leaf 43266366860236196795646666) (.leaf 45079755589658140557705930))) (.leaf 519657272902858)) (.side
+(.side
+(.time 13 13
+(.leaf 682728458290383) (.leaf 185890750774340486351)) (.leaf 43870829770043511382999754)) (.leaf 572433831036106))) (.time 5 7
+(.side
+(.leaf 45079755589658140557705930) (.leaf 7562)) (.side
+(.leaf 48706533048502028014715594) (.leaf 8330)))) (by decide +kernel)
+
+private theorem LeafMid200p136 : Certified 4 200 224 0 123 3 33 :=
+  sideCert LeafMid200p134 LeafMid200p135
+
+private theorem LeafMid200p137 : Certified 4 225 249 0 61 3 18 :=
+  leafCert (.time 7 10
+(.side
+(.time 13 15
+(.side
+(.leaf 265712498824025998046) (.leaf 3598189790)) (.side
+(.leaf 1040001155990750) (.leaf 3698853598))) (.time 13 15
+(.side
+(.leaf 877273300862174) (.leaf 55402848901355857287054036)) (.side
+(.leaf 903661982581982) (.leaf 832605638362324)))) (.side
+(.side
+(.time 15 16
+(.leaf 1066389300839646) (.leaf 1092777714123998)) (.leaf 268018447386490176734)) (.side
+(.leaf 65725942213053574016402142) (.leaf 4181102695305390756521613978783187668)))) (by decide +kernel)
+
+private theorem LeafMid200p138 : Certified 4 225 249 0 61 19 33 :=
+  leafCert (.time 7 10
+(.side
+(.size
+(.time 13 15
+(.side
+(.leaf 3866625246) (.leaf 13726)) (.side
+(.leaf 3967288542) (.leaf 14110))) (.time 13 15
+(.leaf 1013612608488158) (.leaf 3967288542))) (.size
+(.time 13 15
+(.side
+(.leaf 3346531550) (.leaf 3075474644)) (.side
+(.leaf 3447195358) (.leaf 3176137940))) (.time 13 15
+(.side
+(.leaf 12766) (.leaf 11732)) (.leaf 62051940909236317747938004)))) (.side
+(.size
+(.side
+(.leaf 1092777579906270) (.leaf 3900180190)) (.side
+(.leaf 15902) (.leaf 14878))) (.size
+(.side
+(.leaf 956438272279774) (.leaf 60843015089621688573231828)) (.side
+(.leaf 13918) (.leaf 12884))))) (by decide +kernel)
+
+private theorem LeafMid200p139 : Certified 4 225 249 0 61 3 33 :=
+  sizeCert LeafMid200p137 LeafMid200p138
+
+private theorem LeafMid200p140 : Certified 4 225 249 62 123 3 33 :=
+  leafCert (.size
+(.time 7 10
+(.side
+(.time 13 15
+(.leaf 50822153232827629070451402) (.leaf 52635541962249572899619530)) (.leaf 165048126539710334154)) (.side
+(.side
+(.leaf 3869564566880651041752433824854180564) (.leaf 51436060911629617473782476)) (.leaf 178883202187178542282))) (.time 7 10
+(.side
+(.size
+(.leaf 52635541962249572832510666) (.leaf 11146)) (.leaf 9162)) (.side
+(.size
+(.side
+(.leaf 56285931433652480942015188) (.leaf 2855273676)) (.leaf 3123184842)) (.leaf 2603092170)))) (by decide +kernel)
+
+private theorem LeafMid200p141 : Certified 4 225 249 0 123 3 33 :=
+  sideCert LeafMid200p139 LeafMid200p140
+
+private theorem LeafMid200p142 : Certified 4 200 249 0 123 3 33 :=
+  timeCert 3 3 (by decide +kernel) LeafMid200p136 LeafMid200p141
+
+private theorem LeafMid200p143 : Certified 4 200 249 0 123 34 64 :=
+  leafCert (.time 3 3
+(.side
+(.size
+(.time 5 7
+(.side
+(.size
+(.leaf 3547857630) (.leaf 13534)) (.leaf 792679486849743)) (.side
+(.leaf 982826282910430) (.size
+(.leaf 3226469588) (.leaf 12303)))) (.time 5 7
+(.side
+(.leaf 13534) (.leaf 11530)) (.side
+(.leaf 14302) (.leaf 12303)))) (.leaf 10312)) (.side
+(.size
+(.time 7 10
+(.side
+(.leaf 1040000887554782) (.size
+(.leaf 3444573396) (.leaf 13140))) (.side
+(.leaf 4168615134) (.size
+(.leaf 3645899988) (.leaf 13908)))) (.time 7 10
+(.side
+(.leaf 15134) (.leaf 13135)) (.side
+(.leaf 15902) (.leaf 13908)))) (.size
+(.leaf 3123184842) (.leaf 11914)))) (by decide +kernel)
+
+private theorem LeafMid200p144 : Certified 4 200 249 0 123 3 64 :=
+  sizeCert LeafMid200p142 LeafMid200p143
+
+private theorem LeafMid200p145 : Certified 4 200 249 124 246 3 64 :=
+  leafCert (.size
+(.time 3 3
+(.leaf 29958788804097173704672456) (.leaf 37514561341630550697313480)) (.leaf 7944)) (by decide +kernel)
+
+private theorem LeafMid200p146 : Certified 4 200 249 0 246 3 64 :=
+  sideCert LeafMid200p144 LeafMid200p145
+
+private theorem LeafMid200p147 : Certified 4 200 249 0 246 65 125 :=
+  leafCert (.leaf 0) (by decide +kernel)
+
+private theorem LeafMid200p148 : Certified 4 200 249 0 246 3 125 :=
+  sizeCert LeafMid200p146 LeafMid200p147
+
+theorem clear4_200_249 : Clear 4 200 249 :=
+  checked 3 (by decide +kernel) LeafMid200p148
+end Erdos272.Cross.Solver

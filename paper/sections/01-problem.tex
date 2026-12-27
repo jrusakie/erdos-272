@@ -1,0 +1,53 @@
+\section{The question and the answer}\label{sec:problem}
+
+\subsection{Statement}
+An \emph{arithmetic progression} (AP) is a set $\{x+id:0\le i<k\}$ with $x\in\Z$ and integers $k,d\ge1$.
+Sets with one or two elements are APs. The empty set is not.
+
+\begin{definition}\label{def:legal}
+Let $n\ge1$. A family $\F$ of subsets of $\{1,\dots,n\}$ is \emph{legal} if $R\cap T$ is an AP whenever $R,T\in\F$ and
+$R\ne T$. Write $t(n)$ for the largest number of members of a legal family.
+\end{definition}
+
+The members need not be APs themselves. The wording of the problem page and of the book of Erd\H os and
+Graham~\cite{eg} lists sets $A_1,\dots,A_t$ and requires the condition for $i\ne j$. The sets are understood to be
+different, as in Szab\'o's definition~\cite{szabo}. Otherwise copies of a singleton would give arbitrarily large
+families. The formal statement in Lean of the project Formal Conjectures~\cite{fc} uses a finite set of finite
+sets, hence distinct members. Section~\ref{sec:lean-statement} compares our formal statement with that file.
+
+\begin{theorem}[O'Keefe~\cite{okeefe}]\label{thm:main}
+For every $n\ge1$ one has $t(n)=B(n)=1+\binom n2+\floor{(n-1)/4}$.
+\end{theorem}
+
+The two forms of $B(n)$ agree because $1+\floor{(n-1)/4}=\ceil{n/4}$ for every $n\ge1$. The first values
+$B(1),\dots,B(12)$ are $1,2,4,7,12,17,23,30,39,48,58,69$.
+
+\subsection{Vocabulary}
+As in~\cite{okeefe}, the elements of $\{1,\dots,n\}$ are called \emph{sites} and the members of $\F$ \emph{rows}. A row is
+\emph{genuine} if it is an AP and \emph{crooked} if not. An \emph{ordinary} row is an interval, that is, an AP of
+step one. A row \emph{omits} a site or a set if it is disjoint from it, and is then an \emph{omitter} of it. The
+\emph{hull} $\hull A$ of a set $A$ of at least two integers is the smallest AP containing it. It fills the interval
+between $\min A$ and $\max A$ with step $\gcd\{x-\min A:x\in A\}$, and every AP containing $A$ contains it. The article
+works on $\{0,\dots,n-1\}$ and the Lean files on $\{1,\dots,n\}$. Translation changes neither the hypothesis nor the
+number of rows.
+
+\subsection{A route of five minutes}\label{sec:route}
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}r>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+ & Question & Where to look\\
+\midrule
+1 & Is it the question asked? & Definition~\ref{def:legal} and Theorem~\ref{thm:main}. In Lean \sid{Erdos272.IsArithInterSet},
+ \sid{Erdos272.maxArithInterCard}, compared mechanically with Formal Conjectures (Section~\ref{sec:lean-statement}).\\
+2 & Which argument covers which $n$? & Table~\ref{tab:coverage}.\\
+3 & Why is no case missing? & Theorem~\ref{thm:tree} and its proof, two pages. In Lean \sid{Erdos272.Plano.cierre}.\\
+4 & What has to be believed for $21\le n\le299$? & The eighteen rows of Table~\ref{tab:premises}. In Lean
+ \sid{Erdos272.Plano.Pendiente}.\\
+5 & Were all computations run and all replies read? & Section~\ref{sec:replay}. The log is \sid{logs/replay.log}, its last line
+ is \sid{All 13 verification stages passed.}\\
+6 & Can I test a small case by hand? & For $n=5$ the construction of Section~\ref{sec:construction} gives the $12$ sets listed there.
+ The command \sid{python3 checks/small.py} finds by exhaustive search that $12$ is the maximum, and does the same for
+ every $n\le9$.\\
+\bottomrule
+\end{tabularx}
+\end{center}

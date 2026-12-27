@@ -1,0 +1,10 @@
+$ pairs/compare.py colours pairs/colour.cpp 21 27
+order 21 questions 28 excluded 28 same candidates 28
+order 22 questions 22 excluded 22 same candidates 22
+order 23 questions 18 excluded 18 same candidates 18
+order 24 questions 12 excluded 12 same candidates 12
+order 25 questions 13 excluded 13 same candidates 13
+order 26 questions 10 excluded 10 same candidates 10
+order 27 questions 6 excluded 6 same candidates 6
+least margin 45 colours
+different 0

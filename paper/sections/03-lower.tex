@@ -1,0 +1,74 @@
+\section{The lower bound and families through one point}\label{sec:lower}
+
+Both results of this section are earlier and have short proofs. They are included because the whole argument
+starts from them, and both have Lean proofs here without hypotheses.
+
+\subsection{Szab\'o's construction}\label{sec:construction}
+\begin{theorem}[Szab\'o~\cite{szabo}]\label{thm:lower}
+For every $n\ge1$ there is a legal family with $B(n)$ members, all through one site.
+\status{Lean: \sid{Erdos272.lower_bound}}
+\end{theorem}
+\begin{proof}
+Translate a middle site to $0$, so that the board contains all integers $x$ with $\abs x\le\floor{(n-1)/2}$. Take $\{0\}$ and all pairs and
+triples through $0$. These are $1+(n-1)+\binom{n-1}2=1+\binom n2$ sets, and two different ones meet in one or two sites, one of
+which is~$0$. For each $d$ with $1\le d\le\floor{(n-1)/4}$ remove the two crooked triples $\{-2d,0,d\}$ and $\{-d,0,2d\}$ and insert the
+three APs
+\[
+ \{-2d,-d,0,d\},\qquad \{-d,0,d,2d\},\qquad \{-2d,-d,0,d,2d\}.
+\]
+A removed triple determines $d$ as the gcd of its two nonzero sites, so no triple is removed twice. Two inserted sets meet in an AP, because
+each is an interval in a residue class and both contain~$0$. A surviving triple or pair meets an inserted set in one or two sites or is contained
+in it. In the last case a triple is an AP, because the only crooked triples through $0$ inside $\{-2d,\dots,2d\}\cap d\Z$ are the
+two removed. Each $d$ gains one set.
+\end{proof}
+
+For $n=5$ and the sites $-2,\dots,2$ this gives $\{0\}$, the four pairs through $0$, the four triples $\{-2,-1,0\}$, $\{-2,0,2\}$, $\{-1,0,1\}$,
+$\{0,1,2\}$ and the three APs above with $d=1$. These are $12=B(5)$ sets.
+
+\subsection{Private triples}
+\begin{lemma}\label{lem:private}
+Let $\F$ be legal, $R\in\F$ and $A\subseteq R$ with $\card A\ge2$ and $\hull A\not\subseteq R$. Then no other row contains $A$. If $R$ is crooked
+and $h\in R$, there are distinct $x,y\in R\setminus\{h\}$ such that $\{h,x,y\}$ has this property in $R$.
+\end{lemma}
+\begin{proof}
+If another row $T$ contained $A$, then $R\cap T$ would be an AP containing $A$, hence $\hull A\subseteq R\cap T\subseteq R$.
+For the second part translate $h$ to $0$, let $x$ be a site of $R\setminus\{0\}$ of least absolute value, and reflect so that $x>0$. Let $J$ be the longest
+run of consecutive multiples of $x$ in $R$ that contains $0$ and $x$. As $R$ is crooked there is $y\in R\setminus J$. If $x$ does not divide $y$, then
+$\hull{\{0,x,y\}}$ contains $\gcd(x,y)<x$, which is not in $R$. If $x$ divides $y$, the hull contains the multiples of $x$ between $J$ and $y$, and
+one of them is missing from $R$ by the choice of $J$.
+\end{proof}
+
+A triple $A\subseteq R$ with $\hull A\not\subseteq R$ is called \emph{intrinsic} to $R$. Intrinsic triples of different rows are different. This is
+Yang's private-pair argument~\cite{yang} in the form used in~\cite{okeefe}.
+
+\subsection{Families with a common site}
+\begin{theorem}[Yang~\cite{yang}]\label{thm:centered}
+If some site belongs to every row of a legal family $\F$, then $\card\F\le B(n)$. More precisely, if the common site has $a$ sites on its left
+and $b$ on its right, then $\card\F\le1+\binom n2+\floor{\min(a,b)/2}$. \status{Lean: \sid{Erdos272.centered_upper}}
+\end{theorem}
+\begin{proof}
+Let $0$ be the common site. Call a pair $\{x,y\}$ of nonzero sites \emph{bad} if $\{0,x,y\}$ is crooked, and \emph{active} if moreover some row contains
+$\hull{\{0,x,y\}}$. There are $1+\binom n2$ sets of at most three sites through $0$. By Lemma~\ref{lem:private} each crooked row, of any
+size, has a bad pair of its own, and that pair is not active. So the crooked rows together with the genuine rows of at most three sites are at
+most $1+\binom n2$ minus the number of active bad pairs. It remains to compare the genuine rows with at least four sites with
+the active bad pairs, step by step.
+
+Fix $d\ge1$ and consider the cells $(i,j)$, $i,j\ge0$, for which the window $\{td:-i\le t\le j\}$ lies in some row, including $(0,0)$. With $(i,j)$ every
+smaller cell is present. Let $u$ and $v$ be the largest $i$ and $j$ with $(i,0)$ and $(0,j)$ present. An active bad pair is counted at $d=\gcd(\abs x,\abs y)$. Its hull is a
+window. Put $T(k)=\sum_{1\le i\le j\le k}[\gcd(i,j)=1]$ and $U(u,v)=\sum_{1\le i\le u,\,1\le j\le v}[\gcd(i,j)=1]$. On an axis with $k$ sites the
+windows with at least four sites are $k-[k\ge1]-[k\ge2]$ in number, and the active bad pairs are $T(k)-[k\ge1]-[k\ge2]$, since only the index pairs $(1,1)$ and $(1,2)$ of $T(k)$ do not give
+a bad pair. The difference is $k-T(k)$. In the interior, $(1,1)$ contributes neither, and any other cell
+$(i,j)$ contributes one long window and one active bad pair if $\gcd(i,j)=1$, so its contribution is never negative and filling up the rectangle can only
+increase the total. Hence the excess at $d$ is at most $-E(u,v)$ with
+\[
+ E(u,v)=T(u)+T(v)+U(u,v)-u-v-uv .
+\]
+At most $uv/p^2$ interior pairs are divisible by a prime $p$ in both entries and $\sum_p p^{-2}<0.46$, so $U(u,v)\ge0.54\,uv$. With $T(k)\ge U(k,k)/2$ and
+$uv\le(u+v)^2/4$,
+\[
+ E(u,v)\ge0.27(u^2+v^2)+0.54uv-uv-(u+v)\ge\tfrac1{50}(u+v)^2-(u+v),
+\]
+which is nonnegative for $u+v\ge50$. For $u+v<50$ the $1275$ values are computed exactly. The only negative ones are $-1$ at $(2,2)$, $(4,4)$ and $(6,6)$.
+So the excess at $d$ is at most one, and it is positive only if both axes have length at least two, that is, $2d\le\min(a,b)$. Summing over $d$ gives the second bound,
+and $\min(a,b)\le(n-1)/2$ gives the first.
+\end{proof}

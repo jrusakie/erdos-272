@@ -1,0 +1,54 @@
+\section{The Lean part}\label{sec:lean}
+
+\subsection{What is proved}
+The Lean project in \sid{lean} uses Lean~4.36.0 and Mathlib at the tag \sid{v4.36.0}. Table~\ref{tab:lean} lists the main results. The only axioms that occur are \sid{propext}, \sid{Classical.choice} and \sid{Quot.sound}. There is no \sid{sorry}, no \sid{native_decide} and no additional axiom.
+
+\begin{table}[ht]
+\caption{Main declarations, in the namespace \sid{Erdos272}. The value of \sid{erdos_272.answer} is $B(n)$.}\label{tab:lean}
+\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{0.20\linewidth}@{}}
+\toprule
+Declaration & Content & Hypotheses\\
+\midrule
+\sid{lower_bound} & $t(n)\ge B(n)$ for $n\ge1$ & none\\
+\sid{centered_upper} & at most $B(n)$ rows if some site is common to all & none\\
+\sid{two_members_upper} & Lemma~\ref{lem:twopairs} & none\\
+\sid{Summary.small} & $t(n)=B(n)$ for $1\le n\le12$ & none\\
+\sid{exact_8000} & $t(n)=B(n)$ for $n\ge8000$ & none\\
+\sid{Plano.cierre} & Theorem~\ref{thm:tree}, $21\le n\le299$ & the $18$ premises\\
+\sid{Summary.reduction} & Theorem~\ref{thm:reduction}, all $n\ge1$ & the $18$ premises and~\cite{jain}\\
+\midrule
+\sid{Plano.u_vacio_alto}, \sid{Plano.t_vacio_alto} & the cases $H_3=\varnothing$ of U for $n\ge44$ and of T for $n\ge74$ & none\\
+\sid{Plano.filas_seis} & no strict family with $m\ge6$ for $26\le n\le38$ & none\\
+\sid{Plano.rr_cinco} & $r\le5$ for strict families with $m\ge4$, $29\le n\le35$ & none\\
+\sid{Plano.ligera} & the lemma \emph{light} at $n=21,22$ & none\\
+\sid{Plano.doble}, \sid{Plano.tasas}, \sid{Plano.encierro}, \sid{Plano.raices} & Lemmas 6.1, 6.2, 6.3, 17.8, 20.2 of~\cite{okeefe} & none\\
+\sid{Reja.soporte}, \sid{Reja.rejilla}, \sid{Wu.sparse} & Lemmas 4.5, 4.4, 4.3 of~\cite{okeefe} & none\\
+\sid{Reserva.reservado} & the inequality \sid{three:reserved} of~\cite{okeefe} & none\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+So the inputs of Appendices~\ref{app:pairs} and~\ref{app:links}, except the results of the two computations, have Lean proofs. The step from these lemmas to the eighteen premises is not formalised.
+
+\subsection{The formal statement}\label{sec:lean-statement}
+The file \sid{statement/upstream/272.lean} is an unchanged copy of the file for this problem in Formal Conjectures~\cite{fc}. It defines
+\begin{center}
+\begin{minipage}{0.93\linewidth}\footnotesize
+\begin{verbatim}
+def IsArithInterSet (N : Nat) (A : Finset (Finset Nat)) : Prop :=
+  A <= (Finset.Icc 1 N).powerset /\
+    (SetLike.coe A).Pairwise fun S T =>
+      exists l > 0, (SetLike.coe (S \cap T)).IsAPOfLength l
+\end{verbatim}
+\end{minipage}
+\end{center}
+(shown with ASCII symbols), and $t(n)$ as the supremum of the cardinalities of such $A$. The members of a \sid{Finset} are different, so this is Definition~\ref{def:legal}. The file states the theorem as \sid{maxArithInterCard N = erdos_272.answer N} for all $N\ge1$ and leaves \sid{answer} open. We define it as \sid{N.choose 2 + (N + 3) / 4}, which is $\binom N2+\ceil{N/4}$.
+
+A supremum of a set of natural numbers is $0$ in Lean if the set is unbounded. Here all sets are subsets of a finite set, so this does not occur. Our project does not import Formal Conjectures. The program \sid{checks/statement/cross.sh} compiles the upstream file with its own library. The definitions \sid{Set.IsAPOfLengthWith}, \sid{Set.IsAPOfLength}, \sid{IsArithInterSet} and \sid{maxArithInterCard} and the statement of the theorem agree with ours as elaborated terms, with every implicit argument written out (\sid{logs/statement.log}).
+
+\subsection{How it was checked}
+\LeanChecks
+The times are from macOS (arm64). A second complete run on Ubuntu 24.04 (arm64) passed too, and its compiled files have the same SHA-256 value (\sid{logs/linux/lean}).
+
+These checks concern the Lean theorems with their hypotheses. They say nothing about the truth of the eighteen premises.

@@ -1,0 +1,2 @@
+$ pairs/positions.cpp 28 28 common
+order 28 placements 4032 cases 1209600 survivors 0 groups 0

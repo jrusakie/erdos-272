@@ -1,0 +1,70 @@
+theorem Erdos272.Summary.reduction (outer :
+    (forall (n : Nat),
+    Or (And (LE.le (OfNat.ofNat 1) n) (LE.le n (OfNat.ofNat 20))) (LE.le (OfNat.ofNat 300) n) → Eq
+      (Erdos272.maxArithInterCard n) (Erdos272.erdos_272.answer n))) (P : Erdos272.Plano.Pendiente) (n : Nat)
+  (a._@._internal._hyg.0 : GE.ge n (OfNat.ofNat 1)) :
+  Eq (Erdos272.maxArithInterCard n) (Erdos272.erdos_272.answer n) :=
+  _
+
+theorem Erdos272.Summary.small (n : Nat) (hn : LE.le (OfNat.ofNat 1) n) (hu : LE.le n (OfNat.ofNat 12)) :
+  Eq (Erdos272.maxArithInterCard n) (Erdos272.erdos_272.answer n) :=
+  _
+
+theorem Erdos272.lower_bound (n : Nat) (hn : LE.le (OfNat.ofNat 1) n) :
+  LE.le (Erdos272.erdos_272.answer n) (Erdos272.maxArithInterCard n) :=
+  _
+
+theorem Erdos272.exact_8000 :
+  forall {n : Nat},
+  LE.le (OfNat.ofNat 8000) n → Eq (Erdos272.maxArithInterCard n) (Erdos272.erdos_272.answer n) :=
+  _
+
+def Erdos272.IsArithInterSet (N : Nat) (A : Finset (Finset Nat)) : Prop :=
+  And (LE.le A (Finset.powerset (Finset.Icc (OfNat.ofNat 1) N)))
+    (Set.Pairwise (SetLike.coe A)
+      (fun (S T : Finset Nat) =>
+      Exists
+        (fun (l : ENat) => And (GT.gt l (OfNat.ofNat 0)) (Set.IsAPOfLength (SetLike.coe (Min.min S T)) l))))
+
+def Erdos272.maxArithInterCard (n : Nat) : Nat :=
+  SupSet.sSup
+    (Set.ofPred
+      (fun (x._@.Solution.Problem.3609157123._hygCtx._hyg.10 : Nat) =>
+      Exists
+        (fun (A : Finset (Finset Nat)) =>
+        Exists
+          (fun (x._@.Solution.Problem.3609157123._hygCtx._hyg.41 : Erdos272.IsArithInterSet n A) =>
+          Eq (Finset.card A) x._@.Solution.Problem.3609157123._hygCtx._hyg.10))))
+
+def Erdos272.erdos_272.answer (n : Nat) : Nat :=
+  HAdd.hAdd (Nat.choose n (OfNat.ofNat 2)) (HDiv.hDiv (HAdd.hAdd n (OfNat.ofNat 3)) (OfNat.ofNat 4))
+
+def Set.IsAPOfLength.{u_1} :
+  forall {α : Type u_1} [inst._@.Solution.AP.3733699095._hygCtx._hyg.3 : AddCommMonoid α],
+  Set α → ENat → Prop :=
+  fun {α : Type u_1} [inst._@.Solution.AP.3733699095._hygCtx._hyg.3 : AddCommMonoid α] (s : Set α)
+    (l : ENat) =>
+  Exists (fun (a : α) => Exists (fun (d : α) => Set.IsAPOfLengthWith s l a d))
+
+def Set.IsAPOfLengthWith.{u_1} :
+  forall {α : Type u_1} [inst._@.Solution.AP.2092463400._hygCtx._hyg.3 : AddCommMonoid α],
+  Set α → ENat → α → α → Prop :=
+  fun {α : Type u_1} [inst._@.Solution.AP.2092463400._hygCtx._hyg.3 : AddCommMonoid α] (s : Set α)
+    (l : ENat) (a d : α) =>
+  And (Eq (ENat.card (Set.Elem s)) l)
+    (Eq s
+      (Set.ofPred
+        (fun (x._@.Solution.AP.2092463400._hygCtx._hyg.27 : α) =>
+        Exists
+          (fun (n : Nat) =>
+          Exists
+            (fun (x._@.Solution.AP.2092463400._hygCtx._hyg.60 : LT.lt (Nat.cast n) l) =>
+            Eq (HAdd.hAdd a (HSMul.hSMul n d)) x._@.Solution.AP.2092463400._hygCtx._hyg.27)))))
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+

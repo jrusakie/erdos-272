@@ -1,0 +1,5 @@
+board 25 pos 17528 arms 1081598 pass 139282 tuples 3356636 live 1687129 calls 1096 cpu 3.55278
+cover L 25 17528 1096 1082
+accepted {'L': 1082} failed attempts 0
+25 1247 27112186 1077564 300 2
+finished L 25 1005.699

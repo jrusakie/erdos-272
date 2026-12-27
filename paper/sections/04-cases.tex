@@ -1,0 +1,128 @@
+\section{Why the cases are exhaustive}\label{sec:cases}
+
+This section proves that the case distinction used for $21\le n\le299$ leaves nothing out. It does not prove that each case is impossible. That is the content
+of the eighteen statements in Section~\ref{sec:premises}. Every step below is also checked by Lean.
+
+\subsection{The three cases}
+Fix $n$ and suppose that some legal family has more than $B(n)$ rows. Keep exactly $M=B(n)+1$ of them. This is done \emph{once, before any other choice},
+because the parameters below depend on the family. Call a legal family with exactly $M$ rows \emph{strict}. Since $M\ge2$, all rows are nonempty
+and any two rows meet. By Theorem~\ref{thm:centered} a strict family has no common site. In particular it has no row with one element, because every other row
+would contain that element. For $A\subseteq\{1,\dots,n\}$ let $o(A)$ be the number of rows disjoint from $A$, and let $m$ be the least size of a row.
+
+\begin{lemma}[Replacement]\label{lem:replace}
+Let $\F$ be strict, let $A$ be a pair of sites or an AP with three sites, and suppose that $o(A)\le1$. Then there is a strict family that contains $A$ and whose other
+rows belong to $\F$. If $R\in\F$ meets $A$, the new family can be chosen to contain $R$.
+\end{lemma}
+\begin{proof}
+If $A$ is a row, take $\F$. Otherwise delete the row disjoint from $A$, if there is one, and add $A$. Every nonempty subset of $A$ is an AP, so the result is legal. It has $M$ or $M+1$ rows. In the
+second case delete one row different from $A$ and $R$.
+\end{proof}
+For a crooked triple this fails, because a row containing it would meet it in the triple itself.
+
+\begin{proposition}\label{prop:utl}
+If there is a strict family at order $n$, there is one of exactly one of the following three types.
+\begin{description}[leftmargin=2.2em,style=multiline,nosep]
+\item[U] Some pair $\{h,x\}$ is a row, it is the only row with two elements, and every other pair that meets $\{h,x\}$ in one site has at least two omitters.
+\item[T] Type U is impossible at order $n$, $m=3$, and every pair has at least two omitters.
+\item[L] Types U and T are impossible at order $n$, $m\ge4$, and every pair and every AP with three sites has at least two omitters.
+\end{description}
+\end{proposition}
+\begin{proof}
+Suppose that in some strict family some pair meets every row. Then $o=0$ for this pair, and Lemma~\ref{lem:replace} gives a strict family in which it is a row $\{h,x\}$. No other row has two
+elements, by Lemma~\ref{lem:twopairs}. If a pair meeting $\{h,x\}$ in one site had at most one omitter, Lemma~\ref{lem:replace} would give a strict family in which both pairs are rows, which contradicts Lemma~\ref{lem:twopairs}. So the family has type~U.
+
+Now let type U be impossible at order $n$. A pair with at most one omitter in a strict family could be made a row by Lemma~\ref{lem:replace}, and a row with two elements meets every row, so type U would occur. Hence every pair has
+at least two omitters in every strict family, and $m\ge3$. If some strict family has $m=3$, it has type~T.
+
+Finally let U and T both be impossible. Every strict family has $m\ge4$. An AP with three sites and at most one omitter could be made a row, which gives a strict family with $m=3$, that is, type~T. So every strict family has type~L.
+\end{proof}
+
+\begin{lemma}\label{lem:twopairs}
+A legal family with two different rows of two elements has at most $B(n)$ rows, for every $n\ge1$. \status{Lean: \sid{Erdos272.two_members_upper}}
+\end{lemma}
+This is due to Davis's project~\cite{davis} for all $n$ and is Proposition~14.1 of~\cite{okeefe} for $13\le n\le27$. We use the Lean proof of this package, which has no hypotheses.
+
+The logic of Proposition~\ref{prop:utl} is what the word \emph{exhaustive} means here: if U, T and L are excluded \emph{in this order} at order $n$, there is no strict family, so $t(n)\le B(n)$.
+In excluding T one may use that U is impossible at the same order, and in excluding L that U and T are. The converse uses would be circular. Section~\ref{sec:order} lists the places where care is needed.
+
+\subsection{Two thresholds}
+Let $H_j$ be the intersection of all rows with at most $j$ elements, and $H_j=\{1,\dots,n\}$ if there are none. Then $H_1\supseteq H_2\supseteq\dots\supseteq H_n$, and
+$H_n=\varnothing$ in a strict family. Put
+\[
+ r=\min\{j:\card{H_j}\le1\},\qquad s=\min\{j:H_j=\varnothing\},\qquad\text{so that}\quad m\le r\le s\le n .
+\]
+Every site is omitted by a row with at most $s$ elements, and a site of $H_{s-1}$ has no smaller omitter. Large values of $s$ are excluded by two general statements of~\cite{okeefe}: if for
+some site $h$ there are omitters and all have at least $t$ elements, then $\card\F\le B(n)$. This is \emph{star} with $t=\sigma(n)$ and no condition on $m$, and \emph{bridge} with $t=\beta(n)$, for $m\ge4$. A second form of
+\emph{bridge} gives $\card\F\le B(n)-(n-1)$ for $m\ge4$ with $t=\beta'(n)$. The three functions are tables, printed in \cite{okeefe} and in the Lean file
+\sid{PlanoEnunciados}. So only finitely many triples $(m,r,s)$ remain for each~$n$.
+
+\subsection{Orders 28 to 299}
+\begin{theorem}[\sid{Erdos272.Plano.cierre}]\label{thm:tree}
+Let $21\le n\le299$. If the eighteen statements of Table~\ref{tab:premises} hold, then $t(n)=B(n)$. \status{Lean}
+\end{theorem}
+\begin{proof}[Proof for $n\ge28$]
+By Proposition~\ref{prop:utl} it suffices to exclude U, then T, then L. The assertions that a listed subcase is impossible are statements of Table~\ref{tab:premises}, or theorems proved here without hypotheses where this is said.
+
+\emph{Type U.} The pair $\{h,x\}$ is a row with two elements, so $H_3\subseteq\{h,x\}$ and $\card{H_3}\in\{0,1,2\}$. By \emph{star}, $s<\sigma(n)$.
+\begin{itemize}[nosep]
+\item $\card{H_3}=0$: a premise for $28\le n\le43$, a Lean theorem for $n\ge44$.
+\item $\card{H_3}=1$: a premise for $28\le n\le51$. For $52\le n\le299$ the premise \emph{centre} covers every strict family with $\card{H_3}=1$, of type U or not.
+\item $\card{H_3}=2$: a premise for $28\le n\le299$.
+\end{itemize}
+
+\emph{Type T.} There is a row with three elements. Again $\card{H_3}$ is $0$, $1$, or at least $2$.
+\begin{itemize}[nosep]
+\item $\card{H_3}=0$: a premise for $28\le n\le73$, a Lean theorem for $n\ge74$.
+\item $\card{H_3}=1$: \emph{centre}, which for $28\le n\le51$ assumes that every pair has two omitters. This holds in type T.
+\item $\card{H_3}\ge2$: a premise for $28\le n\le299$, with $s<\beta'(n)$. To see that this bound may be assumed, suppose that all omitters of some site have at least $\beta'(n)$ elements. The rows with three elements contain two fixed sites, so there are at most
+ $n-2$ of them. The others form a legal family with $m\ge4$. If it still has an omitter of the site, \emph{bridge} gives at most $B(n)-(n-1)$ rows. If not, it has a common site, and by Theorem~\ref{thm:centered}, applied after adding
+ the singleton and the $n-1$ pairs through that site, it has at most $B(n)-n$ rows. In both cases $\card\F<B(n)$.
+\end{itemize}
+
+\emph{Type L.} Here $m\ge4$, and $s<\beta(n)$ by \emph{bridge}.
+\begin{itemize}[nosep]
+\item $80\le n\le299$: one premise for all $m\ge4$.
+\item $28\le n\le79$, $m=4$: a premise with $r\le5$ for $n\le37$ and $r\le6$ for $n\ge38$. That $r$ is not larger follows from the premises on long rows and on prefixes.
+\item $28\le n\le36$, $m\ge5$: a premise if $m=5$. If $m\ge6$ a Lean theorem that uses verified certificates and no hypothesis.
+\item $37\le n\le79$, $m=5$: a premise with $r\le6$, or $n\ge50$ and $r=s=7$.
+\item $37\le n\le79$, $m\ge6$: a Lean theorem at $37$ and $38$. For $n\ge39$ a premise with $m=6$ and $r\le7$, in which moreover $r=6$ if $n\le49$ and not $r=s=7$. The remaining values are excluded by the premise on prefixes.
+\end{itemize}
+Each $n$ in the range and each value of $m$ occurs in this list.
+\end{proof}
+
+\subsection{Orders 21 to 27}\label{sec:cases-short}
+\begin{proof}[Proof of Theorem~\ref{thm:tree} for $n\le27$]
+The premise \emph{twenties} is a bundle of lemmas, one for each step in italics below (\sid{Erdos272.Plano.Veinte}). There happen to be eighteen of them too. Some are stated for all legal families with $m\ge4$ and not just for strict
+ones, because they are applied after the triples have been removed.
+
+\emph{Type U.} $H_3\subseteq\{h,x\}$, and $\card{H_3}=0$, $1$, $2$ are three of the lemmas.
+
+\emph{Type L.} For $n\le23$ the lemma \emph{reserve} gives $\card\F\le B(n)-4$ if $m\ge4$. Let $n\ge24$. By the \emph{root} inequality every site is omitted by a row with at most five elements, so $H_5=\varnothing$. By
+\emph{five} a legal family with $m\ge5$ has at most $B(n)-1$ rows, so there are at least two rows with four elements. If $\card{H_4}\le1$, use \emph{lower~(i)}. Its hypothesis that there are at least $14$ such rows for $n\le26$ holds by \emph{pair}, which excludes families with
+fewer. If $\card{H_4}\ge2$, all rows with four elements contain a fixed pair. This is excluded by \emph{pair} for $n\le26$ and by \emph{common pair} and \emph{lower~(ii)} for $n=27$.
+
+\emph{Type T.} First, there are at least five triples. Otherwise removing them leaves a legal family with $m\ge4$ and at least $B(n)-3$ rows. For $n\le23$ this contradicts \emph{reserve}. For $n\ge24$ \emph{bridge} shows that every site is omitted by a row with at most $7$ elements ($n=24$)
+or $8$ elements. Put one of the triples back. Then \emph{common pair} and \emph{lower~(iii)} give at most $B(n)-4$ rows without the triple, a contradiction.
+
+Any three triples have a common site, by \emph{centre}. We claim that at least five triples of which any three have a common site have a common site altogether. Suppose not. Two of them, $S$ and $S'$, share exactly two sites: if they shared only $p$, a triple
+omitting $p$ would have no common site with both. So any two triples share exactly two sites. Let $S=\{a,b,c\}$ and $S'=\{a,b,d\}$. A triple omitting $a$ must be $\{b,c,d\}$ and one omitting $b$ must be $\{a,c,d\}$. Every further triple shares two sites with each of these four sets, so it is one of them,
+and there are only four triples. With four triples the claim is false.
+
+Let $h$ be the common site. If the triples have a second common site, use \emph{star of links}. For $n\le22$ it assumes that $h$ and the other site have omitters with at most five elements, which follows from \emph{light}. If $H_3=\{h\}$ and $n\ge24$, use \emph{links}. For $n\le23$ the lemma \emph{links}
+covers the case that two triples share two sites. Otherwise the $q\ge5$ pairs left after deleting $h$ from the triples are disjoint, so $2q\le n-1$. A row omitting $h$ meets all of them, so it has at least $q\ge5$ elements. By \emph{words} at most ten rows with five elements do so if $q=5$, and none if $q>5$. Hence at most
+ten rows with at most five elements omit $h$. This contradicts \emph{light} at $n=21,22$ and the \emph{root} inequality at $n=23$.
+\end{proof}
+
+\subsection{Order of use}\label{sec:order}
+At a fixed $n$ the order is U, then T, then L. Two places need care.
+\begin{itemize}
+\item \emph{Orders $13$--$27$.} Families with two rows of two elements are excluded first. The subcase $\card{H_3}=1$ of U uses only that. The corresponding lemma in type T is used after U is complete.
+\item \emph{$\card{H_3}=1$ from order $28$.} For $n\le51$ type U has its own argument. It uses the inequality \sid{three:reserved} of \cite{okeefe}, which does not assume that pairs have two omitters. The statement \emph{centre} is then derived with that assumption, which is available
+ because U is complete, and used in T. For $n\ge52$ the proof of \emph{centre} does not assume it, and the statement serves both types.
+\end{itemize}
+The results used before their own section (\sid{four:lower}, part~(1) of \sid{five:bound}, \sid{six:gain6}, \sid{six:prefix}) do not use the conclusions of type T or L. The program \sid{coverage/order.py} sorts $33$ results and $78$ uses, entered by hand with their source lines, without
+finding a cycle.
+
+\subsection{Traps}
+A few nearby statements are false, and the formal statements exclude them. The rows removed from a count still serve as witnesses, so lemmas about long rows carry two families. ``Omits the set $A$'' means disjoint from $A$, while $r$ is defined by rows not \emph{containing} a pair. The pivot common to the convex hulls of all rows need not belong to any
+row. The table of minimum numbers of intrinsic triples is not monotone in the size of the row, so bounds for ``at least $k$ elements'' take a minimum over sizes. When a computation is made on the largest board of a range, it is compared with the value of $B$ at the smallest.

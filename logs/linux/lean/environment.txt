@@ -1,0 +1,4 @@
+local run in a virtual machine, Ubuntu 24.04, no GitHub commit
+system Linux 6.8.0-142-generic aarch64, processors 4, memory 8 GiB
+Lean from the release archive lean-4.36.0-linux_aarch64.tar.zst, SHA-256 checked
+GitHub cache: not used

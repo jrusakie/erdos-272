@@ -1,0 +1,209 @@
+$ large/certificates.py large/values.cpp inner 119 119
+Checked shapes 120 9 42 5698
+affine: 266 values, 266 equal
+ceilings: 773 values, 773 equal
+common: 7 values, 7 equal
+distinguished: 234 values, 234 equal
+easy: 10 values, 10 equal
+genuine: 7 values, 7 equal
+lists: 995 values, 995 equal
+losses: 1329 values, 710 equal, 619 weaker in the checker
+near: 432 values, 432 equal
+nonunit_max: 24 values, 24 equal
+ordinary_max: 24 values, 24 equal
+overlap: 832 values, 832 equal
+pivot: 4 values, 4 equal
+refund: 32 values, 32 equal
+root: 20 values, 20 equal
+site: 136 values, 136 equal
+stock: 97 values, 97 equal
+through: 23 values, 23 equal
+total: 610 values, 610 equal
+two: 60 values, 60 equal
+vacant: 969 values, 969 equal
+vertex: 1 values, 1 equal
+ceiling_t: 12 values not recomputed
+labels.upper: 1366 values not recomputed
+prices.extra: 1 values not recomputed
+profiles.cheap_label: 163 values not recomputed
+orders 119-120: 452 centers, 2848 combinations, 979 implications, 4 pivots, 1 ranges
+values stronger in the checker 0
+$ large/certificates.py large/values.cpp inner 121 121
+affine: 294 values, 294 equal
+ceilings: 629 values, 629 equal
+distinguished: 174 values, 174 equal
+easy: 11 values, 11 equal
+genuine: 7 values, 7 equal
+lists: 764 values, 764 equal
+losses: 1067 values, 570 equal, 497 weaker in the checker
+near: 349 values, 349 equal
+nonunit_max: 21 values, 21 equal
+ordinary_max: 21 values, 21 equal
+overlap: 692 values, 692 equal
+pivot: 2 values, 2 equal
+refund: 44 values, 44 equal
+root: 44 values, 44 equal
+site: 219 values, 219 equal
+stock: 94 values, 94 equal
+through: 21 values, 21 equal
+total: 544 values, 544 equal
+two: 59 values, 59 equal
+vacant: 798 values, 798 equal
+vertex: 1 values, 1 equal
+labels.upper: 1409 values not recomputed
+profiles.cheap_label: 152 values not recomputed
+orders 121-121: 424 centers, 2610 combinations, 811 implications, 2 pivots, 1 ranges
+values stronger in the checker 0
+$ large/certificates.py large/values.cpp inner 122 122
+affine: 313 values, 313 equal
+ceilings: 920 values, 920 equal
+common: 17 values, 17 equal
+distinguished: 84 values, 84 equal
+easy: 13 values, 13 equal
+genuine: 7 values, 7 equal
+lists: 492 values, 492 equal
+losses: 1738 values, 825 equal, 913 weaker in the checker
+near: 489 values, 489 equal
+nonunit_max: 27 values, 27 equal
+ordinary_max: 27 values, 27 equal
+overlap: 1339 values, 1339 equal
+pivot: 6 values, 6 equal
+refund: 43 values, 43 equal
+root: 52 values, 52 equal
+site: 311 values, 311 equal
+stock: 122 values, 122 equal
+through: 27 values, 27 equal
+total: 717 values, 717 equal
+two: 91 values, 91 equal
+vacant: 1435 values, 1435 equal
+vertex: 2 values, 2 equal
+labels.upper: 1920 values not recomputed
+profiles.cheap_label: 159 values not recomputed
+orders 122-123: 499 centers, 3728 combinations, 1491 implications, 6 pivots, 1 ranges
+values stronger in the checker 0
+$ large/certificates.py large/values.cpp inner 124 124
+affine: 301 values, 301 equal
+ceilings: 809 values, 809 equal
+common: 14 values, 14 equal
+easy: 10 values, 10 equal
+genuine: 7 values, 7 equal
+lists: 172 values, 172 equal
+losses: 1440 values, 734 equal, 706 weaker in the checker
+near: 501 values, 501 equal
+nonunit_max: 26 values, 26 equal
+ordinary_max: 26 values, 26 equal
+overlap: 1092 values, 1092 equal
+pivot: 3 values, 3 equal
+refund: 44 values, 44 equal
+root: 49 values, 49 equal
+site: 278 values, 278 equal
+stock: 124 values, 124 equal
+through: 26 values, 26 equal
+total: 653 values, 653 equal
+two: 87 values, 87 equal
+vacant: 1165 values, 1165 equal
+vertex: 1 values, 1 equal
+labels.upper: 1722 values not recomputed
+profiles.cheap_label: 150 values not recomputed
+orders 124-125: 462 centers, 3252 combinations, 1213 implications, 3 pivots, 1 ranges
+values stronger in the checker 0
+$ large/certificates.py large/values.cpp inner 126 126
+affine: 291 values, 291 equal
+ceilings: 845 values, 845 equal
+common: 32 values, 32 equal
+distinguished: 78 values, 78 equal
+easy: 13 values, 13 equal
+genuine: 7 values, 7 equal
+lists: 455 values, 455 equal
+losses: 1640 values, 780 equal, 860 weaker in the checker
+near: 507 values, 507 equal
+nonunit_max: 26 values, 26 equal
+ordinary_max: 26 values, 26 equal
+overlap: 1343 values, 1343 equal
+pivot: 3 values, 3 equal
+refund: 43 values, 43 equal
+root: 47 values, 47 equal
+site: 307 values, 307 equal
+stock: 113 values, 113 equal
+through: 26 values, 26 equal
+total: 723 values, 723 equal
+two: 89 values, 89 equal
+vacant: 1318 values, 1318 equal
+vertex: 1 values, 1 equal
+labels.upper: 1877 values not recomputed
+profiles.cheap_label: 135 values not recomputed
+orders 126-127: 517 centers, 3574 combinations, 1367 implications, 3 pivots, 1 ranges
+values stronger in the checker 0
+$ large/certificates.py large/values.cpp inner 128 128
+affine: 328 values, 328 equal
+ceilings: 1011 values, 1011 equal
+common: 24 values, 24 equal
+easy: 12 values, 12 equal
+genuine: 7 values, 7 equal
+lists: 233 values, 233 equal
+losses: 1973 values, 1024 equal, 949 weaker in the checker
+near: 739 values, 739 equal
+nonunit_max: 28 values, 28 equal
+ordinary_max: 28 values, 28 equal
+overlap: 1621 values, 1621 equal
+pivot: 2 values, 2 equal
+refund: 45 values, 45 equal
+root: 41 values, 41 equal
+site: 307 values, 307 equal
+stock: 106 values, 106 equal
+through: 28 values, 28 equal
+total: 932 values, 932 equal
+two: 93 values, 93 equal
+vacant: 1625 values, 1625 equal
+vertex: 1 values, 1 equal
+labels.upper: 2451 values not recomputed
+profiles.cheap_label: 189 values not recomputed
+orders 128-129: 716 centers, 4580 combinations, 1667 implications, 2 pivots, 1 ranges
+values stronger in the checker 0
+$ large/certificates.py large/values.cpp inner 130 130
+affine: 250 values, 250 equal
+ceilings: 632 values, 632 equal
+easy: 13 values, 13 equal
+genuine: 7 values, 7 equal
+lists: 8 values, 8 equal
+losses: 1027 values, 613 equal, 414 weaker in the checker
+near: 585 values, 585 equal
+nonunit_max: 19 values, 19 equal
+ordinary_max: 19 values, 19 equal
+overlap: 368 values, 368 equal
+refund: 38 values, 38 equal
+root: 25 values, 25 equal
+site: 109 values, 109 equal
+stock: 84 values, 84 equal
+through: 19 values, 19 equal
+total: 585 values, 585 equal
+two: 51 values, 51 equal
+vacant: 716 values, 716 equal
+labels.upper: 1367 values not recomputed
+profiles.cheap_label: 123 values not recomputed
+orders 130-130: 483 centers, 2545 combinations, 731 implications, 1 ranges
+values stronger in the checker 0
+$ large/certificates.py large/values.cpp inner 131 131
+affine: 308 values, 308 equal
+ceilings: 914 values, 914 equal
+common: 11 values, 11 equal
+easy: 13 values, 13 equal
+genuine: 7 values, 7 equal
+lists: 22 values, 22 equal
+losses: 1661 values, 927 equal, 734 weaker in the checker
+near: 807 values, 807 equal
+nonunit_max: 28 values, 28 equal
+ordinary_max: 28 values, 28 equal
+overlap: 941 values, 941 equal
+refund: 42 values, 42 equal
+root: 39 values, 39 equal
+site: 191 values, 191 equal
+stock: 104 values, 104 equal
+through: 28 values, 28 equal
+total: 821 values, 821 equal
+two: 88 values, 88 equal
+vacant: 1309 values, 1309 equal
+labels.upper: 2090 values not recomputed
+profiles.cheap_label: 198 values not recomputed
+orders 131-132: 626 centers, 3939 combinations, 1362 implications, 1 ranges
+values stronger in the checker 0

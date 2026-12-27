@@ -1,0 +1,14 @@
+Challenge.lean:43:8: warning: declaration uses `sorry`
+Challenge.lean:45:8: warning: declaration uses `sorry`
+Challenge.lean:48:8: warning: declaration uses `sorry`
+WARNING: Sandbox disabled, this run is not trustworthy.
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+ALTERED Challenge.lean statement
+REJECTED as expected, exit 1: Challenge and solution theorem statement do not match: 'Erdos272.Summary.small'
+ALTERED Challenge.lean definition
+REJECTED as expected, exit 1: Const does not match between challenge and target 'Erdos272.IsArithInterSet'
+COMPARATOR PASS 3 theorems, 2 altered statements rejected

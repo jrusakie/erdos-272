@@ -1,0 +1,241 @@
+def Set.IsAPOfLengthWith.{u_1} : {α : Type u_1} → [AddCommMonoid α] → Set α → ℕ∞ → α → α → Prop :=
+fun {α} [AddCommMonoid α] s l a d => ENat.card ↑s = l ∧ s = {x | ∃ n, ∃ (_ : ↑n < l), a + n • d = x}
+def Set.IsAPOfLength.{u_1} : {α : Type u_1} → [AddCommMonoid α] → Set α → ℕ∞ → Prop :=
+fun {α} [AddCommMonoid α] s l => ∃ a d, s.IsAPOfLengthWith l a d
+def Erdos272.IsArithInterSet : ℕ → Finset (Finset ℕ) → Prop :=
+fun N A => A ⊆ (Finset.Icc 1 N).powerset ∧ (↑A).Pairwise fun S T => ∃ l > 0, (↑(S ∩ T)).IsAPOfLength l
+def Erdos272.maxArithInterCard : ℕ → ℕ :=
+fun N => SupSet.sSup {x | ∃ A, ∃ (_ : Erdos272.IsArithInterSet N A), A.card = x}
+def Erdos272.erdos_272.answer : ℕ → ℕ :=
+fun N => N.choose 2 + (N + 3) / 4
+Erdos272.lower_bound : ∀ (n : ℕ), 1 ≤ n → Erdos272.erdos_272.answer n ≤ Erdos272.maxArithInterCard n
+Erdos272.Summary.small : ∀ (n : ℕ), 1 ≤ n → n ≤ 12 → Erdos272.maxArithInterCard n = Erdos272.erdos_272.answer n
+@Erdos272.exact_8000 : ∀ {n : ℕ}, 8000 ≤ n → Erdos272.maxArithInterCard n = Erdos272.erdos_272.answer n
+Erdos272.Summary.reduction : (∀ (n : ℕ),
+    1 ≤ n ∧ n ≤ 20 ∨ 300 ≤ n → Erdos272.maxArithInterCard n = Erdos272.erdos_272.answer n) →
+  Erdos272.Plano.Pendiente → ∀ n ≥ 1, Erdos272.maxArithInterCard n = Erdos272.erdos_272.answer n
+@Erdos272.Plano.cierre : ∀ {n : ℕ},
+  Erdos272.Plano.Pendiente → 21 ≤ n → n ≤ 299 → Erdos272.maxArithInterCard n = Erdos272.erdos_272.answer n
+Erdos272.Plano.Pendiente.mk : Erdos272.Plano.Puentes →
+  Erdos272.Plano.Estrellas →
+    Erdos272.Plano.Veinte →
+      (∀ (n : ℕ) (F : Erdos272.Family) (h x : ℕ),
+          28 ≤ n → n ≤ 43 → Erdos272.Plano.PairCase n F h x → Erdos272.Plano.Common n F 3 = ∅ → False) →
+        (∀ (n : ℕ) (F : Erdos272.Family) (h x : ℕ),
+            28 ≤ n →
+              n ≤ 51 →
+                Erdos272.Plano.PairCase n F h x →
+                  Finset.card (Erdos272.Plano.Common n F 3) = 1 →
+                    Erdos272.Plano.ss n F < Erdos272.Plano.starMin n → False) →
+          (∀ (n : ℕ) (F : Erdos272.Family) (h x : ℕ),
+              28 ≤ n →
+                n ≤ 299 →
+                  Erdos272.Plano.PairCase n F h x →
+                    Finset.card (Erdos272.Plano.Common n F 3) = 2 →
+                      Erdos272.Plano.ss n F < Erdos272.Plano.starMin n → False) →
+            (∀ (n : ℕ) (F : Erdos272.Family) (h : ℕ),
+                28 ≤ n →
+                  n ≤ 51 →
+                    Erdos272.Plano.Strict n F →
+                      Erdos272.Plano.Common n F 3 = {h} →
+                        (∀ A ⊆ Finset.Icc 1 n, A.card = 2 → 2 ≤ Finset.card (Erdos272.Plano.Skips F A)) →
+                          Erdos272.Plano.ss n F < Erdos272.Plano.starMin n → False) →
+              (∀ (n : ℕ) (F : Erdos272.Family) (h : ℕ),
+                  52 ≤ n →
+                    n ≤ 299 →
+                      Erdos272.Plano.Strict n F →
+                        Erdos272.Plano.Common n F 3 = {h} → Erdos272.Plano.ss n F < Erdos272.Plano.starMin n → False) →
+                (∀ (n : ℕ) (F : Erdos272.Family),
+                    28 ≤ n → n ≤ 73 → Erdos272.Plano.TripleCase n F → Erdos272.Plano.Common n F 3 = ∅ → False) →
+                  (∀ (n : ℕ) (F : Erdos272.Family),
+                      28 ≤ n →
+                        n ≤ 299 →
+                          Erdos272.Plano.TripleCase n F →
+                            2 ≤ Finset.card (Erdos272.Plano.Common n F 3) →
+                              Erdos272.Plano.ss n F < Erdos272.Plano.bridgeN n → False) →
+                    Erdos272.Plano.Seis →
+                      Erdos272.Plano.Largas 28 14 1381 →
+                        Erdos272.Plano.Largas 37 15 2151 →
+                          (∀ (n : ℕ) (F : Erdos272.Family),
+                              28 ≤ n →
+                                n ≤ 79 →
+                                  Erdos272.Plano.LargeCase n F →
+                                    (∃ S ∈ F, Finset.card S = 4) →
+                                      Erdos272.Plano.ss n F < Erdos272.Plano.bridgeB n →
+                                        (Erdos272.Plano.rr n F ≤ if n ≤ 37 then 5 else 6) → False) →
+                            (∀ (n : ℕ) (F : Erdos272.Family),
+                                28 ≤ n →
+                                  n ≤ 36 →
+                                    Erdos272.Plano.LargeCase n F →
+                                      (∀ S ∈ F, 5 ≤ Finset.card S) →
+                                        (∃ S ∈ F, Finset.card S = 5) →
+                                          Erdos272.Plano.ss n F < Erdos272.Plano.bridgeB n →
+                                            Erdos272.Plano.rr n F ≤ 5 → False) →
+                              (∀ (n : ℕ) (F : Erdos272.Family),
+                                  37 ≤ n →
+                                    n ≤ 79 →
+                                      Erdos272.Plano.LargeCase n F →
+                                        (∀ S ∈ F, 5 ≤ Finset.card S) →
+                                          (∃ S ∈ F, Finset.card S = 5) →
+                                            Erdos272.Plano.ss n F < Erdos272.Plano.bridgeB n →
+                                              Erdos272.Plano.rr n F ≤ 6 ∨
+                                                  50 ≤ n ∧ Erdos272.Plano.rr n F = 7 ∧ Erdos272.Plano.ss n F = 7 →
+                                                False) →
+                                (∀ (n : ℕ) (F : Erdos272.Family),
+                                    39 ≤ n →
+                                      n ≤ 79 →
+                                        Erdos272.Plano.LargeCase n F →
+                                          (∀ S ∈ F, 6 ≤ Finset.card S) →
+                                            (∃ S ∈ F, Finset.card S = 6) →
+                                              Erdos272.Plano.ss n F < Erdos272.Plano.bridgeB n →
+                                                Erdos272.Plano.rr n F ≤ 7 →
+                                                  (n ≤ 49 → Erdos272.Plano.rr n F = 6) →
+                                                    ¬(Erdos272.Plano.rr n F = 7 ∧ Erdos272.Plano.ss n F = 7) → False) →
+                                  (∀ (n : ℕ) (F : Erdos272.Family),
+                                      80 ≤ n →
+                                        n ≤ 299 →
+                                          Erdos272.Plano.LargeCase n F →
+                                            Erdos272.Plano.ss n F < Erdos272.Plano.bridgeB n → False) →
+                                    Erdos272.Plano.Pendiente
+@Erdos272.centered_upper : ∀ {F : Erdos272.Family} {n h : ℕ},
+  1 ≤ n → Erdos272.IsArithInterSet n F → Erdos272.Centered F h → Finset.card F ≤ Erdos272.erdos_272.answer n
+@Erdos272.two_members_upper : ∀ {F : Erdos272.Family} {n : ℕ} {S T : Erdos272.Row},
+  Erdos272.IsArithInterSet n F →
+    S ∈ F → T ∈ F → Finset.card S = 2 → Finset.card T = 2 → S ≠ T → Finset.card F ≤ Erdos272.erdos_272.answer n
+@Erdos272.Plano.tramo_exacto : ∀ {n : ℕ},
+  Erdos272.Plano.Hojas → 21 ≤ n → n ≤ 299 → Erdos272.maxArithInterCard n = Erdos272.erdos_272.answer n
+@Erdos272.Plano.u_vacio_alto : ∀ {F : Erdos272.Family} {n h x : ℕ},
+  44 ≤ n → Erdos272.Plano.PairCase n F h x → Erdos272.Plano.Common n F 3 = ∅ → False
+@Erdos272.Plano.t_vacio_alto : ∀ {F : Erdos272.Family} {n : ℕ},
+  74 ≤ n → Erdos272.Plano.TripleCase n F → Erdos272.Plano.Common n F 3 = ∅ → False
+@Erdos272.Plano.filas_seis : ∀ {n : ℕ} {F : Erdos272.Family},
+  26 ≤ n → n ≤ 38 → Erdos272.Plano.Strict n F → (∀ S ∈ F, 6 ≤ Finset.card S) → False
+@Erdos272.Plano.rr_cinco : ∀ {n : ℕ} {F : Erdos272.Family},
+  29 ≤ n → n ≤ 35 → Erdos272.Plano.Strict n F → (∀ S ∈ F, 4 ≤ Finset.card S) → Erdos272.Plano.rr n F ≤ 5
+Erdos272.Plano.ligera : ∀ (n : ℕ) (F : Finset (Finset ℕ)) (h D : ℕ),
+  n = 21 ∧ D = 2774 ∨ n = 22 ∧ D = 3149 →
+    Erdos272.IsArithInterSet n F →
+      (∀ S ∈ F, 3 ≤ S.card) →
+        h ∈ Finset.Icc 1 n →
+          15 * F.card ≤
+            D + 10 * {S ∈ Erdos272.Plano.ofSize F 3 | h ∈ S}.card +
+              ∑ S ∈ F with S.card ≤ 5 ∧ h ∉ S, (15 - Erdos272.Plano.price S)
+Erdos272.Plano.doble : Erdos272.Plano.Doble
+Erdos272.Plano.tasas : Erdos272.Plano.Tasas
+Erdos272.Plano.encierro : Erdos272.Plano.Encierro
+Erdos272.Plano.raices : Erdos272.Plano.Raices
+@Erdos272.Wu.sparse : ∀ {F : Erdos272.Family} {n : ℕ} {A : Erdos272.Row},
+  Erdos272.IsArithInterSet n F →
+    2 ≤ Finset.card A →
+      (∀ S ∈ F, A ⊆ S) → (∀ S ∈ F, S ≠ A) → (∀ S ∈ F, ¬Erdos272.Good S) → Finset.card F ≤ (Finset.biUnion F id \ A).card
+Erdos272.Reja.soporte : Erdos272.Reja.Soporte
+Erdos272.Reja.aspera : Erdos272.Reja.Aspera
+Erdos272.Reja.rejilla : Erdos272.Reja.Rejilla
+Erdos272.Reserva.reservado : Erdos272.Reserva.Reservado
+'Erdos272.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos272.Summary.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos272.exact_8000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos272.Plano.cierre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos272.Summary.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+STATEMENTS PASS equal to checks/Show.expected
+EXCLUDED Cert.sumaArbol._unsafe_rec
+EXCLUDED Cert.reglasDe._unsafe_rec
+EXCLUDED Cert.emp._unsafe_rec
+EXCLUDED Cert.mcm._unsafe_rec
+EXCLUDED Cert.hexNat._unsafe_rec
+EXCLUDED Cert.arbolDe._unsafe_rec
+EXCLUDED Cert.Arbol.ctorIdx._impl
+EXCLUDED Cert.cruces._unsafe_rec
+EXCLUDED Cert.hojas._unsafe_rec
+EXCLUDED Erdos272.Plano.lenAccum._unsafe_rec
+EXCLUDED _private.Explora.RaizDatos.0.Erdos272.Plano.Raiz.rama._unsafe_rec
+EXCLUDED Erdos272.Plano.Raiz.Tree.ctorIdx._impl
+EXCLUDED Erdos272.Plano.Raiz.Tree.Has._unsafe_rec
+EXCLUDED Erdos272.Check.check._unsafe_rec
+EXCLUDED Erdos272.Check.Tree.ctorIdx._impl
+EXCLUDED Erdos272.Check.each._unsafe_rec
+EXCLUDED Erdos272.Check.chain12._unsafe_rec
+EXCLUDED Erdos272.Check.bits._unsafe_rec
+EXCLUDED Erdos272.Check.maskRun._unsafe_rec
+EXCLUDED Erdos272.Check.stable._unsafe_rec
+EXCLUDED Erdos272.Cross.marks._unsafe_rec
+EXCLUDED Erdos272.Cross.check._unsafe_rec
+EXCLUDED Erdos272.Cross.block._unsafe_rec
+EXCLUDED Erdos272.Cross.rest._unsafe_rec
+EXCLUDED Erdos272.Cross.totalCap._unsafe_rec
+EXCLUDED Erdos272.Balance.high._unsafe_rec
+EXCLUDED Erdos272.Check.Forest.ctorIdx._impl
+EXCLUDED Erdos272.Check.validate._unsafe_rec
+EXCLUDED Erdos272.Check.avoid._unsafe_rec
+EXCLUDED Erdos272.Cross.Solver.bundles._unsafe_rec
+EXCLUDED Erdos272.Cross.Solver.cells._unsafe_rec
+EXCLUDED Erdos272.Cross.Solver.Plan.ctorIdx._impl
+EXCLUDED Erdos272.Cross.Solver.verify._unsafe_rec
+EXCLUDED Erdos272.Cross.Solver.Fan.ctorIdx._impl
+EXCLUDED Erdos272.Cross.Solver.verifyFan._unsafe_rec
+EXCLUDED Erdos272.Check.atLeast._unsafe_rec
+EXCLUDED Erdos272.Balance.column._unsafe_rec
+EXCLUDED Erdos272.Balance.cop._unsafe_rec
+EXCLUDED Erdos272.Scale.check._unsafe_rec
+EXCLUDED Erdos272.Scale.total._unsafe_rec
+EXCLUDED Erdos272.Density.fee._unsafe_rec
+EXCLUDED Erdos272.Density.linear._unsafe_rec
+EXCLUDED Erdos272.Density.quad._unsafe_rec
+EXCLUDED Erdos272.Check.fan._unsafe_rec
+EXCLUDED Erdos272.Stock.invPrefix._unsafe_rec
+EXCLUDED Erdos272.Stock.accumInv._unsafe_rec
+EXCLUDED Erdos272.Stock.accum._unsafe_rec
+INVENTORY 726 modules 19191 declarations 26 expected 47 excluded
+THEOREMS 16098 of this package; 336 other declarations are used by none of them
+CLOSURE 38715 declarations 1405043 references axioms [Quot.sound, Classical.choice, propext]
+GRAPH PASS 26 19191 38715
+CLOSURE Erdos272.lower_bound 8548 declarations, 140 of this package, without premises
+CLOSURE Erdos272.Summary.small 28199 declarations, 9926 of this package, without premises
+CLOSURE Erdos272.exact_8000 28581 declarations, 10083 of this package, without premises
+CLOSURE Erdos272.Summary.reduction 30906 declarations, 12078 of this package, WITH PREMISES
+CLOSURE Erdos272.Plano.cierre 30903 declarations, 12075 of this package, WITH PREMISES
+CLOSURE Erdos272.centered_upper 9941 declarations, 211 of this package, without premises
+CLOSURE Erdos272.two_members_upper 26832 declarations, 8657 of this package, without premises
+CLOSURE Erdos272.Plano.tramo_exacto 26940 declarations, 8751 of this package, WITH PREMISES
+CLOSURE Erdos272.Plano.u_vacio_alto 13787 declarations, 641 of this package, without premises
+CLOSURE Erdos272.Plano.t_vacio_alto 13795 declarations, 649 of this package, without premises
+CLOSURE Erdos272.Plano.filas_seis 14401 declarations, 2350 of this package, without premises
+CLOSURE Erdos272.Plano.rr_cinco 14247 declarations, 1692 of this package, without premises
+CLOSURE Erdos272.Plano.ligera 13679 declarations, 1718 of this package, without premises
+CLOSURE Erdos272.Plano.doble 8871 declarations, 294 of this package, without premises
+CLOSURE Erdos272.Plano.tasas 12015 declarations, 634 of this package, without premises
+CLOSURE Erdos272.Plano.encierro 7934 declarations, 87 of this package, without premises
+CLOSURE Erdos272.Plano.raices 12121 declarations, 677 of this package, without premises
+CLOSURE Erdos272.Wu.sparse 12516 declarations, 202 of this package, without premises
+CLOSURE Erdos272.Reja.soporte 10579 declarations, 170 of this package, without premises
+CLOSURE Erdos272.Reja.aspera 13393 declarations, 409 of this package, without premises
+CLOSURE Erdos272.Reja.rejilla 11325 declarations, 284 of this package, without premises
+CLOSURE Erdos272.Reserva.reservado 9548 declarations, 606 of this package, without premises
+AXIOMS Erdos272.lower_bound Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Summary.small Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.exact_8000 Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Summary.reduction Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Plano.cierre Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.centered_upper Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.two_members_upper Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Plano.tramo_exacto Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Plano.u_vacio_alto Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Plano.t_vacio_alto Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Plano.filas_seis Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Plano.rr_cinco Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Plano.ligera Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Plano.doble Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Plano.tasas Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Plano.encierro Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Plano.raices Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Wu.sparse Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Reja.soporte Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Reja.aspera Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Reja.rejilla Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.Reserva.reservado Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.IsArithInterSet Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.maxArithInterCard Classical.choice,Quot.sound,propext
+AXIOMS Erdos272.erdos_272.answer -
+AXIOMS Erdos272.Plano.Pendiente Classical.choice,Quot.sound,propext
+KINDS {'axiom': 3, 'ctor': 702, 'def': 7544, 'ind': 622, 'opaque': 2, 'quot': 4, 'rec': 624, 'thm': 29214}
+AXIOM AUDIT PASS 26 expected, 18855 of the package, 38715 in the closure, 1405043 references

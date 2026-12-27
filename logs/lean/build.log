@@ -1,0 +1,999 @@
+✔ [4679/6416] Built Explora.CertNucleo (411ms)
+✔ [6390/7841] Built Explora.RaizNucleo (447ms)
+✔ [6392/7841] Built Explora.RaizReglas (439ms)
+✔ [6394/7841] Built Solution.AP (3.9s)
+✔ [6396/7841] Built Explora.CertMeta (3.5s)
+✔ [6397/7841] Built Explora.RaizDatos (2.9s)
+⚠ [6399/7841] Built Solution.Problem (5.3s)
+warning: Solution/Problem.lean: imports `Mathlib.Order.Lattice.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Problem.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Problem.lean: imports `Mathlib.Order.Interval.Finset.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Problem.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Problem.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Problem.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6400/7841] Ran Solution.Problem:irArts
+warning: Solution/Problem.lean: imports `Mathlib.Order.Lattice.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Problem.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Problem.lean: imports `Mathlib.Order.Interval.Finset.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Problem.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Problem.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Problem.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6402/7841] Built Explora.CertFilas21D (6.3s)
+✔ [6403/7841] Built Explora.CertFilas38D (13s)
+✔ [6405/7841] Built Explora.RaizCat0 (25s)
+✔ [6408/7841] Built Explora.RaizCat1 (32s)
+⚠ [6410/7841] Built Solution.Small (7.1s)
+warning: Solution/Small.lean: imports `Mathlib.Tactic.IntervalCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6411/7841] Ran Solution.Small:irArts
+warning: Solution/Small.lean: imports `Mathlib.Tactic.IntervalCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6412/7841] Built Explora.CertFilas35D (8.3s)
+⚠ [6413/7841] Built Explora.CertCampos (38s)
+warning: Explora/CertCampos.lean: imports `Mathlib.Data.Nat.Bitwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/CertCampos.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6415/7841] Built Solution.Runs (2.2s)
+✔ [6416/7841] Built Solution.Base (2.2s)
+✔ [6418/7841] Built Solution.ScalarTest (2.2s)
+⚠ [6420/7841] Ran Explora.CertCampos:irArts
+warning: Explora/CertCampos.lean: imports `Mathlib.Data.Nat.Bitwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/CertCampos.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6422/7841] Built Explora.RaizCat2 (36s)
+⚠ [6424/7841] Built Solution.Shadow (1.9s)
+warning: Solution/Shadow.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Shadow.lean: imports `Mathlib.Tactic.Choose` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6425/7841] Built Solution.Path (2.3s)
+warning: Solution/Path.lean: imports `Mathlib.Data.Nat.Dist` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6426/7841] Built Solution.Strips (1.6s)
+⚠ [6427/7841] Built Solution.Sieve (2.5s)
+warning: Solution/Sieve.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Sieve.lean: imports `Mathlib.Data.Nat.GCD.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Sieve.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6428/7841] Ran Solution.Sieve:irArts
+warning: Solution/Sieve.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Sieve.lean: imports `Mathlib.Data.Nat.GCD.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Sieve.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6429/7841] Ran Solution.Path:irArts
+warning: Solution/Path.lean: imports `Mathlib.Data.Nat.Dist` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6430/7841] Ran Solution.Shadow:irArts
+warning: Solution/Shadow.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Shadow.lean: imports `Mathlib.Tactic.Choose` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6431/7841] Built Solution.Phi (2.3s)
+warning: Solution/Phi.lean: imports `Mathlib.Data.Nat.Dist` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6432/7841] Ran Solution.Phi:irArts
+warning: Solution/Phi.lean: imports `Mathlib.Data.Nat.Dist` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6434/7841] Built Solution.RunEnergy (2.3s)
+warning: Solution/RunEnergy.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6435/7841] Ran Solution.RunEnergy:irArts
+warning: Solution/RunEnergy.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6436/7841] Built Solution.Reflect (2.3s)
+✔ [6438/7841] Built Solution.Blocks (2.9s)
+✔ [6440/7841] Built Solution.StripCheck (2.4s)
+✔ [6442/7841] Built Solution.IntervalBasis (2.2s)
+✔ [6444/7841] Built Solution.Rectangle (2.4s)
+⚠ [6446/7841] Built Explora.CertDual (7.7s)
+warning: Explora/CertDual.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/CertDual.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/CertDual.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6447/7841] Built Solution.Trace (3.0s)
+⚠ [6449/7841] Ran Explora.CertDual:irArts
+warning: Explora/CertDual.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/CertDual.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/CertDual.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6450/7841] Built Solution.ScalarMass (2.5s)
+warning: Solution/ScalarMass.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6451/7841] Ran Solution.ScalarMass:irArts
+warning: Solution/ScalarMass.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6452/7841] Built Solution.Cells (1.0s)
+⚠ [6454/7841] Built Solution.OmitterRank (2.2s)
+warning: Solution/OmitterRank.lean: imports `Mathlib.LinearAlgebra.Dimension.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/OmitterRank.lean: imports `Mathlib.LinearAlgebra.Dimension.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6455/7841] Ran Solution.OmitterRank:irArts
+warning: Solution/OmitterRank.lean: imports `Mathlib.LinearAlgebra.Dimension.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/OmitterRank.lean: imports `Mathlib.LinearAlgebra.Dimension.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6456/7841] Built Solution.Lower (1.7s)
+warning: Solution/Lower.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6457/7841] Ran Solution.Lower:irArts
+warning: Solution/Lower.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6458/7841] Built Solution.RectSieve (2.5s)
+✔ [6460/7841] Built Solution.Homogeneous (1.9s)
+✔ [6462/7841] Built Solution.Charge (2.0s)
+✔ [6464/7841] Built Explora.RaizCat3 (46s)
+✔ [6466/7841] Built Solution.Scalar (1.6s)
+✔ [6468/7841] Built Solution.Allowance (2.2s)
+✔ [6470/7841] Built Solution.Star (1.6s)
+✔ [6472/7841] Built Solution.Windows (1.7s)
+✔ [6474/7841] Built Solution.Rooted (1.7s)
+✔ [6476/7841] Built Solution.Cut (1.8s)
+✔ [6478/7841] Built Solution.Frame (1.6s)
+✔ [6480/7841] Built Solution.CutCharge (1.9s)
+✔ [6482/7841] Built Solution.CutCount (1.8s)
+✔ [6484/7841] Built Solution.Reserve (3.3s)
+✔ [6486/7841] Built Solution.Intervals (2.1s)
+✔ [6488/7841] Built Solution.Omitted (2.8s)
+⚠ [6490/7841] Built Solution.Median (2.5s)
+warning: Solution/Median.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Median.lean: imports `Mathlib.Order.Interval.Finset.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6491/7841] Ran Solution.Median:irArts
+warning: Solution/Median.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution/Median.lean: imports `Mathlib.Order.Interval.Finset.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6492/7841] Built Solution.Short (2.8s)
+✔ [6494/7841] Built Solution.Defect (2.4s)
+✔ [6496/7841] Built Solution.Shapes (2.7s)
+✔ [6498/7841] Built Solution.TraceCounts (1.8s)
+✔ [6500/7841] Built Solution.Incidence (1.6s)
+✔ [6502/7841] Built Solution.Kernel (1.8s)
+✔ [6504/7841] Built Solution.Five (2.8s)
+✔ [6506/7841] Built Solution.Selector (1.9s)
+✔ [6508/7841] Built Solution.Arms (2.6s)
+✔ [6510/7841] Built Solution.Pivot (2.1s)
+✔ [6512/7841] Built Solution.Middle (2.5s)
+✔ [6514/7841] Built Solution.Forced (2.4s)
+✔ [6516/7841] Built Solution.ShortRank (1.8s)
+✔ [6518/7841] Built Solution.Width (2.5s)
+✔ [6520/7841] Built Solution.Slots (2.5s)
+✔ [6522/7841] Built Solution.LeftSlots (2.1s)
+✔ [6524/7841] Built Solution.StockMath (2.4s)
+✔ [6526/7841] Built Solution.SharedLine (2.1s)
+✔ [6528/7841] Built Solution.Triangle (2.9s)
+✔ [6530/7841] Built Solution.Genuine (3.0s)
+✔ [6532/7841] Built Solution.Coding (4.1s)
+✔ [6534/7841] Built Solution.Box (4.5s)
+⚠ [6536/7841] Built Solution.WuCap (4.5s)
+warning: Solution/WuCap.lean: imports `Mathlib.Data.Nat.Totient` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6537/7841] Ran Solution.WuCap:irArts
+warning: Solution/WuCap.lean: imports `Mathlib.Data.Nat.Totient` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6538/7841] Built Solution.SpreadBits (2.3s)
+⚠ [6540/7841] Built Solution.WuSlots (1.9s)
+warning: Solution/WuSlots.lean: imports `Mathlib.Data.Fintype.EquivFin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6541/7841] Ran Solution.WuSlots:irArts
+warning: Solution/WuSlots.lean: imports `Mathlib.Data.Fintype.EquivFin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6542/7841] Built Solution.Catalogue (2.3s)
+✔ [6544/7841] Built Solution.WuGrid (2.5s)
+✔ [6546/7841] Built Solution.SixWindows (2.5s)
+✔ [6548/7841] Built Solution.Encoding (2.5s)
+✔ [6550/7841] Built Solution.WuGap (2.4s)
+✔ [6552/7841] Built Solution.Coloring (2.7s)
+✔ [6554/7841] Built Solution.WuBid (2.7s)
+✔ [6556/7841] Built Solution.Overlap (2.8s)
+✔ [6558/7841] Built Solution.MeetRun (2.8s)
+✔ [6560/7841] Built Solution.UnitDefect (3.2s)
+✔ [6562/7841] Built Solution.Branch (2.8s)
+✔ [6564/7841] Built Solution.WuSelect (2.7s)
+✔ [6566/7841] Built Solution.Excess (2.7s)
+✔ [6567/7841] Built Solution.SixScore (2.9s)
+✔ [6570/7841] Built Solution.Guard (3.1s)
+✔ [6572/7841] Built Solution.PopMask (3.1s)
+✔ [6574/7841] Built Solution.WuMark (3.2s)
+✔ [6576/7841] Built Solution.Order8 (3.2s)
+✔ [6578/7841] Built Solution.Order9 (4.8s)
+✔ [6580/7841] Built Solution.Wu (2.9s)
+✔ [6582/7841] Built Solution.WindowGram (3.1s)
+✔ [6584/7841] Built Solution.SevenScore (3.4s)
+✔ [6586/7841] Built Explora.CertPalabra (9.7s)
+✔ [6588/7841] Built Solution.Contact (2.2s)
+✔ [6590/7841] Built Solution.CorrectedGram (2.4s)
+✔ [6592/7841] Built Solution.Consecutive (2.0s)
+✔ [6594/7841] Built Solution.Augment (2.0s)
+✔ [6596/7841] Built Solution.MedianSeven (6.8s)
+✔ [6598/7841] Built Solution.WuSplit (2.7s)
+✔ [6600/7841] Built Solution.GapProduct (2.7s)
+✔ [6602/7841] Built Solution.Boards (2.6s)
+✔ [6604/7841] Built Explora.CertReglas (7.6s)
+✔ [6606/7841] Built Solution.MedianDoubles (2.6s)
+✔ [6608/7841] Built Solution.WuOccupied (2.6s)
+✔ [6610/7841] Built Solution.GapCount (2.7s)
+✔ [6612/7841] Built Solution.RightFour (2.9s)
+✔ [6614/7841] Built Solution.WuMass (2.9s)
+✔ [6616/7841] Built Solution.GapWeight (2.8s)
+✔ [6618/7841] Built Explora.CertSuma (6.4s)
+✔ [6619/7841] Built Solution.LongScore (2.8s)
+✔ [6621/7841] Built Solution.Order10 (7.2s)
+✔ [6624/7841] Built Solution.GapDuel (2.6s)
+✔ [6625/7841] Built Solution.MiddleEdge (2.9s)
+✔ [6628/7841] Built Solution.FiveChart (5.2s)
+✔ [6630/7841] Built Solution.GapTail (3.0s)
+⚠ [6632/7841] Built Solution.DivisorScale (5.2s)
+warning: Solution/DivisorScale.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Misc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6633/7841] Built Solution.LongGram (3.4s)
+⚠ [6635/7841] Ran Solution.DivisorScale:irArts
+warning: Solution/DivisorScale.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Misc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6636/7841] Built Solution.LeafCost (2.3s)
+✔ [6638/7841] Built Solution.GapPivot (2.5s)
+✔ [6640/7841] Built Solution.FiveSites (3.3s)
+⚠ [6642/7841] Built Solution.LongRows (3.6s)
+warning: Solution/LongRows.lean: imports `Mathlib.Data.Nat.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6643/7841] Ran Solution.LongRows:irArts
+warning: Solution/LongRows.lean: imports `Mathlib.Data.Nat.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6644/7841] Built Solution.DivisorPrimes (3.0s)
+✔ [6646/7841] Built Solution.LongRank (3.3s)
+✔ [6647/7841] Built Solution.GapUniform (3.2s)
+✔ [6650/7841] Built Explora.CertTernas (8.0s)
+✔ [6652/7841] Built Solution.LargeOmission (3.0s)
+✔ [6654/7841] Built Solution.SquareSum (3.0s)
+✔ [6656/7841] Built Solution.CoreLine (2.8s)
+✔ [6658/7841] Built Solution.GapScale (2.9s)
+✔ [6659/7841] Built Solution.RightFive (4.8s)
+✔ [6662/7841] Built Solution.SeptTraces (2.6s)
+✔ [6664/7841] Built Solution.Concentration (3.4s)
+✔ [6666/7841] Built Solution.StockFit (3.5s)
+✔ [6668/7841] Built Solution.CoreBlock (3.1s)
+✔ [6670/7841] Built Solution.GapPrices (3.1s)
+✔ [6672/7841] Built Solution.MirrorSites (2.6s)
+✔ [6674/7841] Built Solution.TraceCost (2.6s)
+✔ [6676/7841] Built Solution.Pivots (2.8s)
+✔ [6677/7841] Built Solution.CorePack (2.6s)
+⚠ [6680/7841] Built Explora.CertFase (8.1s)
+warning: Explora/CertFase.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/CertFase.lean: imports `Mathlib.Data.Nat.Factorization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6681/7841] Ran Explora.CertFase:irArts
+warning: Explora/CertFase.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/CertFase.lean: imports `Mathlib.Data.Nat.Factorization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6682/7841] Built Explora.CertCatalogo (6.0s)
+✔ [6684/7841] Built Solution.GapLayers (2.6s)
+✔ [6685/7841] Built Solution.LeftFree (2.7s)
+✔ [6688/7841] Built Solution.CorePivot (2.5s)
+✔ [6689/7841] Built Solution.TraceSum (2.6s)
+✔ [6692/7841] Built Solution.Shift (2.9s)
+✔ [6694/7841] Built Solution.GapInverse (2.6s)
+✔ [6696/7841] Built Solution.CoreTerms (2.8s)
+✔ [6698/7841] Built Explora.EnlaceTernas (4.0s)
+✔ [6700/7841] Built Solution.ManyTraces (2.7s)
+✔ [6702/7841] Built Solution.NineSites (3.4s)
+✔ [6704/7841] Built Explora.CertBusca (4.2s)
+✔ [6706/7841] Built Solution.Pitch (3.2s)
+✔ [6708/7841] Built Solution.CoreCharge (2.9s)
+✔ [6710/7841] Built Solution.TraceExact (3.0s)
+⚠ [6712/7841] Built Solution.SumRates (3.7s)
+warning: Solution/SumRates.lean: imports `Mathlib.Data.Nat.Factorial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6713/7841] Ran Solution.SumRates:irArts
+warning: Solution/SumRates.lean: imports `Mathlib.Data.Nat.Factorial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6714/7841] Built Solution.CorePrice (3.0s)
+✔ [6716/7841] Built Solution.TracePatterns (4.8s)
+✔ [6718/7841] Built Solution.Budgets (5.3s)
+✔ [6720/7841] Built Explora.EnlaceTabla (11s)
+✔ [6722/7841] Built Explora.CertFases (11s)
+✔ [6724/7841] Built Solution.EightCount (5.6s)
+✔ [6726/7841] Built Solution.LeftTest (3.5s)
+✔ [6728/7841] Built Solution.EightValue (3.5s)
+✔ [6730/7841] Built Solution.Missing (2.7s)
+✔ [6732/7841] Built Solution.BlockEight (2.9s)
+✔ [6734/7841] Built Explora.CertCuatro (19s)
+✔ [6736/7841] Built Solution.Wings (2.0s)
+✔ [6738/7841] Built Explora.CertMeta2 (9.1s)
+✔ [6740/7841] Built Explora.CertMontaje (9.3s)
+✔ [6741/7841] Built Solution.BlockForm (2.1s)
+✔ [6744/7841] Built Solution.Saved (2.4s)
+⚠ [6745/7841] Built Explora.CertFormas (3.9s)
+warning: Explora/CertFormas.lean: imports `Mathlib.Algebra.Order.Ring.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/CertFormas.lean: imports `Mathlib.Algebra.Ring.Parity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6746/7841] Built Solution.OctaveRank (3.6s)
+⚠ [6748/7841] Ran Explora.CertFormas:irArts
+warning: Explora/CertFormas.lean: imports `Mathlib.Algebra.Order.Ring.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/CertFormas.lean: imports `Mathlib.Algebra.Ring.Parity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6749/7841] Built Explora.CertFilas35E (6.7s)
+✔ [6750/7841] Built Explora.CertFilas21E (6.8s)
+✔ [6751/7841] Built Explora.CertFilas38E (6.9s)
+✔ [6753/7841] Built Explora.EnlacePeso (5.3s)
+✔ [6755/7841] Built Explora.CertDatos (6.3s)
+✔ [6759/7841] Built Solution.TowerCut (5.4s)
+✔ [6760/7841] Built Solution.Residues (5.5s)
+✔ [6762/7841] Built Solution.Panel (5.5s)
+✔ [6766/7841] Built Solution.TwoGaps (6.4s)
+✔ [6767/7841] Built Solution.NineBoard (9.5s)
+✔ [6768/7841] Built Explora.CertMeta3 (15s)
+✔ [6769/7841] Built Explora.CertBloques (9.6s)
+✔ [6772/7841] Built Explora.CertCompleta (15s)
+✔ [6773/7841] Built Explora.EnlaceMontaje (10s)
+✔ [6777/7841] Built Solution.GuardNine (4.6s)
+✔ [6778/7841] Built Solution.PanelTie (4.7s)
+✔ [6779/7841] Built Solution.Separated (4.8s)
+✔ [6780/7841] Built Solution.Barred (5.3s)
+✔ [6781/7841] Built Solution.TowerThirds (5.0s)
+ℹ [6782/7841] Built Explora.CertFilas21 (24s)
+info: Explora/CertFilas21.lean:86:0: 'Cert.Filas21.filas21' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6783/7841] Built Explora.CertFormas38D (36s)
+✔ [6784/7841] Built Explora.CertB35x0 (37s)
+✔ [6785/7841] Built Explora.CertB38x0 (38s)
+✔ [6796/7841] Built Explora.CertB38x1 (31s)
+✔ [6798/7841] Built Explora.CertB35x1 (43s)
+✔ [6799/7841] Built Explora.CertB38x4 (48s)
+✔ [6800/7841] Built Solution.ForestLink (8.6s)
+✔ [6801/7841] Built Solution.Order11Large (7.8s)
+✔ [6802/7841] Built Solution.Chain12 (6.7s)
+✔ [6803/7841] Built Explora.CertLargas (20s)
+✔ [6810/7841] Built Explora.CertB38x2 (31s)
+✔ [6812/7841] Built Solution.Fault (10s)
+✔ [6813/7841] Built Solution.EndTransfer (12s)
+✔ [6814/7841] Built Solution.TowerRise (8.6s)
+✔ [6815/7841] Built Explora.CertB38x3 (31s)
+✔ [6816/7841] Built Solution.Order11Part3 (6.3s)
+✔ [6817/7841] Built Solution.Order11Part12 (6.9s)
+✔ [6818/7841] Built Explora.CertB38x5 (37s)
+✔ [6819/7841] Built Solution.Order11Part9 (8.2s)
+✔ [6820/7841] Built Solution.Order11Part5 (8.9s)
+✔ [6821/7841] Built Solution.Order11Part7 (4.4s)
+✔ [6822/7841] Built Solution.Order11Part2 (5.7s)
+✔ [6823/7841] Built Solution.Order11Part8 (7.8s)
+✔ [6824/7841] Built Solution.Order11Part4 (8.1s)
+✔ [6825/7841] Built Solution.Order11Part6 (7.9s)
+✔ [6826/7841] Built Solution.Order12Chunk137 (6.1s)
+✔ [6827/7841] Built Solution.Order11Part11 (8.0s)
+✔ [6828/7841] Built Solution.Order11Part1 (11s)
+✔ [6829/7841] Built Solution.Order11Part0 (10s)
+✔ [6830/7841] Built Solution.Order11Part10 (12s)
+✔ [6831/7841] Built Explora.CertB35x (30s)
+✔ [6832/7841] Built Solution.Order12Chunk133 (8.2s)
+✔ [6833/7841] Built Solution.Order12Chunk135 (9.1s)
+✔ [6834/7841] Built Solution.Order12Chunk136 (10s)
+✔ [6835/7841] Built Solution.Order12Chunk132 (8.1s)
+✔ [6836/7841] Built Solution.Order12Chunk134 (8.7s)
+✔ [6837/7841] Built Solution.Order12Chunk129 (8.4s)
+✔ [6838/7841] Built Solution.Order12Chunk125 (5.5s)
+✔ [6839/7841] Built Solution.Order12Chunk128 (6.2s)
+✔ [6840/7841] Built Solution.Order12Chunk123 (6.3s)
+✔ [6841/7841] Built Solution.Order12Chunk124 (6.4s)
+✔ [6842/7841] Built Solution.Order12Chunk122 (6.3s)
+✔ [6843/7841] Built Solution.Order12Chunk121 (6.4s)
+✔ [6844/7841] Built Solution.Order12Chunk120 (5.9s)
+✔ [6845/7841] Built Solution.Order12Chunk116 (6.4s)
+✔ [6846/7841] Built Solution.Order12Chunk119 (6.7s)
+✔ [6847/7841] Built Solution.Order12Chunk118 (6.6s)
+✔ [6848/7841] Built Solution.Order12Chunk117 (6.8s)
+✔ [6849/7841] Built Solution.Order12Chunk108 (8.7s)
+✔ [6850/7841] Built Solution.Order12Chunk109 (8.9s)
+✔ [6851/7841] Built Solution.Order12Chunk112 (9.1s)
+✔ [6852/7841] Built Solution.Order12Chunk113 (9.1s)
+✔ [6853/7841] Built Solution.Order12Chunk114 (10s)
+✔ [6854/7841] Built Solution.Order12Chunk115 (11s)
+✔ [6855/7841] Built Solution.Order12Chunk104 (11s)
+✔ [6856/7841] Built Solution.Order12Chunk102 (12s)
+✔ [6857/7841] Built Solution.Order12Chunk101 (12s)
+✔ [6858/7841] Built Solution.Order12Chunk103 (12s)
+✔ [6859/7841] Built Solution.Order12Chunk105 (13s)
+✔ [6860/7841] Built Solution.Order12Chunk106 (13s)
+✔ [6861/7841] Built Solution.Order12Chunk95 (8.5s)
+✔ [6862/7841] Built Solution.Order12Chunk94 (9.7s)
+✔ [6863/7841] Built Solution.Order12Chunk93 (9.8s)
+✔ [6864/7841] Built Solution.Order12Chunk99 (10s)
+✔ [6865/7841] Built Solution.Order12Chunk98 (10s)
+✔ [6866/7841] Built Solution.Order12Chunk100 (11s)
+✔ [6867/7841] Built Solution.Order12Chunk91 (14s)
+✔ [6868/7841] Built Solution.Order12Chunk90 (14s)
+✔ [6869/7841] Built Solution.Order12Chunk87 (14s)
+✔ [6870/7841] Built Solution.Order12Chunk88 (14s)
+✔ [6871/7841] Built Solution.Order12Chunk89 (14s)
+✔ [6872/7841] Built Solution.Order12Chunk92 (16s)
+✔ [6873/7841] Built Solution.Order12Chunk84 (10s)
+✔ [6874/7841] Built Solution.Order12Chunk86 (11s)
+✔ [6875/7841] Built Solution.Order12Chunk77 (10s)
+✔ [6876/7841] Built Solution.Order12Chunk82 (10s)
+✔ [6877/7841] Built Solution.Order12Chunk83 (10s)
+✔ [6878/7841] Built Solution.Order12Chunk85 (10s)
+✔ [6879/7841] Built Solution.Order12Chunk71 (7.9s)
+✔ [6880/7841] Built Solution.Order12Chunk70 (10s)
+✔ [6881/7841] Built Solution.Order12Chunk69 (10s)
+✔ [6882/7841] Built Solution.Order12Chunk73 (10s)
+✔ [6883/7841] Built Solution.Order12Chunk76 (10s)
+✔ [6884/7841] Built Solution.Order12Chunk72 (10s)
+✔ [6885/7841] Built Solution.Order12Chunk64 (7.4s)
+✔ [6886/7841] Built Solution.Order12Chunk68 (10s)
+✔ [6887/7841] Built Solution.Order12Chunk61 (7.8s)
+✔ [6888/7841] Built Solution.Order12Chunk67 (8.2s)
+✔ [6889/7841] Built Solution.Order12Chunk65 (8.1s)
+✔ [6890/7841] Built Solution.Order12Chunk66 (8.1s)
+✔ [6891/7841] Built Solution.Order12Chunk56 (8.2s)
+✔ [6892/7841] Built Solution.Order12Chunk51 (8.7s)
+✔ [6893/7841] Built Solution.Order12Chunk53 (8.8s)
+✔ [6894/7841] Built Solution.Order12Chunk60 (9.4s)
+✔ [6895/7841] Built Solution.Order12Chunk52 (8.9s)
+✔ [6896/7841] Built Solution.Order12Chunk57 (9.0s)
+✔ [6897/7841] Built Solution.Order12Chunk48 (11s)
+✔ [6898/7841] Built Solution.Order12Chunk49 (11s)
+✔ [6899/7841] Built Solution.Order12Chunk45 (11s)
+✔ [6900/7841] Built Solution.Order12Chunk46 (11s)
+✔ [6901/7841] Built Solution.Order12Chunk47 (11s)
+✔ [6902/7841] Built Solution.Order12Chunk50 (12s)
+✔ [6903/7841] Built Solution.Order12Chunk44 (10s)
+✔ [6904/7841] Built Solution.Order12Chunk37 (10s)
+✔ [6905/7841] Built Solution.Order12Chunk40 (10s)
+✔ [6906/7841] Built Solution.Order12Chunk41 (10s)
+✔ [6907/7841] Built Solution.Order12Chunk33 (10s)
+✔ [6908/7841] Built Solution.Order12Chunk36 (10s)
+✔ [6909/7841] Built Solution.Order12Chunk27 (11s)
+✔ [6910/7841] Built Solution.Order12Chunk31 (11s)
+✔ [6911/7841] Built Solution.Order12Chunk29 (11s)
+✔ [6912/7841] Built Solution.Order12Chunk30 (11s)
+✔ [6913/7841] Built Solution.Order12Chunk32 (11s)
+✔ [6914/7841] Built Solution.Order12Chunk28 (11s)
+✔ [6915/7841] Built Solution.Order12Chunk20 (7.9s)
+✔ [6916/7841] Built Solution.Order12Chunk17 (9.8s)
+✔ [6917/7841] Built Solution.Order12Chunk25 (10s)
+✔ [6918/7841] Built Solution.Order12Chunk24 (9.0s)
+✔ [6919/7841] Built Solution.Order12Chunk21 (10s)
+✔ [6920/7841] Built Solution.Order12Chunk26 (10s)
+✔ [6921/7841] Built Solution.Order12Chunk10 (2.8s)
+✔ [6922/7841] Built Solution.Order12Chunk7 (5.3s)
+✔ [6923/7841] Built Solution.Order12Chunk11 (5.4s)
+✔ [6924/7841] Built Solution.Order12Chunk12 (5.5s)
+✔ [6925/7841] Built Solution.Order12Chunk13 (5.5s)
+✔ [6926/7841] Built Solution.Order12Chunk16 (7.5s)
+✔ [6927/7841] Built Solution.Order12Chunk6 (7.2s)
+✔ [6928/7841] Built Solution.Order12Chunk59 (4.0s)
+✔ [6929/7841] Built Solution.Order12Chunk0 (4.0s)
+✔ [6930/7841] Built Solution.Order12Chunk1 (5.1s)
+✔ [6931/7841] Built Solution.Order12Chunk2 (5.2s)
+✔ [6932/7841] Built Solution.Order12Chunk3 (5.3s)
+✔ [6933/7841] Built Solution.Order12Chunk75 (4.7s)
+✔ [6934/7841] Built Solution.Order12Chunk63 (5.0s)
+✔ [6935/7841] Built Solution.Order12Chunk18 (5.2s)
+✔ [6936/7841] Built Solution.Order12Chunk22 (5.2s)
+✔ [6937/7841] Built Solution.Order12Chunk110 (5.7s)
+✔ [6938/7841] Built Solution.Order12Chunk34 (5.4s)
+✔ [6939/7841] Built Solution.Order12Chunk43 (6.9s)
+✔ [6940/7841] Built Solution.Order12Chunk80 (7.9s)
+✔ [6941/7841] Built Solution.Order12Chunk38 (7.9s)
+✔ [6942/7841] Built Solution.Order12Chunk14 (8.0s)
+✔ [6943/7841] Built Solution.Order12Chunk5 (8.3s)
+✔ [6944/7841] Built Solution.Order12Chunk55 (8.5s)
+✔ [6945/7841] Built Solution.Order12Chunk97 (5.1s)
+✔ [6946/7841] Built Solution.Order12Chunk130 (6.6s)
+✔ [6947/7841] Built Solution.Order12Chunk79 (5.3s)
+✔ [6948/7841] Built Solution.Order12Chunk9 (5.3s)
+✔ [6949/7841] Built Solution.Order12Chunk96 (5.4s)
+✔ [6950/7841] Built Solution.Order12Chunk126 (5.5s)
+✔ [6951/7841] Built Solution.Order12Chunk81 (11s)
+✔ [6952/7841] Built Solution.Order12Chunk78 (11s)
+✔ [6953/7841] Built Solution.Order12Chunk131 (11s)
+✔ [6954/7841] Built Solution.Order12Chunk127 (11s)
+✔ [6955/7841] Built Solution.Order12Chunk8 (11s)
+✔ [6956/7841] Built Solution.Order12Chunk39 (11s)
+✔ [6957/7841] Built Solution.Order12Chunk74 (10s)
+✔ [6958/7841] Built Solution.Order12Chunk54 (10s)
+✔ [6959/7841] Built Solution.Order12Chunk42 (10s)
+✔ [6960/7841] Built Solution.Order12Chunk23 (10s)
+✔ [6961/7841] Built Solution.Order12Chunk4 (10s)
+✔ [6962/7841] Built Solution.Order12Chunk15 (10s)
+✔ [6963/7841] Built Solution.Orient12 (9.2s)
+✔ [6965/7841] Built Solution.Order12Chunk58 (11s)
+✔ [6968/7841] Built Solution.Order12Chunk19 (11s)
+✔ [6970/7841] Built Solution.Order12Chunk62 (11s)
+✔ [7122/7841] Built Solution.Order12Chunk35 (11s)
+✔ [7123/7841] Built Solution.Order12Chunk111 (11s)
+✔ [7124/7841] Built Solution.StepTrace (2.6s)
+✔ [7126/7841] Built Solution.EndWeights (2.9s)
+✔ [7129/7841] Built Solution.TowerProgression (2.5s)
+✔ [7132/7841] Built Solution.Order12Chunk107 (6.9s)
+⚠ [7133/7841] Built Solution.LastTrace (2.4s)
+warning: Solution/LastTrace.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7135/7841] Ran Solution.LastTrace:irArts
+warning: Solution/LastTrace.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7136/7841] Built Solution.Order11Small (2.5s)
+✔ [7138/7841] Built Solution.EndPrivate (2.5s)
+✔ [7140/7841] Built Solution.TowerLayers (2.5s)
+⚠ [7142/7841] Built Solution.Nearest (2.5s)
+warning: Solution/Nearest.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7143/7841] Ran Solution.Nearest:irArts
+warning: Solution/Nearest.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7144/7841] Built Explora.EnlaceCubre (9.4s)
+✔ [7146/7841] Built Explora.CertB38x (6.6s)
+✔ [7148/7841] Built Solution.EndGenuine (2.5s)
+✔ [7150/7841] Built Solution.TowerForm (2.4s)
+✔ [7152/7841] Built Solution.SingleFault (2.4s)
+✔ [7154/7841] Built Solution.LoneFault (5.3s)
+✔ [7156/7841] Built Solution.EndRank (5.7s)
+✔ [7158/7841] Built Solution.Rare (5.5s)
+✔ [7160/7841] Built Solution.TowerKernel (5.6s)
+ℹ [7162/7841] Built Explora.CertFormas38 (20s)
+info: Explora/CertFormas38.lean:33:0: 'Cert.completa38' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7164/7841] Built Solution.FaultCount (6.4s)
+✔ [7166/7841] Built Solution.EndDot (6.6s)
+✔ [7168/7841] Built Solution.TowerShape (6.4s)
+✔ [7169/7841] Built Solution.DoublePath (6.7s)
+✔ [7172/7841] Built Solution.Account (2.9s)
+✔ [7174/7841] Built Solution.EndMerge (2.8s)
+✔ [7176/7841] Built Solution.TowerRepresent (3.4s)
+✔ [7178/7841] Built Explora.EnlaceDatos (16s)
+ℹ [7180/7841] Built Explora.CertFilas35 (5.6s)
+info: Explora/CertFilas35.lean:71:0: 'Cert.Filas35.filas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/CertFilas35.lean:72:0: 'Cert.Filas35.cierra34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/CertFilas35.lean:73:0: 'Cert.Filas35.cierra35' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7182/7841] Built Solution.RightTest (3.4s)
+✔ [7184/7841] Built Solution.RareShape (3.4s)
+✔ [7186/7841] Built Solution.TowerSignal (3.3s)
+ℹ [7188/7841] Built Explora.CertFilas38 (9.0s)
+info: Explora/CertFilas38.lean:56:0: 'Cert.Filas38.filas38' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7190/7841] Built Solution.TowerWide (3.1s)
+✔ [7192/7841] Built Solution.TwoThree (3.9s)
+✔ [7194/7841] Built Solution.RareTotal (4.0s)
+✔ [7196/7841] Built Solution.SixResidues (2.3s)
+✔ [7198/7841] Built Solution.TowerPitch (2.5s)
+✔ [7200/7841] Built Explora.EnlaceBase (10s)
+✔ [7202/7841] Built Solution.TowerUnlinked (2.2s)
+✔ [7203/7841] Built Solution.TailDensity (2.5s)
+✔ [7204/7841] Built Explora.EnlaceP22c0 (28s)
+✔ [7205/7841] Built Explora.EnlaceP22c1 (28s)
+✔ [7206/7841] Built Explora.EnlaceP22c3 (28s)
+✔ [7207/7841] Built Explora.EnlaceP22c6 (28s)
+✔ [7208/7841] Built Explora.EnlaceP22c7 (28s)
+✔ [7209/7841] Built Explora.EnlaceP22c10 (28s)
+✔ [7210/7841] Built Explora.EnlaceP21c2 (33s)
+✔ [7211/7841] Built Explora.EnlaceP21c3 (34s)
+✔ [7212/7841] Built Explora.EnlaceP21c4 (34s)
+✔ [7213/7841] Built Explora.EnlaceP21c5 (34s)
+✔ [7214/7841] Built Explora.EnlaceP21c8 (34s)
+✔ [7215/7841] Built Explora.EnlaceP21c9 (34s)
+✔ [7216/7841] Built Explora.EnlaceP21c7 (34s)
+✔ [7217/7841] Built Explora.EnlaceP21c6 (34s)
+✔ [7218/7841] Built Explora.EnlaceP21c0 (34s)
+✔ [7219/7841] Built Explora.EnlaceP22c9 (35s)
+✔ [7224/7841] Built Explora.EnlaceP22c5 (35s)
+✔ [7226/7841] Built Explora.EnlaceP22c2 (35s)
+✔ [7241/7841] Built Solution.TowerMarks (11s)
+✔ [7242/7841] Built Solution.SixEdges (12s)
+✔ [7246/7841] Built Solution.FillCost (3.1s)
+✔ [7248/7841] Built Solution.TowerPrice (2.3s)
+✔ [7250/7841] Built Solution.SixCover (4.0s)
+✔ [7252/7841] Built Solution.GridCost (3.0s)
+✔ [7254/7841] Built Explora.EnlaceP21c10 (20s)
+✔ [7256/7841] Built Explora.EnlaceP21c1 (20s)
+✔ [7258/7841] Built Explora.EnlaceP22c4 (20s)
+✔ [7260/7841] Built Explora.EnlaceP22c8 (21s)
+✔ [7262/7841] Built Solution.GridAll (2.0s)
+✔ [7264/7841] Built Solution.TowerTest (3.4s)
+✔ [7266/7841] Built Solution.SixFine (3.4s)
+✔ [7268/7841] Built Solution.PitchOrder (1.0s)
+✔ [7270/7841] Built Solution.TowerFilter (1.9s)
+✔ [7272/7841] Built Solution.SixDensity (2.1s)
+✔ [7274/7841] Built Solution.Band (2.2s)
+✔ [7276/7841] Built Solution.FlexibleCut (2.2s)
+✔ [7278/7841] Built Solution.TowerOuter (2.3s)
+✔ [7280/7841] Built Solution.BandRank (1.0s)
+✔ [7282/7841] Built Solution.TowerUnique (1.9s)
+✔ [7284/7841] Built Solution.RightShell (2.0s)
+✔ [7286/7841] Built Solution.TowerLines (2.0s)
+✔ [7288/7841] Built Solution.FreePitch (1.8s)
+✔ [7290/7841] Built Solution.TowerSigns (1.8s)
+✔ [7292/7841] Built Solution.Primitive (1.8s)
+✔ [7294/7841] Built Solution.TowerDetect (1.8s)
+✔ [7296/7841] Built Solution.FreeFrame (1.9s)
+✔ [7298/7841] Built Solution.TowerRank (2.5s)
+✔ [7300/7841] Built Solution.ThreeDebts (2.6s)
+✔ [7302/7841] Built Solution.ShiftPair (2.6s)
+✔ [7304/7841] Built Solution.AnchorSum (2.8s)
+✔ [7306/7841] Built Solution.Displaced (2.1s)
+✔ [7308/7841] Built Solution.AnchorSlots (2.2s)
+✔ [7310/7841] Built Solution.BandMirror (1.9s)
+✔ [7312/7841] Built Solution.AnchorPower (2.0s)
+✔ [7314/7841] Built Solution.AnyPitch (1.7s)
+✔ [7316/7841] Built Solution.AnchorBill (1.8s)
+✔ [7318/7841] Built Solution.RailBudget (1.8s)
+✔ [7320/7841] Built Solution.RailPure (1.8s)
+✔ [7322/7841] Built Solution.RailCross (1.0s)
+✔ [7324/7841] Built Solution.RailClose (1.6s)
+✔ [7326/7841] Built Solution.ArmTrace (2.3s)
+✔ [7328/7841] Built Solution.ArmPattern (4.1s)
+✔ [7330/7841] Built Solution.ArmClose (13s)
+✔ [7332/7841] Built Solution.Vacancy (3.2s)
+✔ [7334/7841] Built Solution.RefinedGrid (2.1s)
+✔ [7336/7841] Built Solution.LocalGrid (2.0s)
+✔ [7338/7841] Built Solution.ExteriorGrid (2.0s)
+✔ [7340/7841] Built Solution.LocalBill (1.7s)
+✔ [7342/7841] Built Solution.TwoTests (1.8s)
+✔ [7344/7841] Built Solution.StrictBill (1.7s)
+✔ [7346/7841] Built Solution.BillShape (2.0s)
+✔ [7348/7841] Built Solution.NoSurplus (2.1s)
+✔ [7350/7841] Built Solution.BillGroups (2.1s)
+✔ [7352/7841] Built Solution.PeakBill (2.2s)
+✔ [7354/7841] Built Solution.PeakPair (2.2s)
+✔ [7356/7841] Built Solution.BillRates (2.4s)
+✔ [7358/7841] Built Solution.FaultTrim (1.9s)
+✔ [7360/7841] Built Solution.BillBox (1.0s)
+✔ [7362/7841] Built Solution.CrossFacts (1.0s)
+✔ [7364/7841] Built Solution.FaultDegree (2.1s)
+✔ [7366/7841] Built Solution.BillFull (2.1s)
+✔ [7368/7841] Built Solution.CrossFees (2.1s)
+✔ [7370/7841] Built Solution.FaultAxis (2.2s)
+✔ [7372/7841] Built Solution.BillTheorem (2.1s)
+✔ [7374/7841] Built Solution.CrossRuns (2.1s)
+✔ [7376/7841] Built Solution.FaultPartner (2.1s)
+✔ [7378/7841] Built Solution.CrossDouble (2.2s)
+✔ [7380/7841] Built Solution.CrossBox (2.2s)
+✔ [7382/7841] Built Solution.PrimitivePrice (2.3s)
+✔ [7384/7841] Built Solution.PlotSize (2.3s)
+✔ [7386/7841] Built Solution.CrossSize (2.3s)
+✔ [7388/7841] Built Solution.FaultBins (2.5s)
+✔ [7390/7841] Built Solution.CrossLimit (2.7s)
+✔ [7392/7841] Built Solution.CrossTriangle (2.6s)
+✔ [7394/7841] Built Solution.QuadraticPrice (2.6s)
+✔ [7396/7841] Built Solution.FaultPrice (2.6s)
+✔ [7398/7841] Built Solution.CrossCheck (2.5s)
+✔ [7400/7841] Built Solution.FaultSmall (3.3s)
+✔ [7402/7841] Built Solution.CrossFirst (3.1s)
+✔ [7404/7841] Built Solution.SafeExact (3.5s)
+✔ [7406/7841] Built Solution.CrossScale (3.9s)
+✔ [7408/7841] Built Solution.CrossRest (4.2s)
+✔ [7410/7841] Built Solution.ExactPrice (1.9s)
+✔ [7412/7841] Built Solution.CrossCompare (1.8s)
+✔ [7414/7841] Built Solution.CrossDone (1.0s)
+✔ [7416/7841] Built Solution.BillSpot (2.2s)
+✔ [7418/7841] Built Solution.PackedPrice (1.8s)
+✔ [7420/7841] Built Solution.CrossReplace (1.9s)
+✔ [7421/7841] Built Solution.Price30 (3.7s)
+✔ [7423/7841] Built Solution.Price15 (3.7s)
+✔ [7425/7841] Built Solution.Price12 (3.6s)
+✔ [7427/7841] Built Solution.Price10 (3.7s)
+✔ [7429/7841] Built Solution.Price8 (3.6s)
+✔ [7432/7841] Built Solution.Price20 (3.7s)
+✔ [7434/7841] Built Solution.ShellPayment (3.1s)
+✔ [7436/7841] Built Solution.ParityStrip (1.8s)
+✔ [7438/7841] Built Solution.Supports (1.8s)
+✔ [7440/7841] Built Solution.SupportPrice (1.8s)
+✔ [7442/7841] Built Solution.SupportFree (1.8s)
+✔ [7444/7841] Built Solution.SupportTwo (1.9s)
+✔ [7446/7841] Built Solution.TwoGenuine (1.7s)
+✔ [7448/7841] Built Solution.DualPrice (1.8s)
+✔ [7450/7841] Built Solution.DualCost (2.0s)
+✔ [7452/7841] Built Solution.LeafQuota (2.3s)
+✔ [7454/7841] Built Solution.LeafSlot (2.2s)
+✔ [7456/7841] Built Solution.LeafBoard (2.1s)
+✔ [7458/7841] Built Solution.LeafToll (2.2s)
+✔ [7460/7841] Built Solution.LeafParity (1.0s)
+✔ [7462/7841] Built Solution.LeafGain (1.9s)
+✔ [7464/7841] Built Solution.LeafBranch (1.8s)
+✔ [7466/7841] Built Solution.LeafFrame (1.0s)
+✔ [7468/7841] Built Solution.LeafProblem (1.7s)
+✔ [7470/7841] Built Solution.LeafRates (1.8s)
+✔ [7472/7841] Built Solution.LeafMode (1.8s)
+✔ [7474/7841] Built Solution.LeafTiny (2.1s)
+✔ [7476/7841] Built Solution.Durable (2.5s)
+✔ [7478/7841] Built Solution.LeafLoss (2.7s)
+✔ [7480/7841] Built Solution.LeafScale (2.1s)
+✔ [7482/7841] Built Solution.LeafEstimate (2.2s)
+✔ [7484/7841] Built Solution.LeafBlocks (2.1s)
+✔ [7486/7841] Built Solution.LeafScaleLoss (2.6s)
+✔ [7488/7841] Built Solution.LeafPiece (2.5s)
+✔ [7490/7841] Built Solution.LeafScaleMass (2.4s)
+✔ [7492/7841] Built Solution.LeafBottom (2.1s)
+✔ [7494/7841] Built Solution.LeafScaleFees (2.2s)
+✔ [7496/7841] Built Solution.LeafPlan (1.0s)
+✔ [7498/7841] Built Solution.FlowDensity (2.3s)
+✔ [7500/7841] Built Solution.LeafScaleBill (2.4s)
+✔ [7502/7841] Built Solution.LeafTen (2.8s)
+✔ [7504/7841] Built Solution.LeafCertified (2.8s)
+✔ [7506/7841] Built Solution.LeafScaleCover (2.5s)
+✔ [7507/7841] Built Solution.LeafA (3.6s)
+✔ [7508/7841] Built Solution.FlowRate (2.9s)
+✔ [7509/7841] Built Solution.LeafZ2 (6.7s)
+✔ [7510/7841] Built Solution.LeafRest820 (11s)
+✔ [7511/7841] Built Solution.LeafRest500 (11s)
+✔ [7512/7841] Built Solution.LeafRest740 (12s)
+✔ [7513/7841] Built Solution.LeafRest580 (11s)
+✔ [7514/7841] Built Solution.LeafRest660 (12s)
+✔ [7515/7841] Built Solution.LeafMid900 (17s)
+✔ [7516/7841] Built Solution.LeafRest420 (17s)
+✔ [7517/7841] Built Solution.LeafMid820 (28s)
+✔ [7520/7841] Built Solution.LeafMid580 (28s)
+✔ [7521/7841] Built Solution.LeafMid660 (28s)
+✔ [7522/7841] Built Solution.LeafMid740 (30s)
+✔ [7524/7841] Built Solution.LeafMid500 (32s)
+✔ [7525/7841] Built Solution.LeafMid420 (26s)
+✔ [7526/7841] Built Solution.LeafMid250 (26s)
+✔ [7527/7841] Built Solution.LeafMid200 (24s)
+✔ [7528/7841] Built Solution.LeafMid300 (28s)
+✔ [7529/7841] Built Solution.LeafMid360 (30s)
+✔ [7531/7841] Built Solution.LeafMid40 (9.4s)
+✔ [7550/7841] Built Solution.LeafMid20 (7.5s)
+✔ [7551/7841] Built Solution.LeafZ (9.3s)
+✔ [7552/7841] Built Solution.LeafScaleTree (8.5s)
+✔ [7556/7841] Built Solution.CoreSum (7.9s)
+✔ [7557/7841] Built Solution.FlowBase (5.9s)
+✔ [7558/7841] Built Solution.LeafMid60 (18s)
+✔ [7560/7841] Built Solution.LeafMid100 (33s)
+✔ [7564/7841] Built Solution.LeafMid150 (34s)
+✔ [7565/7841] Built Solution.LeafFan3 (5.6s)
+✔ [7567/7841] Built Solution.LeafFan4 (5.7s)
+✔ [7570/7841] Built Solution.LeafFan0 (4.9s)
+✔ [7572/7841] Built Solution.LeafFan2 (5.5s)
+✔ [7574/7841] Built Solution.CoreDistant (2.7s)
+✔ [7576/7841] Built Solution.FlowGate (2.4s)
+✔ [7578/7841] Built Solution.LeafLarge (4.2s)
+✔ [7580/7841] Built Solution.CoreWitness (3.8s)
+✔ [7582/7841] Built Solution.FlowRows (3.5s)
+✔ [7584/7841] Built Solution.LeafSeal (2.5s)
+✔ [7586/7841] Built Solution.FlowSide (2.4s)
+✔ [7588/7841] Built Solution.TwoPairs (1.9s)
+✔ [7590/7841] Built Solution.FlowBoard (1.9s)
+✔ [7592/7841] Built Solution.TwoCovers (1.9s)
+✔ [7594/7841] Built Solution.FlowTip (2.2s)
+✔ [7596/7841] Built Solution.EndUpper (2.4s)
+✔ [7598/7841] Built Solution.Reduce12 (2.4s)
+✔ [7600/7841] Built Solution.TowerPaths (2.4s)
+✔ [7602/7841] Built Solution.FromForest (2.4s)
+✔ [7604/7841] Built Solution.FlowCredit (2.4s)
+✔ [7606/7841] Built Solution.InteriorEdges (2.4s)
+✔ [7608/7841] Built Solution.EndBoth (2.4s)
+✔ [7610/7841] Built Solution.Order11 (2.4s)
+✔ [7612/7841] Built Solution.FlowPressure (2.8s)
+✔ [7614/7841] Built Solution.InteriorUnique (2.2s)
+✔ [7616/7841] Built Solution.EndQuiet (2.3s)
+✔ [7618/7841] Built Solution.FlowTree (2.1s)
+✔ [7620/7841] Built Solution.InteriorSquare (2.7s)
+✔ [7622/7841] Built Solution.EndGrid (2.6s)
+✔ [7624/7841] Built Solution.Order12 (7.6s)
+✔ [7626/7841] Built Solution.FlowFan (2.5s)
+✔ [7628/7841] Built Solution.InteriorPartners (2.2s)
+✔ [7630/7841] Built Solution.EndFill (2.2s)
+✔ [7632/7841] Built Solution.FlowFlat (2.1s)
+✔ [7634/7841] Built Solution.EndFault (2.2s)
+✔ [7636/7841] Built Solution.InteriorLines (2.3s)
+✔ [7638/7841] Built Solution.Flow (2.1s)
+✔ [7640/7841] Built Solution.InteriorInside (2.8s)
+✔ [7642/7841] Built Solution.FaultTotal (3.2s)
+✔ [7644/7841] Built Solution.GapCeiling (3.3s)
+✔ [7646/7841] Built Solution.CorePeak (3.4s)
+✔ [7648/7841] Built Solution.GapMean (3.5s)
+✔ [7650/7841] Built Solution.InteriorBarrier (2.3s)
+✔ [7652/7841] Built Solution.FaultPitch (2.4s)
+✔ [7654/7841] Built Solution.CoreCeiling (2.3s)
+✔ [7656/7841] Built Solution.InteriorOffset (2.2s)
+✔ [7658/7841] Built Solution.FaultScale (2.2s)
+✔ [7660/7841] Built Solution.InteriorSqueeze (2.1s)
+✔ [7662/7841] Built Solution.FaultFloor (2.1s)
+✔ [7664/7841] Built Solution.InteriorIsolate (2.0s)
+✔ [7666/7841] Built Solution.Toll (1.9s)
+✔ [7668/7841] Built Solution.InteriorRank (1.8s)
+✔ [7670/7841] Built Solution.TollDivisors (1.8s)
+✔ [7672/7841] Built Solution.BracketStep (1.7s)
+✔ [7674/7841] Built Solution.TollAll (1.8s)
+✔ [7676/7841] Built Solution.BracketBare (1.9s)
+✔ [7678/7841] Built Solution.TollWitness (1.7s)
+✔ [7680/7841] Built Solution.Vacant (2.0s)
+✔ [7682/7841] Built Explora.PlanoBase (2.6s)
+✔ [7684/7841] Built Solution.TollRoot (2.4s)
+✔ [7686/7841] Built Solution.VacantBudget (3.1s)
+⚠ [7688/7841] Built Explora.PlanoOcupa (3.1s)
+warning: Explora/PlanoOcupa.lean: imports `Mathlib.Data.Nat.ChineseRemainder` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7689/7841] Ran Explora.PlanoOcupa:irArts
+warning: Explora/PlanoOcupa.lean: imports `Mathlib.Data.Nat.ChineseRemainder` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7690/7841] Built Explora.PlanoTestigos (3.4s)
+✔ [7692/7841] Built Solution.TollBound (3.4s)
+✔ [7694/7841] Built Explora.PlanoVeinte (3.9s)
+✔ [7696/7841] Built Solution.VacantMark (2.4s)
+✔ [7698/7841] Built Solution.TollPrice (2.6s)
+✔ [7700/7841] Built Explora.PlanoEnunciados (3.1s)
+✔ [7702/7841] Built Solution.VacantCost (2.1s)
+✔ [7703/7841] Built Solution.TollCheck (2.5s)
+✔ [7706/7841] Built Explora.PlanoFunciones (2.0s)
+✔ [7708/7841] Built Explora.RaizPeso (3.2s)
+✔ [7710/7841] Built Explora.PlanoPaleta (3.2s)
+ℹ [7711/7841] Built Explora.RaizDoble (3.9s)
+info: Explora/RaizDoble.lean:128:0: 'Erdos272.Plano.doble' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7713/7841] Built Explora.RaizEncierro (4.1s)
+info: Explora/RaizEncierro.lean:320:0: 'Erdos272.Plano.encierro' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizEncierro.lean:321:0: 'Erdos272.Plano.encierro_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizEncierro.lean:322:0: 'Erdos272.Plano.inner_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7716/7841] Built Solution.VacantSquare (3.7s)
+✔ [7717/7841] Built Solution.TollCeiling (2.9s)
+✔ [7720/7841] Built Explora.ReservaEnunciado (2.0s)
+✔ [7721/7841] Built Explora.PlanoListas (3.2s)
+✔ [7723/7841] Built Explora.PlanoApoyo (2.8s)
+⚠ [7726/7841] Built Explora.RaizPaso (2.9s)
+warning: Explora/RaizPaso.lean: imports `Mathlib.Data.Int.Interval` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7727/7841] Built Solution.SlotSieve (2.3s)
+⚠ [7728/7841] Ran Explora.RaizPaso:irArts
+warning: Explora/RaizPaso.lean: imports `Mathlib.Data.Int.Interval` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7730/7841] Built Explora.RaizForma (3.1s)
+✔ [7731/7841] Built Solution.VacantStrict (2.8s)
+✔ [7734/7841] Built Explora.ReservaBase (3.2s)
+✔ [7736/7841] Built Explora.PlanoAhorro (2.6s)
+✔ [7737/7841] Built Explora.RejaEnunciado (2.8s)
+✔ [7739/7841] Built Solution.SlotPrimes (3.1s)
+✔ [7742/7841] Built Solution.Nested (2.5s)
+✔ [7744/7841] Built Explora.RaizPaga (3.5s)
+✔ [7746/7841] Built Explora.ReservaCaja (2.6s)
+✔ [7748/7841] Built Explora.RejaElige (3.3s)
+✔ [7749/7841] Built Solution.SlotTotal (3.0s)
+✔ [7752/7841] Built Explora.PlanoVacio (3.0s)
+✔ [7754/7841] Built Explora.RejaPoda (3.2s)
+✔ [7756/7841] Built Solution.NestedCharge (2.9s)
+⚠ [7758/7841] Built Explora.RaizNumero (3.4s)
+warning: Explora/RaizNumero.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/RaizNumero.lean: imports `Mathlib.Data.Nat.Factorization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7759/7841] Ran Explora.RaizNumero:irArts
+warning: Explora/RaizNumero.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/RaizNumero.lean: imports `Mathlib.Data.Nat.Factorization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7760/7841] Built Explora.RejaOrdenes (3.4s)
+⚠ [7761/7841] Built Explora.RaizCrece (3.8s)
+warning: Explora/RaizCrece.lean: imports `Mathlib.Tactic.IntervalCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/RaizCrece.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/RaizCrece.lean: imports `Mathlib.Data.Nat.Prime.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7762/7841] Ran Explora.RaizCrece:irArts
+warning: Explora/RaizCrece.lean: imports `Mathlib.Tactic.IntervalCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/RaizCrece.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Explora/RaizCrece.lean: imports `Mathlib.Data.Nat.Prime.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7764/7841] Built Explora.ReservaTeorema (3.9s)
+warning: Explora/ReservaTeorema.lean: imports `Mathlib.Combinatorics.Enumerative.DoubleCounting` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Explora/ReservaTeorema.lean:342:0: 'Erdos272.Reserva.reservado' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7765/7841] Built Solution.SlotSharp (6.7s)
+⚠ [7767/7841] Ran Explora.ReservaTeorema:irArts
+warning: Explora/ReservaTeorema.lean: imports `Mathlib.Combinatorics.Enumerative.DoubleCounting` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7768/7841] Built Explora.RejaCapas (4.2s)
+✔ [7770/7841] Built Solution.NestedCorners (5.1s)
+✔ [7772/7841] Built Explora.RaizChico (4.4s)
+✔ [7774/7841] Built Explora.RaizLargo (4.9s)
+✔ [7776/7841] Built Explora.RejaCargos (3.7s)
+✔ [7778/7841] Built Solution.NestedDepth (3.0s)
+✔ [7780/7841] Built Explora.RejaGrid (2.8s)
+✔ [7782/7841] Built Solution.NestedRich (2.6s)
+ℹ [7784/7841] Built Explora.RaizCierre (6.4s)
+info: Explora/RaizCierre.lean:29:0: 'Erdos272.Plano.Raiz.closed' depends on axioms: [propext]
+✔ [7786/7841] Built Explora.RejaRejilla (2.2s)
+✔ [7788/7841] Built Solution.SlotPair (2.3s)
+ℹ [7790/7841] Built Explora.RaizTodos (2.8s)
+info: Explora/RaizTodos.lean:242:0: 'Erdos272.Plano.Raiz.pays_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7792/7841] Built Explora.RejaAudit (2.5s)
+info: Explora/RejaAudit.lean:4:0: 'Erdos272.Reja.choice_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RejaAudit.lean:5:0: 'Erdos272.Reja.choice_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RejaAudit.lean:6:0: 'Erdos272.Reja.Terminal.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RejaAudit.lean:7:0: 'Erdos272.Reja.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RejaAudit.lean:8:0: 'Erdos272.Reja.rejilla' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7794/7841] Built Explora.RejaAspera (2.7s)
+✔ [7796/7841] Built Explora.RejaSoporte (2.7s)
+✔ [7798/7841] Built Solution.Summit (2.6s)
+ℹ [7800/7841] Built Explora.RaizTasas (2.9s)
+info: Explora/RaizTasas.lean:155:0: 'Erdos272.Plano.tasas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizTasas.lean:156:0: 'Erdos272.Plano.raices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizTasas.lean:157:0: 'Erdos272.Plano.raiz_nueve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizTasas.lean:158:0: 'Erdos272.Plano.raiz_siete_fuerte' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7802/7841] Built Solution.SummitFees (2.2s)
+ℹ [7804/7841] Built Explora.RaizCuenta (2.9s)
+info: Explora/RaizCuenta.lean:264:0: 'Erdos272.Plano.weights_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizCuenta.lean:265:0: 'Erdos272.Plano.root_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizCuenta.lean:266:0: 'Erdos272.Plano.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizCuenta.lean:267:0: 'Erdos272.Plano.raiz_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizCuenta.lean:268:0: 'Erdos272.Plano.siete_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizCuenta.lean:269:0: 'Erdos272.Plano.cinco_opcional_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizCuenta.lean:270:0: 'Erdos272.Plano.faults_avail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizCuenta.lean:271:0: 'Erdos272.Plano.doble_cerrado' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7806/7841] Built Solution.SummitDense (2.3s)
+ℹ [7808/7841] Built Explora.RaizAudit (2.1s)
+info: Explora/RaizAudit.lean:17:0: 'Erdos272.Plano.doble' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:18:0: 'Erdos272.Plano.doble_cerrado' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:19:0: 'Erdos272.Plano.encierro' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:20:0: 'Erdos272.Plano.encierro_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:21:0: 'Erdos272.Plano.inner_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:22:0: 'Erdos272.Plano.tasas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:23:0: 'Erdos272.Plano.raices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:24:0: 'Erdos272.Plano.raiz_cinco' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:25:0: 'Erdos272.Plano.raiz_cinco_todo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:26:0: 'Erdos272.Plano.raiz_seis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:27:0: 'Erdos272.Plano.raiz_siete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:28:0: 'Erdos272.Plano.raiz_ocho' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:29:0: 'Erdos272.Plano.raiz_nueve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:30:0: 'Erdos272.Plano.raiz_seis_fuerte' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:31:0: 'Erdos272.Plano.raiz_siete_fuerte' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:32:0: 'Erdos272.Plano.cinco_opcional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:33:0: 'Erdos272.Plano.weights_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:34:0: 'Erdos272.Plano.root_sum_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:35:0: 'Erdos272.Plano.root_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:36:0: 'Erdos272.Plano.rate_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:37:0: 'Erdos272.Plano.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:38:0: 'Erdos272.Plano.excess_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:39:0: 'Erdos272.Plano.raiz_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:40:0: 'Erdos272.Plano.fuerte_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:41:0: 'Erdos272.Plano.raiz_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:42:0: 'Erdos272.Plano.cinco_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:43:0: 'Erdos272.Plano.seis_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:44:0: 'Erdos272.Plano.siete_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:45:0: 'Erdos272.Plano.cinco_opcional_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:46:0: 'Erdos272.Plano.faults_avail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/RaizAudit.lean:47:0: 'Erdos272.Plano.avail_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7810/7841] Built Solution.SummitRebate (1.9s)
+✔ [7812/7841] Built Solution.SummitCharge (1.9s)
+✔ [7814/7841] Built Solution.SummitBound (1.8s)
+✔ [7816/7841] Built Explora.PlanoPaletas (39s)
+✔ [7818/7841] Built Solution.SummitBoth (1.5s)
+✔ [7820/7841] Built Solution.Summit11200 (2.1s)
+✔ [7822/7841] Built Solution.Summit14400 (2.0s)
+✔ [7824/7841] Built Solution.Summit9000 (2.1s)
+✔ [7826/7841] Built Solution.Summit8000 (2.1s)
+✔ [7828/7841] Built Solution.SummitCeiling (1.7s)
+ℹ [7831/7841] Built Explora.PlanoCert (10s)
+info: Explora/PlanoCert.lean:416:0: 'Erdos272.Plano.datos_fuerte' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoCert.lean:417:0: 'Erdos272.Plano.largas_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoCert.lean:418:0: 'Erdos272.Plano.largas_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoCert.lean:419:0: 'Erdos272.Plano.filas_seis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoCert.lean:420:0: 'Erdos272.Plano.rr_cinco' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoCert.lean:421:0: 'Erdos272.Plano.quartet_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7833/7841] Built Explora.EnlaceLigera (8.8s)
+info: Explora/EnlaceLigera.lean:165:0: 'Erdos272.Plano.ligera' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7835/7841] Built Explora.PlanoArbol (8.8s)
+ℹ [7837/7841] Built Explora.PlanoAudit (5.1s)
+info: Explora/PlanoAudit.lean:38:0: 'Erdos272.Plano.tramo_exacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:39:0: 'Erdos272.Plano.replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:40:0: 'Erdos272.Plano.hull_private' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:41:0: 'Erdos272.Plano.intrinsic_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:42:0: 'Erdos272.Plano.total_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:43:0: 'Erdos272.Plano.toll_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:44:0: 'Erdos272.Plano.pitch_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:45:0: 'Erdos272.Plano.activation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:46:0: 'Erdos272.Plano.clique_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:47:0: 'Erdos272.Plano.clique_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:48:0: 'Erdos272.Plano.clique_against' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:49:0: 'Erdos272.Plano.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:50:0: 'Erdos272.Plano.five_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:51:0: 'Erdos272.Plano.centered_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:52:0: 'Erdos272.Plano.veinte' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:53:0: 'Erdos272.Plano.witness_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:54:0: 'Erdos272.Plano.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:55:0: 'Erdos272.Plano.ap_through' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:56:0: 'Erdos272.Plano.interval_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:57:0: 'Erdos272.Plano.interval_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:58:0: 'Erdos272.Plano.empty_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:59:0: 'Erdos272.Plano.line_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:60:0: 'Erdos272.Plano.t_vacio_alto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:61:0: 'Erdos272.Plano.u_vacio_alto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:62:0: 'Erdos272.Plano.bad_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:63:0: 'Erdos272.Plano.Ocupado.tope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:64:0: 'Erdos272.Plano.Tope.use' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:65:0: 'Erdos272.Plano.Largas.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:66:0: 'Erdos272.Plano.Largas.rr_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:67:0: 'Erdos272.Plano.TablaSeis.rr_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:68:0: 'Erdos272.Plano.Paso.paleta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:69:0: 'Erdos272.Plano.paleta_45' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:70:0: 'Erdos272.Plano.paleta_46' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:71:0: 'Erdos272.Plano.paleta_55' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:72:0: 'Erdos272.Plano.paleta_56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:73:0: 'Erdos272.Plano.paleta_66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:74:0: 'Erdos272.Plano.Puente.ancho_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:75:0: 'Erdos272.Plano.three_kinds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:76:0: 'Erdos272.Plano.units_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:77:0: 'Erdos272.Plano.Puente.ss_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:78:0: 'Erdos272.Plano.Estrella.ss_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:79:0: 'Erdos272.Plano.cierre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:80:0: 'Erdos272.Plano.Bloque.crooked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:81:0: 'Erdos272.Plano.block_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:82:0: 'Erdos272.Plano.support_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:83:0: 'Erdos272.Plano.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/PlanoAudit.lean:84:0: 'Erdos272.Plano.soporte_uno' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7839/7841] Built Explora.Conclusion (22s)
+info: Explora/Conclusion.lean:46:0: Erdos272.lower_bound : ∀ (n : ℕ), 1 ≤ n → Erdos272.erdos_272.answer n ≤ Erdos272.maxArithInterCard n
+info: Explora/Conclusion.lean:47:0: @Erdos272.centered_upper : ∀ {F : Erdos272.Family} {n h : ℕ},
+  1 ≤ n → Erdos272.IsArithInterSet n F → Erdos272.Centered F h → Finset.card F ≤ Erdos272.erdos_272.answer n
+info: Explora/Conclusion.lean:48:0: @Erdos272.exact_8000 : ∀ {n : ℕ}, 8000 ≤ n → Erdos272.maxArithInterCard n = Erdos272.erdos_272.answer n
+info: Explora/Conclusion.lean:49:0: 'Erdos272.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:50:0: 'Erdos272.centered_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:51:0: 'Erdos272.exact_8000' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:52:0: 'Erdos272.Summary.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:53:0: 'Erdos272.Plano.tramo_exacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:54:0: 'Erdos272.Plano.cierre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:55:0: 'Erdos272.Summary.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:56:0: 'Erdos272.Plano.u_vacio_alto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:57:0: 'Erdos272.Plano.t_vacio_alto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:58:0: 'Erdos272.Plano.filas_seis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:59:0: 'Erdos272.Plano.rr_cinco' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:60:0: 'Erdos272.Plano.ligera' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:61:0: 'Erdos272.two_members_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:62:0: 'Erdos272.Plano.doble' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:63:0: 'Erdos272.Plano.tasas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:64:0: 'Erdos272.Plano.encierro' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:65:0: 'Erdos272.Plano.raices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:66:0: 'Erdos272.Wu.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:67:0: 'Erdos272.Reja.soporte' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:68:0: 'Erdos272.Reja.aspera' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:69:0: 'Erdos272.Reja.rejilla' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Explora/Conclusion.lean:70:0: 'Erdos272.Reserva.reservado' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (7841 jobs).
+COMPILED PASS 726 of 726 modules of this package, 728 object files, 0c8ed895024f7e9a45e7c0c8923e83f7836ebe70260c3ad1b63ace6ae7819fcb
+Built=726, Replayed=0; dependencies compiled outside the Mathlib cache: 0
+All targets up-to-date (7841 jobs).
+PACKAGE mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 https://github.com/leanprover-community/mathlib4 8731 compiled modules
+PACKAGE plausible 054b228ce0ac61d767c6e71ba73a24728f191b72 https://github.com/leanprover-community/plausible 13 compiled modules
+PACKAGE LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9 https://github.com/leanprover-community/LeanSearchClient 4 compiled modules
+PACKAGE importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0 https://github.com/leanprover-community/import-graph 38 compiled modules
+PACKAGE proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203 https://github.com/leanprover-community/ProofWidgets4 16 compiled modules
+PACKAGE aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a https://github.com/leanprover-community/aesop 132 compiled modules
+PACKAGE Qq ff055a2fcc835935e0ae607339b455a5f5896b4b https://github.com/leanprover-community/quote4 14 compiled modules
+PACKAGE batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458 https://github.com/leanprover-community/batteries 187 compiled modules
+PACKAGE Cli 50810f72af7618bee62fe9800dc26e806c188703 https://github.com/leanprover/lean4-cli 0 compiled modules
+PACKAGES PASS 9 revisions, 9135 compiled dependency modules
+BUILD PASS

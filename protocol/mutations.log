@@ -1,0 +1,78 @@
+
+
+PASS shapes 79 6 6 0 b'complete 79 6 6 74 0'
+REJECT silent ('silent or truncated catalogue', '79 6 6')
+REJECT truncated ('silent or truncated catalogue', '79 6 6')
+REJECT missing footer ('silent or truncated catalogue', '79 6 6')
+REJECT prefix domain ('incomplete domain', '79 6 6', b'complete 79 6 6 73 0')
+PASS shapes 79 6 15 4076 b'complete 79 6 15 74 4076'
+REJECT silent ('silent or truncated catalogue', '79 6 15')
+REJECT truncated ('silent or truncated catalogue', '79 6 15')
+REJECT missing footer ('missing footer', '79 6 15')
+REJECT prefix domain ('incomplete domain', '79 6 15', b'complete 79 6 15 73 4076')
+REJECT interior omission ('incorrect body', '79 6 15')
+REJECT substituted witness ('incorrect body', '79 6 15')
+REJECT false empty ('incomplete domain', '79 6 15', b'complete 79 6 15 74 0')
+PASS pair 252d8d53540ebc20ff028f608f7e1ea4bf39fcc3a195416d37ebedeb0887c29e d8e82aafa842a93704cd1ab33f2a96a5b39d9547321b1f7edff88b4e38e4592b boxes 25980 ranks 12590
+record pair 13 507 662 fdba8a450b50087e766b97b438c9112907313096de2ae52ad299c8a471c8726a
+record pair 14 630 445 350f25348460cad85a10777dfb06288be97fb39930ccd2886d585f77e7628750
+record pair 15 765 831 f229ff094e24b09db892e75edf7731e2f535adbb335a3155a005b1cac659162f
+record pair 16 912 967 d5936869f05c5bcaf4c4225e680910dfa824fef1c4cb497c8759b8b9008fe70d
+record pair 17 1071 1883 30a6dbe6e2458d898cb85bd5fd74939a271863cf7553e016905d9be98ddcabf3
+record pair 18 1242 542 ba0a36fec0201c60ab052e843ca848d79c4a4dc56a623b63b7548af45ccf2041
+record pair 19 1425 1329 f2a05f8a2591609bd3dec0c875f1ebb64d3141dd4680fad6a68ea393dae40434
+record pair 20 1620 86 07028d6ed8323ae52573589f04bf51b34a89311118ea2020aadeb93b47bb5d9d
+record pair 21 1827 554 0e6eedd1e9d1f84fba1bb6f8d5aef97f126adfa591a45db67c38a42771c8267f
+record pair 22 2046 251 3b094b6bc62886881bd5c1d3020f6ca5e3a1a246776731f5d855edb79fe76606
+record pair 23 2277 1300 84420ba2a19ab55203dce3bdc25004ba26984cbc8707c1b6c2147f94c1b1dcc6
+record pair 24 2520 30 fef7bb40507726753232321d75e0e03f475653d8e9f37309acc25994ddc4bbd5
+record pair 25 2775 3391 cdad8c58394df39dea50d6d7db22ae53863142b8aa0b4bb2f92620ab4147f196
+record pair 26 3042 265 a14f69c27dcde862d1b4560d3ead908d4884298bf204228d8f30a34bf383bd54
+record pair 27 3321 54 873d67105472aa0b7fc35ef440629f30a532309ad127b7a618facc975c12247c
+REJECT ('pair', 'stream', b'rank ', 'omission') rank stream differs from producer journal
+REJECT ('pair', 'stream', b'rank ', 'duplication') rank stream differs from producer journal
+REJECT ('pair', 'stream', b'rank ', 'same count') rank stream differs from producer journal
+REJECT ('pair', 'stream', b'rank ', 'truncated') rank stream differs from producer journal
+REJECT ('pair', 'stream', b'rank ', 'silent') rank stream differs from producer journal
+REJECT ('pair', 'ledger', b'box ', 'omission') ('gap in outer domain', 'pair', 23, (13, 8, 4), [13, 8, 5])
+REJECT ('pair', 'ledger', b'box ', 'duplication') ('gap in outer domain', 'pair', 23, (13, 8, 5), [13, 8, 4])
+REJECT ('pair', 'ledger', b'box ', 'same count') ('order', 23, 27)
+REJECT ('pair', 'ledger', b'box ', 'truncated') incomplete journal
+REJECT ('pair', 'ledger', b'box ', 'silent') incomplete journal
+REJECT ('pair', 'ledger', b'row ', 'omission') rank stream differs from producer journal
+REJECT ('pair', 'ledger', b'row ', 'duplication') rank stream differs from producer journal
+REJECT ('pair', 'ledger', b'row ', 'same count') ('order', 19, 27)
+REJECT ('pair', 'ledger', b'row ', 'truncated') incomplete journal
+REJECT ('pair', 'ledger', b'row ', 'silent') incomplete journal
+PASS link 97cd22c3ceb6f759db7791162bdd37a6e3628e2a283044005bcc0d8848832451 dd3e820e9550fd232f77fa6849c2e413e48d224e849446e71d4323b1bb870365 boxes 93478 ranks 356
+record link 13 637 16 f5d3c37a1edc31661f0197118255613ac771b75482e03eccfcf6039fe6d0fecf
+record link 14 840 13 964a8dc66a763e34f0b019af18e3aaae6c75b0589201da16b6a443bbc5a2f334
+record link 15 1080 12 a572469929f6541de5881667dc170ad885ac42be0f2b01874db34aa85e2932c1
+record link 16 1360 14 94571f34ecba6a0c75ea166945341dfe342b49c8bb2a84f6892e631efda51542
+record link 17 1683 12 d887c1eed74260797d0fbabf6f6dcd432438a09647ac9d0cfa32c105e43f2f41
+record link 18 2052 2 a45d11f1e5bf38d3e9ed24bbb928e613df42d1a26112479188914d0a2a0de2d6
+record link 19 2470 4 8fc8814e11775c35bb4f8c7d33de12c3445806831818dbbe9f5910b72628ed20
+record link 20 5880 67 e493629f8a1d47d2ec42845e131e035555e47937e66d5784c2ceef9f8f538481
+record link 21 6930 65 63da4bbf2a4b774d0d7e5313a66c67f25458fc4634edfeddc35642283018741d
+record link 22 8096 56 84bea12660fabee5e2c2026c367c46bfccae9c5e23581b35a7fd1fabbbc084db
+record link 23 9384 42 85945952810d66d8d2c018fb332f44817601718a392b8bbca72fc36833a8e583
+record link 24 10800 14 5bfaba5fe1fdb23f88b6833766bf7db0d87bc40145681470ef7f6a899068469d
+record link 25 12350 27 c8f3d37fb9ced9230e5c93874a5619b8743d14a1e695019c45407358dbb3362f
+record link 26 14040 9 08a163ea67ea8b144f828b62228c0500d29f2503230a3e4dce5fe6f6485ec1e4
+record link 27 15876 3 a32f9cec61b497ace05644966dd1256f5d71cf44a3549a2f805f5b7d2575c85a
+REJECT ('link', 'stream', b'rank ', 'omission') rank stream differs from producer journal
+REJECT ('link', 'stream', b'rank ', 'duplication') rank stream differs from producer journal
+REJECT ('link', 'stream', b'rank ', 'same count') rank stream differs from producer journal
+REJECT ('link', 'stream', b'rank ', 'truncated') rank stream differs from producer journal
+REJECT ('link', 'stream', b'rank ', 'silent') rank stream differs from producer journal
+REJECT ('link', 'ledger', b'box ', 'omission') ('gap in outer domain', 'link', 24, (0, 7, 1, 3), [0, 7, 1, 4])
+REJECT ('link', 'ledger', b'box ', 'duplication') ('gap in outer domain', 'link', 24, (0, 7, 1, 4), [0, 7, 1, 3])
+REJECT ('link', 'ledger', b'box ', 'same count') ('order', 24, 27)
+REJECT ('link', 'ledger', b'box ', 'truncated') incomplete journal
+REJECT ('link', 'ledger', b'box ', 'silent') incomplete journal
+REJECT ('link', 'ledger', b'row ', 'omission') rank stream differs from producer journal
+REJECT ('link', 'ledger', b'row ', 'duplication') rank stream differs from producer journal
+REJECT ('link', 'ledger', b'row ', 'same count') ('order', 21, 27)
+REJECT ('link', 'ledger', b'row ', 'truncated') incomplete journal
+REJECT ('link', 'ledger', b'row ', 'silent') incomplete journal
+PASS actual positive and adversarial worker checks

@@ -1,0 +1,22 @@
+name = "erdos272"
+version = "1.0.0"
+defaultTargets = ["Solution", "Explora"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+# Every module of both directories is a build target, not only those reached from a root.
+[[lean_lib]]
+name = "Solution"
+globs = ["Solution.+"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "Explora"
+globs = ["Explora.+"]
+moreLeanArgs = ["-DwarningAsError=true"]

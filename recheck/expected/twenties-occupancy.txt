@@ -1,0 +1,17 @@
+$ twenties/occupancy.cpp 20 <checker/check/five/rows20.xz
+n=20 least size 4: D=1050, 3162 candidate rows, floor of Phi at most 425, 2124 inequalities checked
+$ twenties/occupancy.cpp 21 <checker/check/five/rows21.xz
+n=21 least size 4: D=1230, 3798 candidate rows, floor of Phi at most 476, 2317 inequalities checked
+$ twenties/occupancy.cpp 22 <checker/check/five/rows22.xz
+n=22 least size 4: D=1430, 4491 candidate rows, floor of Phi at most 519, 2627 inequalities checked
+$ twenties/occupancy.cpp 23 <checker/check/five/rows23.xz
+n=23 least size 4: D=1650, 5280 candidate rows, floor of Phi at most 563, 4344 inequalities checked
+$ twenties/occupancy.cpp 24 <checker/check/five/rows24.xz
+n=24 least size 4: D=1892, 9075 candidate rows, floor of Phi at most 1480, 3379 inequalities checked
+$ twenties/occupancy.cpp 25 <checker/check/five/rows25.xz
+n=25 least size 4: D=2156, 10485 candidate rows, floor of Phi at most 1610, 4074 inequalities checked
+$ twenties/occupancy.cpp 26 <checker/check/five/rows26.xz
+n=26 least size 4: D=2444, 11963 candidate rows, floor of Phi at most 1738, 4964 inequalities checked
+n=26 least size 5: D=2444, 11719 candidate rows, floor of Phi at most 1560, 4523 inequalities checked
+$ twenties/occupancy.cpp 27 <checker/check/five/rows27.xz
+n=27 least size 5: D=2756, 13311 candidate rows, floor of Phi at most 1764, 4738 inequalities checked

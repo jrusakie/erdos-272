@@ -1,0 +1,33 @@
+ok P27 exit 0 9s
+ok P26 exit 0 6s
+ok L27 exit 0 235s
+ok L26 exit 0 240s
+ok P25 exit 0 5s
+ok P24 exit 0 3s
+ok L23 exit 0 179s
+ok P23 exit 0 3s
+ok L22 exit 0 112s
+ok P22 exit 0 2s
+ok L24 exit 0 327s
+ok P21 exit 0 1s
+ok L21 exit 0 47s
+ok P20 exit 0 1s
+ok L19 exit 0 28s
+ok P19 exit 0 1s
+ok L18 exit 0 6s
+ok P18 exit 0 1s
+ok L20 exit 0 55s
+ok P17 exit 0 0s
+ok L17 exit 0 4s
+ok P16 exit 0 0s
+ok L16 exit 0 3s
+ok P15 exit 0 0s
+ok L15 exit 0 2s
+ok P14 exit 0 0s
+ok L14 exit 0 2s
+ok P13 exit 0 0s
+ok L13 exit 0 1s
+ok L25 exit 0 1098s
+30 runs, 0 failures, wall 1113s
+SHORT PASS the same positions, questions and answers, byte for byte
+STEP short passed in 1116 s

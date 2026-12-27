@@ -1,0 +1,55 @@
+\section{Reading and recomputation}\label{sec:recheck}
+
+A replay runs O'Keefe's programs. It cannot tell whether a program tests what the text says. For this purpose the text and the source code used for $21\le n\le299$ were divided into blocks. For each block an AI reader was asked to look for a false
+statement, a missing case or a program that proves less than the text claims. Where possible the reader wrote a program from the text and compared the results. The programs are in \sid{recheck}, with the commands in \sid{recheck/README.md}.
+
+\emph{No error that affects $21\le n\le299$ was found.} All sections named in Table~\ref{tab:recheck} were read completely. The table says what this statement rests on. A program of the second column that agrees with O'Keefe's makes a common error less likely. Where the third column
+applies, the evidence is the replay and the reading.
+
+{\small
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.125\linewidth}>{\raggedright\arraybackslash}p{0.50\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}@{}}
+\caption{Recomputation with programs written from the text. Sections are those of~\cite{okeefe}.}\label{tab:recheck}\\
+\toprule
+Section & Recomputed, with the same result & Only read\\
+\midrule
+\endfirsthead
+\toprule
+Section & Recomputed, with the same result & Only read\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+2--8.4, common tools & all bounds of Sections 8.1--8.4 for $46{,}101$ arguments, about $1{,}550$ of them with $n\ge80$; samples of the grid corrections (Section 4) and block bounds (Section 5) for $n\le299$; the lemma \emph{Two charges} for all rows of $5$ to $8$ sites in windows of $14$ to $16$ sites; no counterexample to Sections 8.1--8.3 among about $2.5\cdot10^8$ families & the sum of several excesses in Section 8.4: only its value was recomputed\\
+9, bridge & all thresholds, $15$--$299$. For $15$--$151$ also the counts of the log: $219$ tests, $510$ ranges, $22{,}977$ pivots & ---\\
+11, star & the whole finite part, $32$--$239$: $63{,}213$ groups, greatest value $84/100$ at $n=42$ & $n\ge240$ (proof by formula)\\
+14, type U & Section 14.4 for $28$--$299$, identical in all $30$ orders with a log; Section 14.5 for $28$--$299$ and Section 14.6 for $28$--$51$, all positions, with the totals of the log; one shared pair in Section 14.2 for $13$--$27$; two common sites for $13$--$27$ in another way (Section~\ref{sec:short}) & in Section 14.5 from $n=80$ the derivation of the closed inequality for two least sizes $\ge9$; several pairs with only unit omitters\\
+15--18, orders 20--27 & all certificates \sid{supports}, \sid{price}, \sid{double21}--\sid{23} and \sid{five/rows20}--\sid{27}; the lemma on three triples, $68{,}902{,}984$ placements; the $415$ colourings of the step \emph{Common labels} & about $21{,}000$ other graph questions of \sid{cover.py}\\
+17, orders 28--79 & the certificates for the bounds on six-element rows (\sid{rows28}--\sid{38} and \sid{49}) and the $68$ certificates for five-element rows at $n=28$; the finite data of the lemma on $36$ sites; the case $m=5$, $r=s=7$ for $50$--$79$ & the distinguished and retained cases for $34$--$79$; the certificates \sid{prices29}--\sid{33}\\
+19, type T & no common site: $28$--$73$, all placements, with the counts of the log; one common site: $44$--$299$, each order alone; two common sites: every threshold for $52$ and $54$--$299$, and first threshold $4$ also for $36$--$71$ & one common site at $28$--$43$; two common sites with first threshold $\ge5$ at $28$--$51$ and $53$, and $4$ at $28$--$35$\\
+20, orders 37--79 & the catalogues (Section~\ref{sec:catalogues}); the function $U_d$; eight sums of debits; the margins $1532$, $8235$ and $950$ of the proposition on prefixes for $50$--$79$ & the programs \sid{coverage}, \sid{narrow} and \sid{area}\\
+21, orders 28--79 & the list of remaining cases at $n=28$, $50$ and $79$, the same as O'Keefe's (none remains at $79$); all colourings at $n=50$ & the other orders\\
+22, from 80 & all certificates for $80$--$299$: $302{,}919$ combinations, $175$ pivots, $21$ functions; Section 8.5 & four functions from Section 8 (keys 4, 19, 20, 21)\\
+\end{longtable}}
+
+Not all of these programs were written before O'Keefe's were opened. In Section 19 the programs for one common site and for all thresholds were written afterwards. For Sections 14.2, 14.4, 17, 20 and 21 the order was not recorded. The \sid{README.md} of each folder says what is known. All share his lemmas: they test the numerical consequences and not the proofs.
+
+Some margins are zero or one unit: Section 14.4 at $28$--$33$, Sections 14.5 and 14.6 at $28$ and $29$, the final inequality of Section 18 at $20$--$23$, the certificates \sid{double21}--\sid{23}. There every unit of the count matters. All of these were recomputed.
+
+\subsection{Catalogues}\label{sec:catalogues}
+The $26$ catalogues of exceptional rows, which are point (a) of Section~\ref{sec:replay}, were computed by two further programs. The first one, \sid{protocol/catalogue.cpp}, supplies the receipts. The second one, \sid{recheck/catalogues}, was written from the definition in the text
+without access to the first. All $26$ lists agree in length and in SHA-256 value. So O'Keefe's program and two others give the same rows. The second program also recomputed the fourteen tables of positions that the checker uses at $20$--$27$. They agree too.
+
+\subsection{Is every position on the list?}\label{sec:positions}
+Theorem~\ref{thm:tree} shows that the eighteen statements suffice. It remains to see that the stages of the checker visit every position of these statements. The program \sid{coverage/positions.py} imports the loops of the checker and compares them with the ranges in the Lean file.
+For type L at $28$--$79$ all $12{,}904$ quadruples $(n,m,r,s)$ below the threshold are covered. As a test one rule at one order was removed, in all $1{,}112$ ways. In $1{,}109$ cases a gap appears, and the other three are covered twice.
+For the other types the numbers of positions computed from the definitions agree with the log, for example $1{,}649{,}294{,}702$ boxes for type U with $\card{H_3}=2$. The file \sid{COVERAGE.md} gives the argument in one page and says which ranges were entered by hand.
+
+\subsection{Remarks on the text of the article}
+The readers noted the following small points in~\cite{okeefe}. None affects a result.
+\begin{enumerate}[label=(\arabic*),nosep]
+\item In Section 8.1, distribution of the cuts, the step ``we have $X'>d$'' uses $Y\ge d$. This holds: $d\le(n-1)/(K-1)\le(n+1)/2$, so $Y<d$ would give $q\le XY\le d(n+1-d)$, contrary to $h<n$.
+\item The values in the table of Section 7 are not monotone in the size of the row. For example the third column has $700$ at size $29$ and $698$ at size $30$. Where only a lower bound for the size is known, the least value over all larger sizes is needed. The programs take it.
+\item In Section 14.6 the comparison for several pairs assumes that a nonunit progression avoiding the common end is possible. The condition is stated earlier in the section and the program applies it. Without it $965$ positions would remain at $n=28$.
+\item The program \sid{twenties/cover.py} tests the paragraphs \emph{Two extensions} and \emph{Common labels}. The lemma on a common pair next to them is proved by hand.
+\end{enumerate}

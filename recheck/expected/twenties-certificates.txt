@@ -1,0 +1,35 @@
+$ twenties/certificates.cpp 20 price <checker/check/twenties/data/price20-0.xz
+n=20 level=0 supports=20 least=-2447 claimed=-2447
+n=20 price: 23376 candidate rows, 13 records, 10180 inequalities checked
+$ twenties/certificates.cpp 21 price <checker/check/twenties/data/price21-0.xz
+n=21 level=0 supports=21 least=-2774 claimed=-2774
+n=21 price: 29881 candidate rows, 11 records, 11694 inequalities checked
+$ twenties/certificates.cpp 22 price <checker/check/twenties/data/price22-0.xz
+n=22 level=0 supports=22 least=-3149 claimed=-3149
+n=22 price: 37761 candidate rows, 11 records, 13258 inequalities checked
+$ twenties/certificates.cpp 21 supports <checker/check/twenties/data/supports21-0.xz
+n=21 level=2 supports=210 least=519 claimed=519
+n=21 level=3 supports=100 least=370 claimed=370
+n=21 supports: 27537 candidate rows, 165 records, 197409 inequalities checked
+$ twenties/certificates.cpp 22 supports <checker/check/twenties/data/supports22-0.xz
+n=22 level=2 supports=231 least=528 claimed=528
+n=22 level=3 supports=110 least=455 claimed=455
+n=22 supports: 35051 candidate rows, 182 records, 285235 inequalities checked
+$ twenties/certificates.cpp 23 supports <checker/check/twenties/data/supports23-0.xz
+n=23 level=1 supports=23 least=240 claimed=240
+n=23 level=2 supports=253 least=537 claimed=537
+n=23 level=3 supports=121 least=562 claimed=562
+n=23 level=5 supports=1 least=181 claimed=181
+n=23 supports: 44117 candidate rows, 361 records, 588278 inequalities checked
+$ twenties/certificates.cpp 24 supports <checker/check/twenties/data/supports24-0.xz
+n=24 level=1 supports=24 least=166 claimed=166
+n=24 supports: 54965 candidate rows, 39 records, 47840 inequalities checked
+$ twenties/certificates.cpp 25 supports <checker/check/twenties/data/supports25-0.xz
+n=25 level=1 supports=25 least=12 claimed=12
+n=25 supports: 67881 candidate rows, 37 records, 58126 inequalities checked
+$ twenties/certificates.cpp 26 supports <checker/check/twenties/data/supports26-0.xz
+n=26 level=1 supports=26 least=17 claimed=17
+n=26 supports: 83109 candidate rows, 52 records, 105678 inequalities checked
+$ twenties/certificates.cpp 27 supports <checker/check/twenties/data/supports27-0.xz
+n=27 level=1 supports=27 least=30 claimed=30
+n=27 supports: 100951 candidate rows, 56 records, 115669 inequalities checked

@@ -1,0 +1,8 @@
+$ large/weights.py 100000
+6715 rows, 37324 reductions, least weight 2, 0 failures
+86045 rows, 2239538 reductions, least weight 2, 0 failures
+core 5: 41805 rows, 0 outside the list
+core 6: 60249 rows, 0 outside the list
+core 7: 82054 rows, 0 outside the list
+core 8: 107220 rows, 0 outside the list
+core 9: 135747 rows, 0 outside the list

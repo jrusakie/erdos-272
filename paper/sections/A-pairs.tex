@@ -1,0 +1,76 @@
+\section{The case of a pair in every triple}\label{app:pairs}
+
+This appendix proves part~\ref{it:P} of Theorem~\ref{thm:short}. Appendix~\ref{app:links} proves the other two parts. Both use the following lemmas of~\cite{okeefe}. The last column gives the Lean declarations of this package that
+prove them without hypotheses.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{0.24\linewidth}@{}}
+\toprule
+Name & Content & Lean\\
+\midrule
+Sparse, 4.3 & Crooked rows that contain a fixed AP $A$ with at least two sites are at most as many as the sites outside $A$ which they use (Wu~\cite{wu}). & \sid{Wu.sparse}\\
+Support, 4.5 & If moreover ordinary rows through the pair $\{x,y\}$ are present and their union has $v$ sites outside the interval $[x,y]$, the number of crooked rows drops by $v$. & \sid{Reja.soporte}\\
+Double, 6.1 & Rows through $0$. A crooked row with at least four sites has two deficient pairs, unless it is a dilate of $\{0,1,2,4\}$, $\{0,1,2,3,4,6\}$ or $\{-2,0,1,2\}$. & \sid{Plano.doble}\\
+Rates, 6.2 & For $5\le k\le9$ an explicit weight on pairs gives each crooked row with at least $k$ sites total deficient weight at least $\max(3,k-3)$. & \sid{Plano.tasas}\\
+Enclosure, 6.3 & An ordinary row that avoids the common site makes deficient pairs around it cost an absent interval. & \sid{Plano.encierro}\\
+\bottomrule
+\end{tabularx}
+\end{center}
+For rows through $0$ the pair $\{u,v\}$ is \emph{deficient} in $R$ if $u,v\in R$ and $\hull{\{0,u,v\}}\not\subseteq R$. By Lemma~\ref{lem:private} a deficient pair belongs to only one row.
+
+\subsection{Positions}
+Let $N=n-1$, let the board be $\{0,\dots,N\}$, and let the pair be $\{x,y\}$ with $y=x+g$. Every other row meets it. There are rows that contain only $x$ and rows that contain only $y$, because no site is common to all rows. Let $a$ and $b$ be their least sizes. They are at least $4$, since all triples contain both
+sites. Reflect so that $a\le b$. Any two rows meet, so their convex hulls have a common integer, which lies in $[x,y]$. Call it the pivot $x+w$. So
+\[
+ 0\le x<y\le N,\qquad 0\le w\le g,\qquad 4\le a\le b\le N ,
+\]
+which gives $\bigl(\binom{n+1}3+\binom n2\bigr)\binom{n-3}2$ cases. All are treated.
+
+Remove the pair. Let $f,h,t$ be the numbers of ordinary rows that contain only $x$, only $y$, both. Let $U$ be an upper bound for the number of genuine rows of step at least two. For each step all of them lie in one residue class, because any two meet. So we take the largest count in a residue class and add over
+the steps. Let $C_x,C_y,C_0$ be the numbers of crooked rows of the three kinds.
+
+\subsection{Bounds for crooked rows}
+\emph{Both sites.} If $t>0$ let
+\[
+ s_t=\pos{g-1-2I(g)}+\min\{i+j:(1+i)(1+j)\ge t,\ 0\le i\le x,\ 0\le j\le N-y\},
+\]
+where $I(g)$ is the number of unordered pairs of divisors of $g$ of which neither divides the other. Put $s_0=0$. Then $1+C_0\le N-s_t$ by \emph{sparse} and \emph{support}. The product counts the intervals between the ends of the union.
+
+\emph{Only $x$, contacts.} All such rows meet a shortest row that contains only $y$. It has $b$ sites, of which $y$ is not available. Assign each row to the first of the $b-1$ sites that it contains. By \emph{sparse} the $i$th list, $i=0,1,\dots$, has at most $n-3-i$ rows. With ordinary rows present, \emph{support} saves at least $c_{b-1}(f)$ altogether, where
+$c_j(f)$ is the least $v\ge0$ with $\floor{(v+2)^2/4}+j-1\ge f$. Hence $C_x\le V(b)-c_{b-1}(f)$ with $V(b)=(b-1)(n-3)-\binom{b-1}2$.
+
+\emph{Only $x$, deficient pairs.} Let $D$ be the set of pairs of sites different from $x$ and $y$ that form a crooked triple with $x$, let $Z=\binom{n-2}2$, and let $\beta_x=\floor{x/4}+\floor{(N-x)/4}+2\floor{\min(x,N-x)/2}$. Then
+\begin{itemize}[nosep]
+\item $2C_x\le\card D+\beta_x$ by \emph{double};
+\item $d_jC_x\le$ the total weight of $D$ for the weights of \emph{rates} at each $j$ with $5\le j\le\min(a,9)$, where $d_j=\max(3,j-3)$, and for $j=4$ with $d_4=2$ and extra weight one on the dilates of the pairs $(1,4)$, $(1,6)$, $(-1,2)$;
+\item $2(C_x+h)\le Z+\beta_x+2Q-q$ by \emph{enclosure}, where $Q$ is the largest possible value of $h$ and $q$ the number of possible intervals that contain $y$, not $x$, and end inside $[x+1,N]$ strictly on both sides.
+\end{itemize}
+
+\emph{Only $x$, with ordinary rows.} If $f+t>0$, run through all possible unions $[x+l,x+r]$ of the ordinary rows through $x$. A pair of sites $u<v$ inside the union (relative to $x$) can only be deficient if $u<0\le w<v$, since otherwise one of the two extreme intervals contains the triple and its hull. If it is
+deficient, all intervals that contain both $u$ and $v$ are absent, and in particular $[u,v]$. The number of absent intervals is the number of possible ones minus $f$ or $t$. So at most that many inner pairs can be deficient, and a pair for which too many intervals would be absent cannot. The program adds the weights of the outer pairs and the
+largest admissible weights of inner pairs, and takes the maximum over all unions.
+
+The bounds for $C_y$ are the reflected ones.
+
+\subsection{What remains}
+Let $X$ and $Y$ be the resulting integer bounds for $C_x$ and $C_y$ at given $f,h,t$. A strict family has at least $B=B(n)$ rows after removal of the pair. So
+\[
+ f+h+t+U+X+Y+(N-1-s_t)\ge B
+\]
+must hold, and at least $A=\max(f+h+t,\;B-(N-1-s_t)-X-Y)$ rows are genuine. For each position $(x,g,w)$ the program takes the least values of
+\[
+ f+h+t,\qquad A-(f+h+t),\qquad A
+\]
+over all $a,b,f,h,t$ for which the inequality holds. They are lower bounds for the numbers of ordinary rows, of other genuine rows, and of all genuine rows. At $n=13$ the values with $f+h+t\ge13$ are kept apart from the others. If the inequality never holds, the position is impossible. The loops stop early only where every
+omitted value would give smaller bounds.
+
+\subsection{Colouring}\label{sec:colour}
+The candidates are the sets $R$ with at least three sites whose hull contains the pivot, which contain $x$ or $y$, and which contain both if $\card R=3$. For a set $S$ of candidates that are APs and for lower bounds $(p,g,t)$ say that $S$ is \emph{sufficient} if, for each step, one takes the largest number of members of $S$ in one residue class, and these numbers give at least $p$ for
+step one, at least $g$ in total for the other steps, and at least $t$ altogether. In a legal family with the required numbers of genuine rows, the genuine rows that meet a given member $R$ in an AP include all genuine rows of the family. So this set is sufficient for every $R$ in the family, and for the common set of any two members.
+
+Hence two candidates can be given the same colour if their intersection is empty or crooked, or if the genuine candidates that meet both of them in an AP are not sufficient. A legal family with the required numbers contains at most one candidate of each colour. The program enumerates the candidates by prefixes, dropping a prefix only when size, pivot, or
+sufficiency already fail for all its continuations. It then colours the remaining candidates and checks that the number of colours is less than the number of rows required. The subsets below each dropped prefix are counted, and the counts must add up to $2^n$.
+
+If the test fails in this form, it is repeated for each of the six residue patterns modulo $2$ and $3$. All genuine rows of even step lie in one class modulo~$2$ and all genuine rows whose step is divisible by~$3$ in one class modulo~$3$. All six repetitions must then succeed.
+
+For part~\ref{it:P} all questions are answered in the first form (Table~\ref{tab:short}). This proves part~\ref{it:P}.\qed

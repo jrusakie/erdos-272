@@ -1,0 +1,12 @@
+$ pairs/compare.py positions pairs/positions.cpp 13 22
+order 13 placements 442 cases 19890 survivors 857 groups 64 | stored placements 442 groups 64 different 0
+order 14 placements 546 cases 30030 survivors 832 groups 54 | stored placements 546 groups 54 different 0
+order 15 placements 665 cases 43890 survivors 1186 groups 56 | stored placements 665 groups 56 different 0
+order 16 placements 800 cases 62400 survivors 1027 groups 52 | stored placements 800 groups 52 different 0
+order 17 placements 952 cases 86632 survivors 2291 groups 55 | stored placements 952 groups 55 different 0
+order 18 placements 1122 cases 117810 survivors 745 groups 40 | stored placements 1122 groups 40 different 0
+order 19 placements 1311 cases 157320 survivors 2386 groups 58 | stored placements 1311 groups 58 different 0
+order 20 placements 1520 cases 206720 survivors 637 groups 22 | stored placements 1520 groups 22 different 0
+order 21 placements 1750 cases 267750 survivors 1380 groups 28 | stored placements 1750 groups 28 different 0
+order 22 placements 2002 cases 342342 survivors 785 groups 22 | stored placements 2002 groups 22 different 0
+different 0

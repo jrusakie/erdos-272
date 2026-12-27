@@ -1,0 +1,5 @@
+board 17 rootcases 86632 coarse 12015 tables 223776 inner 32949 survivors 2291 cpu 0.146121
+cover P 17 952 55 55
+accepted {'P': 55} failed attempts 0
+17 55 95273 5981 109 32
+finished P 17 0.7

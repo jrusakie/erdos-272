@@ -1,0 +1,10 @@
+$ bash checks/statement/cross.sh "$FC_LEAN_PATH" "$OUR_LEAN_PATH"
+# 27 December 2026, Lean 4.36.0
+# statement/upstream: Formal Conjectures at commit 5f2098d5aa4410777edbbc2d49b5b8671eec7835
+# compiled library: Formal Conjectures at commit e67fd72ee1f47cc0f1056536be90f642ba124d55, an ancestor of it.
+#   272.lean is the same in both commits. AP/Basic.lean gained two theorems that are not used here.
+#   The newer AP/Basic.lean is compiled too, and its two definitions are compared as well.
+237898cbddbe8abb433294f78b1268466d1684a62b33e3888f43b6a3ffab61e2  definitions
+7135d84585b062baa853e678fff7b3b90cb4c39f00d247f5541d32297024aa13  statement
+PASS the four definitions and the statement agree as elaborated terms
+exit 0

@@ -1,0 +1,3 @@
+$ links/compare.py colours links/colour.cpp 27 0 40
+31 questions, 31 excluded, 0 with residue patterns, 31 with the stored counts
+different 0

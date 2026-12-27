@@ -1,0 +1,42 @@
+\section{Orders 13 to 27: two steps by another computation}\label{sec:short}
+
+At orders $13$--$27$ two steps of~\cite{okeefe} depend on the lists in (b) of Section~\ref{sec:replay}. We prove both by a different computation. It shares with O'Keefe's the elementary lemmas named below, but none of his
+programs, no list of positions and no grouping of cases. So for these steps the completeness of his lists is not needed.
+
+\begin{theorem}\label{thm:short}
+Let $13\le n\le27$. No strict family satisfies one of the following.
+\begin{enumerate}[label=(\arabic*),nosep]
+\item\label{it:P} One row is a pair $\{x,y\}$, it is the only row with two elements, and every row with three elements contains it.
+\item\label{it:L2} One row is a pair $\{h,x\}$, it is the only row with two elements, every row with three elements contains $h$, one of them does not contain $x$, and every other pair that meets $\{h,x\}$ in one site has at least two omitters.
+\item\label{it:L0} $n\ge20$, $m=3$, every pair has at least two omitters, there are at least five rows with three elements, their intersection is a single site $h$ and, if $n\le23$, two of them share two sites.
+\end{enumerate}
+\end{theorem}
+
+Part~\ref{it:P} is the case $\card{H_3}=2$ of type U in Section~\ref{sec:cases-short}, part~\ref{it:L2} is the case $\card{H_3}=1$ of type U, and part~\ref{it:L0} is the step \emph{links} of type T. In~\cite{okeefe} they are the last part of
+Section~14 and Lemmas~19.6 and~19.7.
+
+\subsection{Method}
+The proof has two parts, for~\ref{it:P} in Appendix~\ref{app:pairs} and for \ref{it:L2}, \ref{it:L0} in Appendix~\ref{app:links}.
+
+\emph{Positions.} The parameters of a supposed family are the places of the distinguished sites, a site common to the convex hulls of all rows, and the least size of certain omitters. They range over a finite set, which is run through completely. Counting inequalities then give lower bounds for the number of ordinary rows, of genuine rows of larger step, and of all
+genuine rows. If the inequalities contradict each other, the position is excluded.
+
+\emph{Colouring.} For each remaining position a program lists all rows that are still possible and distributes them into classes such that no legal family with the required numbers of genuine rows contains two members of one class. If there are fewer classes than rows needed, the position is
+excluded. The rows are enumerated along a tree of prefixes. Each branch that is left is accounted for by the number of subsets below it, and these numbers must add up to $2^n$. So a tree that was cut short is not accepted.
+
+Table~\ref{tab:short} gives the size of the computation. The evidence in \sid{short/evidence} contains every position and every question with its answer. The program \sid{short/verify_geometry.py} reads all of it again without calling the solvers, runs through the positions with its own loops, and compares the total with a fixed SHA-256 value.
+
+\begin{table}[ht]
+\caption{Positions and colouring questions for Theorem~\ref{thm:short}. ``Left'' counts the positions that survive the inequalities, ``asked'' the accepted colouring questions, ``vertices'' the size of the largest graph. ``Margin'' is the least difference between the number of rows needed and the number of classes. It must be at least~$1$.}\label{tab:short}
+\centering\small
+\ShortTable
+\end{table}
+
+\subsection{Two errors in earlier versions of this computation}\label{sec:errors}
+The present version corrects two errors of our own. Both were found when programs written from the text by a second reader were compared with the first ones, and both had made the first computation exclude positions without justification. We report them because they show what kind of
+error to look for.
+\begin{enumerate}[label=(\arabic*),nosep]
+\item A bound for the number of edges of a graph was treated as a bound for the sum of its degrees and divided by two once more.
+\item In a list of possible neighbours the condition that the triple $\{h,v,j\}$ reaches the site $h+w$ had been written $\max(v,j)\ge h+w$. For $w=0$ the site $h$ itself satisfies it, and the correct condition is $\max(h,v,j)\ge h+w$.
+\end{enumerate}
+After the corrections more positions survive the first part. All of them are excluded by the second part. The evidence of the package was computed from the beginning with the corrected program. Neither error concerns O'Keefe's text or programs, and the replay of Section~\ref{sec:replay} does not use this computation.

@@ -1,0 +1,11 @@
+$ links/compare.py positions links/positions.cpp 13 21
+order 13 positions 595 survivors 127 states 131543 | stored positions 595 survivors 127 different 0
+order 14 positions 784 survivors 157 states 244873 | stored positions 784 survivors 157 different 0
+order 15 positions 1017 survivors 199 states 450712 | stored positions 1017 survivors 199 different 0
+order 16 positions 1280 survivors 239 states 805837 | stored positions 1280 survivors 239 different 0
+order 17 positions 1595 survivors 271 states 1335831 | stored positions 1595 survivors 271 different 0
+order 18 positions 1944 survivors 301 states 2112903 | stored positions 1944 survivors 301 different 0
+order 19 positions 2353 survivors 357 states 3502908 | stored positions 2353 survivors 357 different 0
+order 20 positions 5600 survivors 627 states 16077719 | stored positions 5600 survivors 627 different 0
+order 21 positions 6630 survivors 591 states 23855433 | stored positions 6630 survivors 591 different 0
+different 0

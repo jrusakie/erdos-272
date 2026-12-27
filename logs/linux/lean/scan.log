@@ -1,0 +1,7 @@
+ALLOWED Explora/CertBloques.lean elab partial
+ALLOWED Explora/CertFormas38.lean notation
+ALLOWED Explora/CertMeta.lean elab partial
+ALLOWED Explora/CertMeta2.lean elab
+ALLOWED Explora/CertMeta3.lean elab
+ALLOWED Explora/RaizDatos.lean elab partial
+SCAN PASS 726 files, 188121 lines, 10 words excluded everywhere, 22 excluded outside comments with 6 exceptions, 32 planted words found

@@ -1,0 +1,102 @@
+\section{The case of one common site}\label{app:links}
+
+This appendix proves parts~\ref{it:L2} and~\ref{it:L0} of Theorem~\ref{thm:short}. The notation is that of Appendix~\ref{app:pairs}, with $N=n-1$, $B=B(n)$ and board $\{0,\dots,N\}$. Iverson brackets $[\cdot]$ are $1$ or $0$. In part~\ref{it:L2} let $u'=1$, in part~\ref{it:L0} let $u'=0$: the number of rows with two elements.
+
+\subsection{Links and lists}
+Every triple contains $h$. Delete it. The pairs that remain are the \emph{links}, the edges of a graph on the other sites. Let $t$ be their number. An omitter of $h$ meets every triple, so it contains a site of every link. For every site $v\ne h$, except $x$ in part~\ref{it:L2}, at least two rows omit both $h$ and $v$.
+
+Let $A$ be a shortest omitter of $h$ and $s=\card A$. Then $4\le s\le n-3$: if two different rows omit a pair, they do not both have $n-2$ sites. The convex hulls of all rows have a common integer. Reflect so that it is $h+w$ with $w\ge0$, and so that $2h<n$ if $w=0$.
+
+Each omitter of $h$ contains one of $\rho$ pairs, given by the following table. In the third line $z$ is a site with at least two links $zc$, $zd$, and $ab$ is a link without $z$, which exists because $h$ is the only common site of the triples.
+\begin{center}\small
+\begin{tabular}{@{}lllcc@{}}
+\toprule
+Case & & Pairs in this order & $\rho$ & $k$\\
+\midrule
+part \ref{it:L2} & $ab$ a link without $x$ & $xa,\ xb$ & 2 & 3\\
+part \ref{it:L0} & the links contain a cycle of length four & its two diagonals & 2 & 3\\
+part \ref{it:L0} & no such cycle, a site with two links & $za,\ zb,\ cd$ & 3 & 3\\
+part \ref{it:L0} & the links $zc,ab,\dots$ are disjoint ($n\ge24$, $s\ge5$) & $za,\ zb,\ ca,\ cb$ & 4 & 4\\
+\bottomrule
+\end{tabular}
+\end{center}
+Assign each omitter to the first pair that it contains. Then an omitter assigned to a later pair avoids at least $0,1$ sites besides $h$ in the first line, $0,0$ in the second, $0,1,1$ in the third and $0,1,1,2$ in the fourth.
+
+Remove the row with two elements if there is one, and in the fourth case also all triples, of which there are at most $s$. The remaining rows have at least $k$ sites. Put $u=[\rho=2]$, so $u\ge u'$, and $m=B+1-u-(k-3)s$. At least $m$ rows remain. Also at least $n+1-u$ rows omit $h$: the rows through $h$ with at least three sites, together with
+$\{h\}$ and the $n-1$ pairs through $h$, form a legal family with a common site, so there are at most $B-n$ of them.
+
+Let $o$ and $y$ be the numbers of ordinary and of crooked omitters of $h$. Let $f$ and $C$ be the numbers of remaining ordinary and crooked rows through $h$, and let $g$ be the number of all remaining genuine rows of step at least two. Then $W=C+f+g$ satisfies $W+o+y\ge m$.
+
+\subsection{Omitters and degrees}
+Let
+\[
+ b=s-4-[s\ge8]-[s\ge14],\quad D=N-2-b,\quad d_j(r)=\min\{d\ge0:\floor{(d+2)^2/4}+j-1\ge r\}.
+\]
+Every pair lies in at most $D$ crooked omitters. This is the grid bound (Lemma~4.4 of~\cite{okeefe}, \sid{Reja.rejilla} in Lean) with reserve $s-3$. The three-level loss is proved by a short divisor argument in \sid{review/04-grids.md}, and \sid{short/smallgrid.py} confirms it by enumeration. Each additional avoided site lowers the bound by one. If the union of the ordinary rows in a list has $v$ sites outside
+the interval spanned by the pair, \emph{support} lowers it by $v$ instead of $b$, and the list has at most $\floor{(v+2)^2/4}$ ordinary rows. The increments of this function increase, so for a given sum of excesses over $b$ the total is largest when one list has the whole excess. With $K=(\rho-1)\floor{(b+2)^2/4}$,
+\[
+ y\le Y(o)=\rho D-2(\rho-2)-[n<20]-\pos{d_1(o-K)-b}.
+\]
+Both $o+Y(o)$ and $-Y(o)$ are nondecreasing in $o$.
+
+\emph{Degrees.} Let $v\ne h$, and $v\ne x$ in part~\ref{it:L2}. Two rows omit $h$ and $v$. Both meet every triple through $h$ and $v$, so all neighbours of $v$ lie in the intersection of the two rows, an AP that avoids $h$ and $v$. If $j$ is a neighbour, the hull of the triple $\{h,v,j\}$ contains the pivot, so
+\[
+ \max(h,v,j)\ge h+w .
+\]
+The degree of $v$ is at most the largest number of such $j$ in an AP that avoids $h$ and $v$. For $u=1$ replace the smallest of these numbers by $N-1$, which allows for the site~$x$. Then the sorted numbers bound the sorted degrees. Half of their sum, and the sum of the largest $s$ of them, are upper bounds for $t$, the second because $A$ meets every link.
+
+Above order $20$ the second bound is improved. Let $d_0\ge\dots\ge d_{s-1}$ be the $s$ largest numbers. Count the links at the sites of $A$ one site after another, starting with the smallest bound. At the site with index $i$ the links to $s-1-i$ sites of $A$ have already been counted. So $t\le\sum_{i=0}^{s-1}\min(d_i,\,N-s+i)$.
+
+Let $\psi(a,b)$ be the least value of $\sum\binom{j_i}2$ over $a$ nonnegative integers with sum $b$, and $\Psi(a,c)=\max\{b:\psi(a,b)\le c\}$. For $\rho=3$ two sites have at most one common neighbour, so $2t\le\Psi(N,\binom N2)$, and if $i$ links lie inside $A$ then $t\le i+\Psi\bigl(N-s,\binom s2-\psi(s,2i)\bigr)$. Take the largest value over the
+possible~$i$. For $\rho=4$ use $t\le s$.
+
+\emph{Degrees and crooked omitters.} Choose $z$ crooked omitters, $1\le z\le y$, and $j$ sites, of which $a$ have degree at least two. If $r$ of the $z$ omitters avoid a site of degree $d\ge2$, then $r\le N-1-d$. For $r\ge2$ the $d$ neighbours are common to these rows, and \emph{sparse} applies to the AP spanned by them in the intersection. For $r=1$ this omitter and a
+second row omitting the site show $d<N-1$. In part~\ref{it:L2} the site $x$ lies in every omitter. If the $z$ omitters contain $q_1,\dots,q_z$ of the $a$ sites, then $\sum\binom{q_i}2\le D\binom a2$. So the sum of the degrees at the $j$ sites is at most
+\[
+ \max_{0\le a\le j}\Bigl(j-a+a(N-1-z)+\min\bigl\{za,\Psi(z,D\tbinom a2)\bigr\}\Bigr).
+\]
+With $j=s$ this bounds $t$. With $j=N$ it bounds $2t$. Also $t\le\binom N2-\binom{N-s}2$. The minimum over $z\le y$ of all these bounds is called $T(y)$.
+
+\subsection{Genuine rows, contacts and deficient pairs}
+\emph{Genuine rows.} For the step $d$ let $O_d$ be the number of APs of step $d$ with at least $s$ sites that avoid $h$, lie in the residue class of $h$ and have the pivot in their hull, and let $O'_d$ be the largest number in another class. So $o\le O_1$. An AP through $h$ of step $d$ with $i$ sites on the left and $j$ on the right has the extent $(i,j)$. For the union of all rows of this kind the
+extent runs through a finite list. Let $F_d$ and $F^4_d$ be the numbers of possible APs inside the union with at least $k$ and at least four sites. All genuine rows of step $d$ lie in one class, so
+\[
+ g\le G=\sum_{d>1}\max\{O'_d,\,O_d+\max F_d\},\qquad o+y+\sum_{d>1}\max\{O_d,O'_d\}\ge n+1-u .
+\]
+From now on the extent $(\alpha,\beta)$ of the union of the ordinary rows through $h$ is fixed, with $F=F_1$ and $F^4=F^4_1$.
+
+\emph{Contacts.} The $C$ crooked rows through $h$ meet $A$. The $i$th site of $A$, $i=0,1,\dots$, takes at most $n-2-i$ of them, together $V=s(n-2)-\binom s2$. A site of $A$ at distance $r\le\alpha$ on an arm of length $\alpha$ lies in an ordinary row with at least $\alpha+1$ sites, and \emph{support} gives at most $n-1-\alpha+2I(r)$. Sort the $s$ largest of these bounds increasingly and take the
+minimum with $n-2-i$. The sum is $C_*\ge C$. If instead one begins with the nearest sites of $A$ on both sides, all $f$ ordinary rows are in the first two lists. Then \emph{support} saves at least $d_2(f)$, of which one may be lost. So $C\le C(f)=\min\{C_*,V-\pos{d_2(f)-1}\}$.
+
+\emph{Deficient pairs.} Translate $h$ to $0$. A crooked row through $0$ has a deficient pair, and two if it has at least four sites and is not one of the three exceptions of \emph{double}. Let $e$ be the number of possible exceptional deficient pairs. For each scale and direction at most one of $\{0,1,2,4\}$ and
+$\{0,1,2,3,4,6\}$ occurs, with the last site outside the ordinary union, and two for each $d$ with $2d\le\min(h,N-h)$ for the third. Let $D_0$ be the number of pairs that form a crooked triple with $0$ and are not contained in the ordinary union. For $d>1$ let $P_d$ be the number of those among them that lie in the union of the rows of step $d$ through $0$ and have $\gcd=d$. For different $d$ these pairs are different. Put
+\begin{align*}
+ H&=D_0+F+\sum_{d>1}\max\{O'_d,\ \max(F_d+O_d-P_d)\},\\
+ J&=D_0+e+F^4+\sum_{d>1}\max\{2O'_d,\ \max(F_d+F^4_d+2O_d-P_d)\}.
+\end{align*}
+Then
+\[
+ W\le H,\qquad 2W-(4-k)t\le J+f .
+\]
+For the first inequality set aside all pairs inside the ordinary union and the $P_d$ pairs. If such a pair is deficient in some row, it has its ends on both sides of $0$ and its right end beyond the pivot, since otherwise one of the extreme APs of the union contains the triple and its hull. The AP between its ends in the direction of the union is long enough, contains the pivot in its hull
+and is not a row. Different deficient pairs give different absent APs. So the deficient pairs set aside are paid by absent genuine rows, and the others by the $D_0-\sum P_d$ remaining pairs. The second inequality counts two pairs for each crooked row with at least four sites, with the $e$ exceptions, one for each triple, and two units for each absent
+AP with at least four sites and step at least two. In the ordinary union $F^4-f^4$ such APs are absent, where $f^4$ is the number present. Subtracting one unit for each and adding $f+f^4$ gives $F^4+f$.
+
+Above order $20$, if at least $f_0$ ordinary rows through $h$ are present, a deficient pair $\{-\ell,r\}$ with $\{\ell,r\}=\{d,2d\}$ inside the ordinary union makes $(\alpha-\ell+1)(\beta-\max(w,r)+1)$ intervals absent. If this is more than $F-f_0$, the pair is not deficient and its unit in $e$ is deducted.
+
+\subsection{Computation}
+Fix $(n,s,h,w,\rho)$ and the extent $(\alpha,\beta)$. For $o$ from $O_1$ down to $0$ and $y$ from $Y(o)$ down to the least value allowed by the number of omitters, put $z=m-o-y$, and one more if $n>20$, $u=1$ and $y=Y(o)$. This is allowed: in part~\ref{it:L2} the second list avoids one more site, so $y=Y(o)$ does not occur, and in part~\ref{it:L0} with $u=1$ the number
+$m$ is one less than the number of rows that remain. So $z\le W$. If $z>H$ the values are impossible. Otherwise
+\[
+ f\ge f_0=\max\{0,\;z-G-C_*,\;2z-J-(4-k)T(y)\},
+\]
+and $f_0$ is increased to the least value with $f_0+C(f_0)+G\ge z$. If it exceeds $F$ the values are impossible. The three lower bounds for the numbers of ordinary rows, of genuine rows of larger step and of all genuine rows are
+\[
+ o+f_0,\qquad \pos{z-F-C(F)},\qquad \max\{o+f_0,\;z+o-C(f_0)\},
+\]
+because $f+C(f)$ is nondecreasing and $C(f)$ nonincreasing. For each position the least value of each is taken over all extents, $o$ and $y$ that remain.
+
+The colouring is that of Section~\ref{sec:colour}. The candidates are all sets with at least $k$ sites whose hull contains the pivot and which contain $h$ if they have fewer than $s$ sites. The number of colours must be less than $m$. If this does not succeed, the program colours only the candidates that omit $h$ and compares with $n+1-u$, or, for $n<20$, repeats the
+first test for each possible site $x$ with the additional condition that every row meets $\{h,x\}$. All these tests have to succeed.
+
+If two questions have the same board, pivot, $k$ and required sites, and one of them has smaller or equal $s$, lower bounds and threshold, then its answer settles the other one. The program asks only the questions that are not settled in this way. Table~\ref{tab:short} gives their number. All are answered. This proves parts~\ref{it:L2} and~\ref{it:L0}.\qed

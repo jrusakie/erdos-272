@@ -1,0 +1,4 @@
+local run from a new copy of the package, no commit
+system Darwin 27.2.0 arm64, processors 15, memory 24 GiB, other work running
+UTC 2026-12-27T04:19:12Z
+GitHub cache: not used

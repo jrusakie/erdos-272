@@ -1,0 +1,212 @@
+ok    positions 106-299: 0 open at 194 orders
+ok    positions 81-105: 0 open at 25 orders
+ok    positions 75-80: 0 open at 6 orders
+ok    positions 69-74: 0 open at 6 orders
+ok    positions 63-68: 0 open at 6 orders
+ok    positions 58-62: 0 open at 5 orders
+ok    positions 56-57: 0 open at 2 orders
+ok    positions 54-54: 0 open at 1 orders
+ok    control: 106 with the target lowered by 27: 0 open positions
+ok    control: 106 with the target lowered by 28: 3 open positions
+ok    control: 299 with the target lowered by 3760: 0 open positions
+ok    control: 299 with the target lowered by 3761: 3 open positions
+ok    control: paircase 36 101 18 18 0 330: PASS n=36, first threshold 4, pivots 18..18 (one root and ordinary count), target lowered by 101: 6 positions, 0 left
+ok    control: paircase 36 102 18 18 0 330: FAIL n=36, first threshold 4, pivots 18..18 (one root and ordinary count), target lowered by 102: 6 positions, 70 left
+ok    paircase 52: 18601272 positions, 0 left
+ok    paircase 55: 25475109 positions, 0 left
+PASS common pair, 16 runs, 0 not as expected
+occupancy.py control: 0 s
+occupancy.py six: 4 s
+ok    occupancy.py six
+  n 28 rows 2982 triples 3094 pivots and bounds 0..13: 1381; U 1381
+  n 29 rows 3336 triples 3458 pivots and bounds 0..14: 1558; U 1558
+  n 30 rows 3705 triples 3850 pivots and bounds 0..14: 1698; U 1698
+  n 31 rows 4098 triples 4270 pivots and bounds 0..15: 1896; U 1896
+  n 32 rows 4506 triples 4720 pivots and bounds 0..15: 1640; U 1640
+  n 33 rows 4963 triples 5200 pivots and bounds 0..16: 1793; U 1793
+  n 34 rows 5438 triples 5712 pivots and bounds 0..16: 1756; U 1756
+  n 35 rows 10590 triples 6256 pivots and bounds 0..17: 2273; U 2273
+  n 36 rows 11482 triples 6834 pivots and bounds 0..13: 2140, 14..17: 2208; U 2208
+  n 37 rows 12499 triples 7446 pivots and bounds 0..11: 2128, 12..14: 2143, 15..16: 2146, 17..17: 2136, 18..18: 2151; U 2151
+  n 38 rows 13547 triples 8094 pivots and bounds 0..18: 2517; U 2517
+  n 49 rows 12249 triples 17848 pivots and bounds 0..15: 5048, 16..19: 5159, 20..21: 5159, 22..24: 5213; U 5213
+  PASS
+ok    occupancy.py control (must fail)
+  n 28 U 1380 not proved on pivots 0..13
+  FAIL
+simple: 1 s
+simple control: 1 s
+pricing.py gains: 0 s
+occupancy.py quintuples: 7 s
+ok    occupancy.py quintuples
+  n 28 certificates 68 four-term APs 117 least margins: simple 21, fixed AP 1, maximal AP 18
+  PASS
+ok    simple
+  j 1 largest t 10, with one site fewer 8, threshold 9, partners 3
+  j 2 largest t 7, with one site fewer 5, threshold 7, partners 2
+  j 3 largest t 4, with one site fewer 2, threshold 4, partners 3
+  multisets 1653, disjoint edges 5379, with both completions 0: as in the article
+  PASS
+ok    simple control (must fail)
+  j 1 largest t 10, with one site fewer 8, threshold 8, partners 5
+  j 2 largest t 7, with one site fewer 5, threshold 6, partners 10
+  j 3 largest t 4, with one site fewer 2, threshold 3, partners 20
+  multisets 1653, disjoint edges 5379, with both completions 0: NOT as in the article
+  FAIL
+ok    pricing.py gains
+  gains: the recurrence and all downsets agree in 360 cases
+  gains: equal to pitch.rs in 160 cases on 79 sites
+  PASS
+pricing.py families: 9 s
+ok    pricing.py families
+  families: 6000, least margin 0
+  PASS
+pricing.py prefix: 5 s
+pricing.py control: 1 s
+seven.py 50 55: 6 s
+seven.py 50 50 control: 2 s
+geometry.py counts: 0 s
+geometry.py weights: 0 s
+geometry.py covered: 0 s
+geometry.py quartets: 1 s
+geometry.py control: 0 s
+pricing.py debits: 33 s
+ok    pricing.py debits
+  debits: catalogue (49, 7, 21): 826 sets, as in the receipt
+  debits: catalogue (79, 6, 15): 4076 sets, as in the receipt
+  debits: catalogue (79, 7, 21): 2032 sets, as in the receipt
+  Checked shapes 79 7 21 2032
+  debits: E(49,7,21,15) = 529, as in the checker
+  Checked shapes 79 6 15 4076
+  debits: E(49,6,15,10) = 727, as in the checker
+  debits: E(61,7,21,15) = 729, as in the checker
+  debits: E(61,6,15,10) = 1039, as in the checker
+  debits: E(72,7,21,15) = 896, as in the checker
+  debits: E(72,6,15,10) = 1353, as in the checker
+  debits: E(79,7,21,15) = 987, as in the checker
+  debits: E(79,6,15,10) = 1563, as in the checker
+  debits: 38 exceptions, [88, 88, 60, 30, 14, 12], sum 292, least margin 27; at price 15 [558, 99]
+  PASS
+ok    pricing.py prefix
+  Checked shapes 79 8 32 3008
+  prefix: 50 <= n <= 65, k 8, prices 32 21, debit 915: least margin 1532 at n = 65, P >= 120
+  Checked shapes 79 9 40 2320
+  prefix: 66 <= n <= 79, k 9, prices 40 28, debit 1129: least margin 8235 at n = 79, P >= 300
+  Checked shapes 79 8 33 5339
+  prefix: 66 <= n <= 72, k 8, prices 33 21, debit 1860: least margin 950 at n = 72, P >= 160
+  PASS
+ok    pricing.py control (must fail)
+  families: 500, least margin -292
+  FAIL
+ok    seven.py 50 55
+  Checked shapes 79 7 21 2032
+  Checked shapes 79 8 33 5339
+  n 50 ranges of P: distinguished 15, four 10, quintuples 13, extensions 16; bounds equal to holes.py 8
+  n 51 ranges of P: distinguished 19, four 11, quintuples 16, extensions 29; bounds equal to holes.py 23
+  n 52 ranges of P: distinguished 18, four 11, quintuples 15, extensions 23; bounds equal to holes.py 25
+  n 53 ranges of P: distinguished 20, four 12, quintuples 18, extensions 22; bounds equal to holes.py 38
+  n 54 ranges of P: distinguished 17, four 12, quintuples 17, extensions 18; bounds equal to holes.py 19
+  n 55 ranges of P: distinguished 19, four 12, quintuples 18, extensions 21; bounds equal to holes.py 33
+  PASS
+ok    seven.py 50 50 control (must fail)
+  Checked shapes 79 7 21 2032
+  Checked shapes 79 8 33 5339
+  n 50 distinguished: P = 117 is not excluded
+  FAIL
+ok    geometry.py counts
+  counts: 1500 positions, equal
+  PASS
+ok    geometry.py weights
+  weights: 12 tables, equal
+  PASS
+ok    geometry.py covered
+  covered: 6000 families, least margin 0
+  PASS
+ok    geometry.py quartets
+  quartets: 14 positions, equal: [89, 177, 107, 0, 174, 168, 158, 151, 188, 149, 70, 115, 169, 116]
+  PASS
+ok    geometry.py control (must fail)
+  covered: 6000 families, least margin -1
+  FAIL
+boxes.py 28 50: 18 s
+ok    boxes.py 28 50
+  n 28: k: (cases, open, boxes) {4: (11, 11, 269), 5: (11, 10, 237), 6: (0, 0, 0)}, author {4: (11, 11, 269), 5: (11, 10, 237), 6: (0, 0, 0)}
+    cases with another number of boxes than the author: 0
+  n 50: k: (cases, open, boxes) {4: (19, 10, 228), 5: (28, 7, 192), 6: (16, 0, 0)}, author {4: (19, 10, 228), 5: (28, 7, 192), 6: (16, 0, 0)}
+    cases with another number of boxes than the author: 0
+  PASS
+closing.py A 24 24 control: 1 s
+closing.py A 0 24: 24 s
+ok    closing.py A 0 24
+  n 50 cases A: boxes 10
+  pivot 24 closed, colourings 6
+  pivot 23 closed, colourings 12
+  pivot 22 closed, colourings 18
+  pivot 21 closed, colourings 24
+  pivot 20 closed, colourings 30
+  pivot 19 closed, colourings 36
+  pivot 18 closed, colourings 42
+  pivot 17 closed, colourings 48
+  pivot 16 closed, colourings 52
+  pivot 15 closed, colourings 55
+  pivot 14 closed, colourings 55
+  pivot 13 closed, colourings 55
+  pivot 12 closed, colourings 55
+  pivot 11 closed, colourings 55
+  pivot 10 closed, colourings 55
+  pivot 9 closed, colourings 55
+  pivot 8 closed, colourings 55
+  pivot 7 closed, colourings 55
+  pivot 6 closed, colourings 55
+  pivot 5 closed, colourings 55
+  pivot 4 closed, colourings 55
+  pivot 3 closed, colourings 55
+  pivot 2 closed, colourings 55
+  pivot 1 closed, colourings 55
+  pivot 0 closed, colourings 55
+  PASS
+ok    closing.py A 24 24 control (must fail)
+  n 50 cases A: boxes 10
+  open: case A s 4 P 444 G' 331 pivot 24 residue 0 h 0
+  FAIL
+PASS typel: 20 commands, 0 not as expected
+Checked shapes 79 7 21 2032
+ok    n 49 k 7 prices 21 15: reply 529 191 5194
+Checked shapes 79 8 32 3008
+ok    n 49 k 8 prices 32 21: reply 640 194 6936
+Checked shapes 79 8 33 5339
+ok    n 49 k 8 prices 33 21: reply 991 430 18459
+Checked shapes 79 9 40 2320
+ok    n 49 k 9 prices 40 28: reply 635 156 3779
+Checked shapes 79 9 42 2446
+ok    n 49 k 9 prices 42 28: reply 744 178 5033
+Checked shapes 79 10 54 2151
+ok    n 49 k 10 prices 54 36: reply 818 157 4840
+Checked shapes 79 11 67 2521
+ok    n 49 k 11 prices 67 45: reply 1002 171 4227
+ok    n 61 k 7 prices 21 15: reply 729 263 8432
+ok    n 61 k 8 prices 32 21: reply 854 266 11337
+ok    n 61 k 8 prices 33 21: reply 1432 676 35529
+ok    n 61 k 9 prices 40 28: reply 792 199 6201
+ok    n 61 k 9 prices 42 28: reply 1036 242 8305
+ok    n 61 k 10 prices 54 36: reply 1095 218 8021
+ok    n 61 k 11 prices 67 45: reply 1398 235 7051
+ok    n 72 k 7 prices 21 15: reply 896 320 12060
+ok    n 72 k 8 prices 32 21: reply 1065 335 16306
+ok    n 72 k 8 prices 33 21: reply 1860 937 58101
+ok    n 72 k 9 prices 40 28: reply 1020 252 8930
+ok    n 72 k 9 prices 42 28: reply 1304 308 12002
+ok    n 72 k 10 prices 54 36: reply 1299 267 11591
+ok    n 72 k 11 prices 67 45: reply 1729 297 10322
+ok    n 79 k 7 prices 21 15: reply 987 360 14750
+ok    n 79 k 8 prices 32 21: reply 1200 373 19981
+ok    n 79 k 8 prices 33 21: reply 2145 1100 76441
+ok    n 79 k 9 prices 40 28: reply 1129 285 10946
+ok    n 79 k 9 prices 42 28: reply 1415 335 14702
+ok    n 79 k 10 prices 54 36: reply 1477 305 14253
+ok    n 79 k 11 prices 67 45: reply 1936 332 12704
+ok    n 65 k 8 prices 32 21: reply 915 285 13069
+Checked shapes 79 6 15 4076
+ok    n 79 k 6 prices 15 10: reply 1563 1039 55479
+cut replies: 290 make the reader fail, 138 leave the debit unchanged
+PASS color replies, 30 domains, 0 wrong

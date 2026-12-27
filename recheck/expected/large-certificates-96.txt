@@ -1,0 +1,31 @@
+$ large/certificates.py large/values.cpp lower 96 102
+Checked shapes 100 8 33 8595
+Checked shapes 100 8 32 4755
+affine: 1521 values, 1521 equal
+ceilings: 4501 values, 4501 equal
+common: 1161 values, 1161 equal
+distinguished: 135 values, 135 equal
+easy: 55 values, 55 equal
+genuine: 39 values, 39 equal
+lists: 1602 values, 1602 equal
+losses: 6259 values, 3397 equal, 2862 weaker in the checker
+near: 837 values, 837 equal
+nonunit_max: 130 values, 130 equal
+ordinary_max: 130 values, 130 equal
+overlap: 3500 values, 3500 equal
+pivot: 32 values, 32 equal
+refund: 218 values, 218 equal
+root: 128 values, 128 equal
+site: 1700 values, 1700 equal
+stock: 209 values, 209 equal
+through: 124 values, 124 equal
+total: 1688 values, 1688 equal
+two: 247 values, 247 equal
+vacant: 4773 values, 4773 equal
+vertex: 7 values, 7 equal
+ceiling_t: 46 values not recomputed
+labels.upper: 8971 values not recomputed
+prices.extra: 2 values not recomputed
+profiles.cheap_label: 983 values not recomputed
+orders 96-102: 2202 centers, 15943 combinations, 4802 implications, 32 pivots, 7 ranges
+values stronger in the checker 0

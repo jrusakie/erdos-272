@@ -1,0 +1,8 @@
+$ links/compare.py corrected links/colour.cpp
+L.23.9.11.0.2 genuine 215 candidates 21301 colours 228 target 259 excluded | stored candidates 21301 colours 228
+L.27.11.13.0.2 genuine 303 candidates 296836 colours 322 target 358 excluded | stored candidates 296836 colours 322
+L.27.10.13.0.2 genuine 308 candidates 174816 colours 323 target 358 excluded | stored candidates 174816 colours 322
+L.27.9.13.0.2 genuine 316 candidates 94023 colours 323 target 358 excluded | stored candidates 94023 colours 322
+L.27.8.13.0.2 genuine 327 candidates 44490 colours 322 target 358 excluded | stored candidates 44490 colours 322
+5 questions, 5 excluded, 0 with residue patterns, 5 with the stored counts
+different 0

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Please cite O'Keefe's article for the theorem and its proof, and this work for the verification."
+type: software
+title: "An independent verification of O'Keefe's exact bound for families with arithmetic progression intersections"
+abstract: >-
+  Independent verification of Devin O'Keefe's theorem that a family of subsets of {1, ..., n}, any two of which meet in a
+  nonempty arithmetic progression, has at most n(n-1)/2 + ceil(n/4) members, with the orders 21 to 299 in the centre. It contains
+  a complete logged replay of his checker with a protocol that refuses incomplete replies, a Lean 4 proof that the case
+  distinction for these orders is exhaustive, a second computation for two steps at orders 13 to 27, and programs written
+  from the text. The upper bound for 21 to 299 is not formalised. No human mathematician has reviewed the verification.
+version: "1.0"
+date-released: "2026-12-27"
+license: Apache-2.0
+repository-code: "https://github.com/jrusakie/erdos-272"
+authors:
+  - family-names: "Rusakiewicz Serna"
+    given-names: "Juan"
+    alias: "jrusakie"
+    affiliation: "Independent Researcher, Spain"
+    orcid: "https://orcid.org/0009-0005-3830-8689"
+    email: "juan@rusakiewicz.com"
+keywords:
+  - "arithmetic progressions"
+  - "intersecting families"
+  - "Erdos problem 272"
+  - "computer-assisted proof"
+  - "Lean 4"
+references:
+  - type: article
+    title: "A sharp bound for families with arithmetic progression intersections"
+    authors:
+      - family-names: "O'Keefe"
+        given-names: "Devin"
+    year: 2026
+    month: 12
+    version: "1"
+    doi: "10.5281/zenodo.25211062"
+    license: CC-BY-4.0

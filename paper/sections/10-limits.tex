@@ -1,0 +1,14 @@
+\section{What the verification depends on}\label{sec:limits}
+
+The claim $t(n)=B(n)$ for all $n\ge1$ rests on the following.
+
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{Lean's kernel}, for the lower bound, the case distinction and the results without hypotheses in Table~\ref{tab:lean}, and for Jain's theorem at $n\le20$ and $n\ge300$, if that source is used.
+\item \emph{O'Keefe's written proofs} of the eighteen statements for $21\le n\le299$. They reduce each statement to finitely many exact inequalities. They have been read by several AI systems in separate reviews (here, \cite{plasma}, \cite{alplab}). There is no formal proof, and we know of no complete reading by a human other than their author.
+\item \emph{The finite computation.} The replay shows that the programs accept every case. That the programs test what the text requires has been examined by reading, and for the parts named in Section~\ref{sec:recheck} by programs written from the text. The parts for which no second program exists are listed there.
+\item \emph{The machine}: Python, the Rust and C++ compilers and the operating system.
+\end{enumerate}
+
+Section~\ref{sec:short} reduces what has to be believed under (2) and (3) for two steps, and Theorem~\ref{thm:tree} removes the question whether cases are missing.
+
+\emph{Not examined.} O'Keefe's Section~23, on the structure of large families, is not needed for the question and was not checked. Priority between the authors of the various partial results is not discussed here. The dates in the references are those of the public records.

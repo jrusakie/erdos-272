@@ -1,0 +1,6 @@
+$ catalogues/compare.py prefixes catalogues/prefixes.cpp slow
+n k p = 79 10 54: 2151 rows equal
+n k p = 79 11 67: 2521 rows equal
+n k p = 110 9 42: 4754 rows equal
+n k p = 120 9 42: 5698 rows equal
+different 0

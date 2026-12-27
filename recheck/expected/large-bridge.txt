@@ -1,0 +1,9 @@
+$ large/bridge.py 3000
+C <= V: 5906 tests, 0 violated, least slack 60
+2C + X <= W: 5906 tests, 0 violated, least slack 10
+ty + Y <= D3 + D0: 5906 tests, 0 violated, least slack 75
+3C + ty + Y <= D3 + D0 + 2N: 5906 tests, 0 violated, least slack 103
+2(C + O) + X' <= W + min(2O, Lambda): 7915 tests, 0 violated, least slack 10
+2F - X' <= Delta: 7915 tests, 0 violated, least slack 0
+t(P + G') - hX - Y + JC: 39575 tests, 0 violated, least slack 68
+t |F|, joint price: 39575 tests, 0 violated, least slack 241

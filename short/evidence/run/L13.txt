@@ -1,0 +1,15 @@
+board 13 pos 595 arms 11690 pass 1287 tuples 30730 live 18139 calls 127 cpu 0.012408
+REJECT L no process output
+REJECT L no footer
+REJECT L footer only
+REJECT L duplicate
+REJECT L missing inner
+REJECT L interchanged
+REJECT L extra
+REJECT L domain
+REJECT L endpoint
+REJECT L price
+cover L 13 595 127 126
+accepted {'L': 104, 'x': 187} failed attempts 44
+13 331 657238 5268 81 1
+finished L 13 3.544

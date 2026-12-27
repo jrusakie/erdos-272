@@ -1,0 +1,7 @@
+# Made by the checks, never part of the package.
+lean/.lake/
+lean/reports/
+lean/scratch/
+reports/
+__pycache__/
+.DS_Store

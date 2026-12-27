@@ -1,0 +1,21 @@
+$ large/certificates.py large/values.cpp middle 201 201
+affine: 335 values, 335 equal
+ceilings: 369 values, 369 equal
+easy: 26 values, 26 equal
+genuine: 9 values, 9 equal
+losses: 611 values, 422 equal, 189 weaker in the checker
+near: 1014 values, 1014 equal
+nonunit_max: 21 values, 21 equal
+ordinary_max: 21 values, 21 equal
+overlap: 102 values, 102 equal
+refund: 51 values, 51 equal
+root: 29 values, 29 equal
+stock: 137 values, 137 equal
+through: 21 values, 21 equal
+total: 529 values, 529 equal
+two: 49 values, 49 equal
+vacant: 267 values, 267 equal
+labels.upper: 877 values not recomputed
+profiles.cheap_label: 211 values not recomputed
+orders 201-201: 426 centers, 1714 combinations, 278 implications, 15 omitters, 1 ranges
+values stronger in the checker 0

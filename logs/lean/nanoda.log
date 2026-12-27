@@ -1,0 +1,11 @@
+EXPORT 445 requested of 16098 theorems, 397857381 bytes, 575.5 s, exporter f636fac376b5e32381aa32aa90e4a51e4092176b2a9ad28bc7d7c74d61237897
+CHECKER 85daddc584afe0d8fa28e18d4c566219bc3c8ddd8b0d43b90285a8f5b35faf2c
+FORMAT {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9", "version": "4.36.0"}}
+EXPORT SHA256 4fd3a05d3f64fdff49e7cbf03476040009f10e9ca819f62f1a329819f9d16370 and 38715 declarations, the same as in the graph
+NANODA small-intact exit 0 480.4 s: Checked 28199 declarations with no errors
+NANODA small-altered-type exit 101 427.0 s: thread 'main' (38188677) panicked at src/tc.rs:955:71: assertion failed: self.def_eq(u, v) note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+REJECTED Erdos272.Summary.small type replaced by False
+NANODA small-altered-value exit 101 538.7 s: thread 'main' (38224003) panicked at src/tc.rs:955:71: assertion failed: self.def_eq(u, v) note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+REJECTED Erdos272.Summary.small value replaced by True.intro
+NANODA nanoda exit 0 4726.4 s: Checked 38715 declarations with no errors
+NANODA PASS 38715 declarations, 2 altered inputs rejected

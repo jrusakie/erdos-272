@@ -1,0 +1,5 @@
+$ twenties/words.py
+patterns by width {8: 37, 16: 54, 24: 54, 30: 54}
+maximal patterns after permutation 330
+family of 10 words: True, largest family seen 10
+family of 11 words: False, largest family seen 10
